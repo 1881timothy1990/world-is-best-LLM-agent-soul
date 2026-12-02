@@ -1545,5 +1545,869 @@
     "skills": [
       "ruun-v12-release-evals"
     ]
+  },
+  {
+    "id": "v13-hpc-mpi",
+    "terms": [
+      "mpi distributed hpc"
+    ],
+    "skills": [
+      "ruun-v13-hpc-mpi"
+    ]
+  },
+  {
+    "id": "v13-hpc-openmp",
+    "terms": [
+      "openmp shared memory"
+    ],
+    "skills": [
+      "ruun-v13-hpc-openmp"
+    ]
+  },
+  {
+    "id": "v13-accelerator-portability",
+    "terms": [
+      "gpu accelerator portability"
+    ],
+    "skills": [
+      "ruun-v13-accelerator-portability"
+    ]
+  },
+  {
+    "id": "v13-vectorization",
+    "terms": [
+      "simd vectorization"
+    ],
+    "skills": [
+      "ruun-v13-vectorization"
+    ]
+  },
+  {
+    "id": "v13-memory-hierarchy",
+    "terms": [
+      "cpu cache and numa locality"
+    ],
+    "skills": [
+      "ruun-v13-memory-hierarchy"
+    ]
+  },
+  {
+    "id": "v13-distributed-consensus",
+    "terms": [
+      "consensus protocol verification"
+    ],
+    "skills": [
+      "ruun-v13-distributed-consensus"
+    ]
+  },
+  {
+    "id": "v13-database-internals",
+    "terms": [
+      "database storage engine internals"
+    ],
+    "skills": [
+      "ruun-v13-database-internals"
+    ]
+  },
+  {
+    "id": "v13-formal-types",
+    "terms": [
+      "type theory and semantics"
+    ],
+    "skills": [
+      "ruun-v13-formal-types"
+    ]
+  },
+  {
+    "id": "v13-algorithm-complexity",
+    "terms": [
+      "computational complexity analysis"
+    ],
+    "skills": [
+      "ruun-v13-algorithm-complexity"
+    ]
+  },
+  {
+    "id": "v13-constraint-solving",
+    "terms": [
+      "sat smt and constraint programming"
+    ],
+    "skills": [
+      "ruun-v13-constraint-solving"
+    ]
+  },
+  {
+    "id": "v13-computational-geometry",
+    "terms": [
+      "computational geometry robustness"
+    ],
+    "skills": [
+      "ruun-v13-computational-geometry"
+    ]
+  },
+  {
+    "id": "v13-computer-vision-geometry",
+    "terms": [
+      "multiview vision geometry"
+    ],
+    "skills": [
+      "ruun-v13-computer-vision-geometry"
+    ]
+  },
+  {
+    "id": "v13-pqc-migration",
+    "terms": [
+      "post-quantum cryptography migration"
+    ],
+    "skills": [
+      "ruun-v13-pqc-migration"
+    ]
+  },
+  {
+    "id": "v13-incident-tabletop",
+    "terms": [
+      "incident response tabletop"
+    ],
+    "skills": [
+      "ruun-v13-incident-tabletop"
+    ]
+  },
+  {
+    "id": "v13-sbom-attestation",
+    "terms": [
+      "sbom provenance and attestations"
+    ],
+    "skills": [
+      "ruun-v13-sbom-attestation"
+    ]
+  },
+  {
+    "id": "v13-secure-update",
+    "terms": [
+      "signed software update lifecycle"
+    ],
+    "skills": [
+      "ruun-v13-secure-update"
+    ]
+  },
+  {
+    "id": "v13-identity-federation",
+    "terms": [
+      "identity federation and passkeys"
+    ],
+    "skills": [
+      "ruun-v13-identity-federation"
+    ]
+  },
+  {
+    "id": "v13-privacy-engineering",
+    "terms": [
+      "privacy engineering data minimization"
+    ],
+    "skills": [
+      "ruun-v13-privacy-engineering"
+    ]
+  },
+  {
+    "id": "v13-threat-modeling",
+    "terms": [
+      "threat modeling trust boundaries"
+    ],
+    "skills": [
+      "ruun-v13-threat-modeling"
+    ]
+  },
+  {
+    "id": "v13-forensic-preservation",
+    "terms": [
+      "digital evidence chain of custody"
+    ],
+    "skills": [
+      "ruun-v13-forensic-preservation"
+    ]
+  },
+  {
+    "id": "v13-resilience-budget",
+    "terms": [
+      "service resilience and error budgets"
+    ],
+    "skills": [
+      "ruun-v13-resilience-budget"
+    ]
+  },
+  {
+    "id": "v13-finops",
+    "terms": [
+      "finops cost allocation"
+    ],
+    "skills": [
+      "ruun-v13-finops"
+    ]
+  },
+  {
+    "id": "v13-network-routing",
+    "terms": [
+      "network routing and segmentation qa"
+    ],
+    "skills": [
+      "ruun-v13-network-routing"
+    ]
+  },
+  {
+    "id": "v13-backup-object-lock",
+    "terms": [
+      "immutable backup recovery exercises"
+    ],
+    "skills": [
+      "ruun-v13-backup-object-lock"
+    ]
+  },
+  {
+    "id": "v13-rtl-verification",
+    "terms": [
+      "rtl verification and clock domains"
+    ],
+    "skills": [
+      "ruun-v13-rtl-verification"
+    ]
+  },
+  {
+    "id": "v13-asic-flow",
+    "terms": [
+      "asic physical design review"
+    ],
+    "skills": [
+      "ruun-v13-asic-flow"
+    ]
+  },
+  {
+    "id": "v13-pcb-si-pi",
+    "terms": [
+      "pcb signal and power integrity"
+    ],
+    "skills": [
+      "ruun-v13-pcb-si-pi"
+    ]
+  },
+  {
+    "id": "v13-emc-precompliance",
+    "terms": [
+      "emc precompliance engineering"
+    ],
+    "skills": [
+      "ruun-v13-emc-precompliance"
+    ]
+  },
+  {
+    "id": "v13-industrial-plc",
+    "terms": [
+      "plc and scada documentation"
+    ],
+    "skills": [
+      "ruun-v13-industrial-plc"
+    ]
+  },
+  {
+    "id": "v13-manufacturing-dfm",
+    "terms": [
+      "design for manufacturing and assembly"
+    ],
+    "skills": [
+      "ruun-v13-manufacturing-dfm"
+    ]
+  },
+  {
+    "id": "v13-cnc-process",
+    "terms": [
+      "cnc machining process planning"
+    ],
+    "skills": [
+      "ruun-v13-cnc-process"
+    ]
+  },
+  {
+    "id": "v13-additive-manufacturing",
+    "terms": [
+      "additive manufacturing qualification"
+    ],
+    "skills": [
+      "ruun-v13-additive-manufacturing"
+    ]
+  },
+  {
+    "id": "v13-metrology-gage",
+    "terms": [
+      "gage r&r and measurement systems"
+    ],
+    "skills": [
+      "ruun-v13-metrology-gage"
+    ]
+  },
+  {
+    "id": "v13-industrial-maintenance",
+    "terms": [
+      "condition based maintenance"
+    ],
+    "skills": [
+      "ruun-v13-industrial-maintenance"
+    ]
+  },
+  {
+    "id": "v13-supply-quality",
+    "terms": [
+      "supplier quality and traceability"
+    ],
+    "skills": [
+      "ruun-v13-supply-quality"
+    ]
+  },
+  {
+    "id": "v13-circular-manufacturing",
+    "terms": [
+      "product life cycle and circularity"
+    ],
+    "skills": [
+      "ruun-v13-circular-manufacturing"
+    ]
+  },
+  {
+    "id": "v13-workforce-capacity",
+    "terms": [
+      "workforce capacity planning"
+    ],
+    "skills": [
+      "ruun-v13-workforce-capacity"
+    ]
+  },
+  {
+    "id": "v13-service-blueprint",
+    "terms": [
+      "service blueprint design"
+    ],
+    "skills": [
+      "ruun-v13-service-blueprint"
+    ]
+  },
+  {
+    "id": "v13-records-retention",
+    "terms": [
+      "records retention and archival governance"
+    ],
+    "skills": [
+      "ruun-v13-records-retention"
+    ]
+  },
+  {
+    "id": "v13-public-procurement",
+    "terms": [
+      "public procurement process review"
+    ],
+    "skills": [
+      "ruun-v13-public-procurement"
+    ]
+  },
+  {
+    "id": "v13-contract-deliverables",
+    "terms": [
+      "contract deliverable administration"
+    ],
+    "skills": [
+      "ruun-v13-contract-deliverables"
+    ]
+  },
+  {
+    "id": "v13-insurance-claims",
+    "terms": [
+      "insurance claim documentation"
+    ],
+    "skills": [
+      "ruun-v13-insurance-claims"
+    ]
+  },
+  {
+    "id": "v13-treasury-cash",
+    "terms": [
+      "treasury cash forecasting"
+    ],
+    "skills": [
+      "ruun-v13-treasury-cash"
+    ]
+  },
+  {
+    "id": "v13-inventory-operations",
+    "terms": [
+      "inventory cycle counting"
+    ],
+    "skills": [
+      "ruun-v13-inventory-operations"
+    ]
+  },
+  {
+    "id": "v13-transport-dispatch",
+    "terms": [
+      "transport dispatch scheduling"
+    ],
+    "skills": [
+      "ruun-v13-transport-dispatch"
+    ]
+  },
+  {
+    "id": "v13-hospitality-yield",
+    "terms": [
+      "hospitality capacity and revenue planning"
+    ],
+    "skills": [
+      "ruun-v13-hospitality-yield"
+    ]
+  },
+  {
+    "id": "v13-nonprofit-programs",
+    "terms": [
+      "nonprofit program evaluation"
+    ],
+    "skills": [
+      "ruun-v13-nonprofit-programs"
+    ]
+  },
+  {
+    "id": "v13-facilities-management",
+    "terms": [
+      "facilities maintenance planning"
+    ],
+    "skills": [
+      "ruun-v13-facilities-management"
+    ]
+  },
+  {
+    "id": "v13-clinical-study-reporting",
+    "terms": [
+      "clinical study reporting quality"
+    ],
+    "skills": [
+      "ruun-v13-clinical-study-reporting"
+    ]
+  },
+  {
+    "id": "v13-clinical-diagnostic-accuracy",
+    "terms": [
+      "diagnostic accuracy evidence"
+    ],
+    "skills": [
+      "ruun-v13-clinical-diagnostic-accuracy"
+    ]
+  },
+  {
+    "id": "v13-pharmacovigilance",
+    "terms": [
+      "pharmacovigilance evidence triage"
+    ],
+    "skills": [
+      "ruun-v13-pharmacovigilance"
+    ]
+  },
+  {
+    "id": "v13-health-economic-evidence",
+    "terms": [
+      "health economic evidence appraisal"
+    ],
+    "skills": [
+      "ruun-v13-health-economic-evidence"
+    ]
+  },
+  {
+    "id": "v13-food-haccp",
+    "terms": [
+      "food hygiene and haccp review"
+    ],
+    "skills": [
+      "ruun-v13-food-haccp"
+    ]
+  },
+  {
+    "id": "v13-food-labeling",
+    "terms": [
+      "food labeling evidence review"
+    ],
+    "skills": [
+      "ruun-v13-food-labeling"
+    ]
+  },
+  {
+    "id": "v13-agri-ipm",
+    "terms": [
+      "integrated pest management research"
+    ],
+    "skills": [
+      "ruun-v13-agri-ipm"
+    ]
+  },
+  {
+    "id": "v13-soil-water-balance",
+    "terms": [
+      "soil and irrigation water balance"
+    ],
+    "skills": [
+      "ruun-v13-soil-water-balance"
+    ]
+  },
+  {
+    "id": "v13-animal-welfare-audit",
+    "terms": [
+      "animal welfare evidence audit"
+    ],
+    "skills": [
+      "ruun-v13-animal-welfare-audit"
+    ]
+  },
+  {
+    "id": "v13-environmental-lca",
+    "terms": [
+      "environmental life cycle assessment"
+    ],
+    "skills": [
+      "ruun-v13-environmental-lca"
+    ]
+  },
+  {
+    "id": "v13-environmental-remediation",
+    "terms": [
+      "contaminated site evidence assessment"
+    ],
+    "skills": [
+      "ruun-v13-environmental-remediation"
+    ]
+  },
+  {
+    "id": "v13-disaster-logistics",
+    "terms": [
+      "disaster relief logistics planning"
+    ],
+    "skills": [
+      "ruun-v13-disaster-logistics"
+    ]
+  },
+  {
+    "id": "v13-causal-inference",
+    "terms": [
+      "causal inference identification"
+    ],
+    "skills": [
+      "ruun-v13-causal-inference"
+    ]
+  },
+  {
+    "id": "v13-time-series",
+    "terms": [
+      "time series forecasting and backtesting"
+    ],
+    "skills": [
+      "ruun-v13-time-series"
+    ]
+  },
+  {
+    "id": "v13-survival-analysis",
+    "terms": [
+      "survival analysis methods"
+    ],
+    "skills": [
+      "ruun-v13-survival-analysis"
+    ]
+  },
+  {
+    "id": "v13-inverse-problems",
+    "terms": [
+      "inverse problems regularization"
+    ],
+    "skills": [
+      "ruun-v13-inverse-problems"
+    ]
+  },
+  {
+    "id": "v13-pde-discretization",
+    "terms": [
+      "pde discretization and convergence"
+    ],
+    "skills": [
+      "ruun-v13-pde-discretization"
+    ]
+  },
+  {
+    "id": "v13-uncertainty-propagation",
+    "terms": [
+      "uncertainty propagation and calibration"
+    ],
+    "skills": [
+      "ruun-v13-uncertainty-propagation"
+    ]
+  },
+  {
+    "id": "v13-statistical-mechanics-computation",
+    "terms": [
+      "statistical mechanics computational experiments"
+    ],
+    "skills": [
+      "ruun-v13-statistical-mechanics-computation"
+    ]
+  },
+  {
+    "id": "v13-computational-materials",
+    "terms": [
+      "computational materials modeling"
+    ],
+    "skills": [
+      "ruun-v13-computational-materials"
+    ]
+  },
+  {
+    "id": "v13-geospatial-projections",
+    "terms": [
+      "geospatial coordinate transformations"
+    ],
+    "skills": [
+      "ruun-v13-geospatial-projections"
+    ]
+  },
+  {
+    "id": "v13-remote-sensing-classification",
+    "terms": [
+      "remote sensing classification qa"
+    ],
+    "skills": [
+      "ruun-v13-remote-sensing-classification"
+    ]
+  },
+  {
+    "id": "v13-acoustic-measurement",
+    "terms": [
+      "room acoustics measurement"
+    ],
+    "skills": [
+      "ruun-v13-acoustic-measurement"
+    ]
+  },
+  {
+    "id": "v13-scientific-data-provenance",
+    "terms": [
+      "scientific data provenance and fair"
+    ],
+    "skills": [
+      "ruun-v13-scientific-data-provenance"
+    ]
+  },
+  {
+    "id": "v13-editorial-factcheck",
+    "terms": [
+      "editorial fact checking and corrections"
+    ],
+    "skills": [
+      "ruun-v13-editorial-factcheck"
+    ]
+  },
+  {
+    "id": "v13-technical-localization",
+    "terms": [
+      "technical localization terminology qa"
+    ],
+    "skills": [
+      "ruun-v13-technical-localization"
+    ]
+  },
+  {
+    "id": "v13-accessible-documents",
+    "terms": [
+      "accessible document publishing"
+    ],
+    "skills": [
+      "ruun-v13-accessible-documents"
+    ]
+  },
+  {
+    "id": "v13-broadcast-delivery",
+    "terms": [
+      "broadcast media delivery qc"
+    ],
+    "skills": [
+      "ruun-v13-broadcast-delivery"
+    ]
+  },
+  {
+    "id": "v13-color-pipeline",
+    "terms": [
+      "scene-referred color pipeline"
+    ],
+    "skills": [
+      "ruun-v13-color-pipeline"
+    ]
+  },
+  {
+    "id": "v13-procedural-art",
+    "terms": [
+      "procedural asset pipeline"
+    ],
+    "skills": [
+      "ruun-v13-procedural-art"
+    ]
+  },
+  {
+    "id": "v13-rigging-animation",
+    "terms": [
+      "character rigging and animation qa"
+    ],
+    "skills": [
+      "ruun-v13-rigging-animation"
+    ]
+  },
+  {
+    "id": "v13-interactive-exhibit",
+    "terms": [
+      "interactive exhibit design"
+    ],
+    "skills": [
+      "ruun-v13-interactive-exhibit"
+    ]
+  },
+  {
+    "id": "v13-print-production",
+    "terms": [
+      "print production preflight"
+    ],
+    "skills": [
+      "ruun-v13-print-production"
+    ]
+  },
+  {
+    "id": "v13-music-arrangement",
+    "terms": [
+      "music arrangement and scoring"
+    ],
+    "skills": [
+      "ruun-v13-music-arrangement"
+    ]
+  },
+  {
+    "id": "v13-user-research-ethics",
+    "terms": [
+      "user research consent and synthesis"
+    ],
+    "skills": [
+      "ruun-v13-user-research-ethics"
+    ]
+  },
+  {
+    "id": "v13-crisis-communication",
+    "terms": [
+      "crisis communication verification"
+    ],
+    "skills": [
+      "ruun-v13-crisis-communication"
+    ]
+  },
+  {
+    "id": "v13-read-only-execution",
+    "terms": [
+      "read-only parallel qa execution"
+    ],
+    "skills": [
+      "ruun-v13-read-only-execution"
+    ]
+  },
+  {
+    "id": "v13-held-out-evaluation",
+    "terms": [
+      "held-out skill evaluation design"
+    ],
+    "skills": [
+      "ruun-v13-held-out-evaluation"
+    ]
+  },
+  {
+    "id": "v13-multimodal-evaluation",
+    "terms": [
+      "multimodal evaluation design"
+    ],
+    "skills": [
+      "ruun-v13-multimodal-evaluation"
+    ]
+  },
+  {
+    "id": "v13-retrieval-grounding",
+    "terms": [
+      "retrieval grounding verification"
+    ],
+    "skills": [
+      "ruun-v13-retrieval-grounding"
+    ]
+  },
+  {
+    "id": "v13-agent-budget-control",
+    "terms": [
+      "agent resource and budget control"
+    ],
+    "skills": [
+      "ruun-v13-agent-budget-control"
+    ]
+  },
+  {
+    "id": "v13-tool-result-validation",
+    "terms": [
+      "tool result schema and error validation"
+    ],
+    "skills": [
+      "ruun-v13-tool-result-validation"
+    ]
+  },
+  {
+    "id": "v13-skill-deduplication",
+    "terms": [
+      "skill duplication and semantic review"
+    ],
+    "skills": [
+      "ruun-v13-skill-deduplication"
+    ]
+  },
+  {
+    "id": "v13-skill-coverage-audit",
+    "terms": [
+      "skill coverage gap audit"
+    ],
+    "skills": [
+      "ruun-v13-skill-coverage-audit"
+    ]
+  },
+  {
+    "id": "v13-cross-skill-conflict",
+    "terms": [
+      "cross-skill instruction conflict handling"
+    ],
+    "skills": [
+      "ruun-v13-cross-skill-conflict"
+    ]
+  },
+  {
+    "id": "v13-source-lifecycle",
+    "terms": [
+      "source lifecycle and freshness register"
+    ],
+    "skills": [
+      "ruun-v13-source-lifecycle"
+    ]
+  },
+  {
+    "id": "v13-artifact-reproducibility",
+    "terms": [
+      "artifact reproducibility and environment lock"
+    ],
+    "skills": [
+      "ruun-v13-artifact-reproducibility"
+    ]
+  },
+  {
+    "id": "v13-agent-incident-review",
+    "terms": [
+      "agent incident and near-miss review"
+    ],
+    "skills": [
+      "ruun-v13-agent-incident-review"
+    ]
   }
 ]

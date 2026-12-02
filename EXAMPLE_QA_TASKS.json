@@ -1,0 +1,5 @@
+[
+ {"id":"catalog","operation":"validate","skills":["ruun-v13-read-only-execution"]},
+ {"id":"routes","operation":"benchmark","skills":["ruun-v13-held-out-evaluation"]},
+ {"id":"evidence-format","operation":"evidence","skills":["ruun-v13-retrieval-grounding"],"depends_on":["catalog","routes"],"args":{"claims":[{"id":"example","status":"UNKNOWN"}]}}
+]

@@ -14,7 +14,7 @@ def main():
     home=Path.home(); codex=Path(os.environ.get('CODEX_HOME',str(home/'.codex'))).expanduser().resolve()
     target=(home if a.scope=='global' else a.project.resolve())
     skill_dir=target/'.agents/skills'; guide_dir=codex if a.scope=='global' else target
-    library=guide_dir/'RUUN_LIBRARY_v12'; instructions=guide_dir/'AGENTS.md'
+    library=guide_dir/'RUUN_LIBRARY_v13'; instructions=guide_dir/'AGENTS.md'
     if (guide_dir/'AGENTS.override.md').is_file() and (guide_dir/'AGENTS.override.md').stat().st_size: instructions=guide_dir/'AGENTS.override.md'
     entries=json.loads((ROOT/'SKILL_INDEX.json').read_text()); core=set(json.loads((ROOT/'CORE_SKILLS.json').read_text()))
     selected=[i for i in entries if a.profile=='full' or i['name'] in core]
@@ -27,9 +27,9 @@ def main():
         else: plan.append((src,dst))
     for i in entries: stage(ROOT/i['path'],library/i['path'])
     for i in selected: stage(ROOT/i['path'],skill_dir/i['name']/'SKILL.md')
-    for n in ['SKILL_INDEX.md','SKILL_INDEX.json','PROJECT_KNOWLEDGE.md','SOURCES.md','CORE_SKILLS.json','CHATGPT_CUSTOM_INSTRUCTIONS.txt','CHATGPT_PROJECT_INSTRUCTIONS.txt','GLOBAL_COVERAGE.md','KNOWLEDGE_GRAPH.json','ROUTER_RULES.json','BENCHMARK_CASES.json','qa_engine.py','test_qa.py','HASH_MANIFEST.json','QA_GUIDE.md','MEGA_GUIDE.md','science_lab.py','taxonomy_ingest.py','test_mega.py','orchestrator.py','test_orchestrator.py','V12_GROUPS.json','V12_ALIASES.json','ORCHESTRATION_GUIDE.md','EXAMPLE_TASKS.json']:
+    for n in ['SKILL_INDEX.md','SKILL_INDEX.json','PROJECT_KNOWLEDGE.md','SOURCES.md','CORE_SKILLS.json','CHATGPT_CUSTOM_INSTRUCTIONS.txt','CHATGPT_PROJECT_INSTRUCTIONS.txt','GLOBAL_COVERAGE.md','KNOWLEDGE_GRAPH.json','ROUTER_RULES.json','BENCHMARK_CASES.json','qa_engine.py','test_qa.py','HASH_MANIFEST.json','QA_GUIDE.md','MEGA_GUIDE.md','science_lab.py','taxonomy_ingest.py','test_mega.py','orchestrator.py','test_orchestrator.py','V12_GROUPS.json','V12_ALIASES.json','ORCHESTRATION_GUIDE.md','EXAMPLE_TASKS.json','runtime.py','test_runtime.py','EXAMPLE_QA_TASKS.json','RUNTIME_GUIDE.md','GAP_AUDIT.md','V13_GROUPS.json']:
         stage(ROOT/n,library/n)
-    stage(ROOT/'SKILL_INDEX.md',guide_dir/'RUUN_SKILL_INDEX_v12.md')
+    stage(ROOT/'SKILL_INDEX.md',guide_dir/'RUUN_SKILL_INDEX_v13.md')
     if instructions.is_symlink() or any(x.is_symlink() for x in instructions.parents): p.error('Instruction path contains symlink; refusing')
     old=instructions.read_text(encoding='utf-8') if instructions.exists() else ''
     if old.count(START)!=old.count(END) or old.count(START)>1 or (START in old and old.index(START)>old.index(END)): p.error('Invalid existing managed block; repair manually')

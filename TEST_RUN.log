@@ -35,8 +35,18 @@ test_select (test_orchestrator.TestPlanner.test_select) ... ok
 test_shared_reads (test_orchestrator.TestPlanner.test_shared_reads) ... ok
 test_unknown_skill (test_orchestrator.TestPlanner.test_unknown_skill) ... ok
 test_unmatched (test_orchestrator.TestPlanner.test_unmatched) ... ok
+test_actual_parallel (test_runtime.RuntimeTests.test_actual_parallel) ... ok
+test_args (test_runtime.RuntimeTests.test_args) ... ok
+test_bad_claims (test_runtime.RuntimeTests.test_bad_claims) ... ok
+test_cycle (test_runtime.RuntimeTests.test_cycle) ... ok
+test_dependency_block (test_runtime.RuntimeTests.test_dependency_block) ... ok
+test_exception (test_runtime.RuntimeTests.test_exception) ... ok
+test_order (test_runtime.RuntimeTests.test_order) ... ok
+test_real_checks (test_runtime.RuntimeTests.test_real_checks) ... ok
+test_unknown_action (test_runtime.RuntimeTests.test_unknown_action) ... ok
+test_write_rejected (test_runtime.RuntimeTests.test_write_rejected) ... ok
 
 ----------------------------------------------------------------------
-Ran 37 tests in 0.579s
+Ran 47 tests in 1.073s
 
 OK

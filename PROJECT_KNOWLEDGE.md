@@ -1,4 +1,4 @@
-# RUUN v12 — 990 skill
+# RUUN v13 — 1086 skill
 
 ---
 name: ruun-codebase-reconnaissance-codebase-mapping
@@ -24242,3 +24242,1635 @@ description: "Apply Cross-domain release evaluation with scoped implementation, 
 
 ## Handoff
 Provide the implementation or analysis, a reproducible validation command or manual check, expected and observed results, and a rollback or recovery route when changing state. Use only authorized targets and data; respect licenses, privacy and least privilege.
+
+
+---
+name: ruun-v13-hpc-mpi
+description: "Apply MPI distributed HPC with scoped inputs, evidence and acceptance tests."
+---
+# MPI distributed HPC
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Partition work, define halo and collective communication, record ranks and topology.
+4. Compare serial and distributed results and strong/weak scaling.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-hpc-openmp
+description: "Apply OpenMP shared memory with scoped inputs, evidence and acceptance tests."
+---
+# OpenMP shared memory
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.openmp.org/specifications/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Choose loop schedule and reduction, identify shared and private state.
+4. Check race-free results across thread counts and affinity.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-accelerator-portability
+description: "Apply GPU accelerator portability with scoped inputs, evidence and acceptance tests."
+---
+# GPU accelerator portability
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Profile kernels and transfers across CUDA, HIP or SYCL targets, choose memory layout.
+4. Compare CPU oracle, numerical tolerance and transfer overhead.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-vectorization
+description: "Apply SIMD vectorization with scoped inputs, evidence and acceptance tests."
+---
+# SIMD vectorization
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Inspect compiler reports, alignment, aliasing and tail handling.
+4. Compare scalar oracle including odd lengths and NaN behavior.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-memory-hierarchy
+description: "Apply CPU cache and NUMA locality with scoped inputs, evidence and acceptance tests."
+---
+# CPU cache and NUMA locality
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Measure bandwidth, cache misses, memory placement and contention.
+4. Compare pinned and unpinned runs with fixed workload.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-distributed-consensus
+description: "Apply Consensus protocol verification with scoped inputs, evidence and acceptance tests."
+---
+# Consensus protocol verification
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. State quorum, failure model and membership assumptions before choosing a replicated log.
+4. Model partitions and leader changes without compromising invariants.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-database-internals
+description: "Apply Database storage engine internals with scoped inputs, evidence and acceptance tests."
+---
+# Database storage engine internals
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Trace WAL, pages, compaction, MVCC and transaction isolation.
+4. Test crash recovery and conflicting transactions in a disposable database.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-formal-types
+description: "Apply Type theory and semantics with scoped inputs, evidence and acceptance tests."
+---
+# Type theory and semantics
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define judgments, substitution and operational semantics for a small language.
+4. Check progress and preservation on representative derivations.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-algorithm-complexity
+description: "Apply Computational complexity analysis with scoped inputs, evidence and acceptance tests."
+---
+# Computational complexity analysis
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Specify input size, computational model and upper/lower bounds.
+4. Use adversarial input families and independent derivations.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-constraint-solving
+description: "Apply SAT SMT and constraint programming with scoped inputs, evidence and acceptance tests."
+---
+# SAT SMT and constraint programming
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Encode variables, constraints and objective using an appropriate solver.
+4. Check satisfying models independently and test known UNSAT fixtures.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-computational-geometry
+description: "Apply Computational geometry robustness with scoped inputs, evidence and acceptance tests."
+---
+# Computational geometry robustness
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Choose geometric predicates and coordinate representation.
+4. Test degeneracy, collinearity and near-zero orientation with exact oracle.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-computer-vision-geometry
+description: "Apply Multiview vision geometry with scoped inputs, evidence and acceptance tests."
+---
+# Multiview vision geometry
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Calibrate camera, match features and estimate pose with explicit conventions.
+4. Check reprojection error and held-out views.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-pqc-migration
+description: "Apply Post-quantum cryptography migration with scoped inputs, evidence and acceptance tests."
+---
+# Post-quantum cryptography migration
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/Projects/post-quantum-cryptography/publications as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Inventory cryptographic use and dependency support; use approved libraries and NIST transition guidance.
+4. Validate interoperability, certificate lifecycle and rollback without custom cryptography.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-incident-tabletop
+description: "Apply Incident response tabletop with scoped inputs, evidence and acceptance tests."
+---
+# Incident response tabletop
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define incident scope, roles, notification triggers and evidence custody.
+4. Run a synthetic exercise and record response times and gaps.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-sbom-attestation
+description: "Apply SBOM provenance and attestations with scoped inputs, evidence and acceptance tests."
+---
+# SBOM provenance and attestations
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Inventory dependencies and build provenance with signed attestations where supported.
+4. Compare release artifacts to verified manifests and test tampering.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-secure-update
+description: "Apply Signed software update lifecycle with scoped inputs, evidence and acceptance tests."
+---
+# Signed software update lifecycle
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define trust root, signing, version monotonicity and recovery.
+4. Reject invalid signatures and test interrupted upgrades.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-identity-federation
+description: "Apply Identity federation and passkeys with scoped inputs, evidence and acceptance tests."
+---
+# Identity federation and passkeys
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define relying party, issuer, audience, session and recovery boundaries.
+4. Test expired token, wrong audience and revoked sessions using synthetic accounts.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-privacy-engineering
+description: "Apply Privacy engineering data minimization with scoped inputs, evidence and acceptance tests."
+---
+# Privacy engineering data minimization
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map collection, purpose, retention and deletion of personal data.
+4. Check access roles and deletion with synthetic records.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-threat-modeling
+description: "Apply Threat modeling trust boundaries with scoped inputs, evidence and acceptance tests."
+---
+# Threat modeling trust boundaries
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Diagram data flows and assets; rank abuse cases and mitigations.
+4. Trace mitigations to safe defensive test cases.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-forensic-preservation
+description: "Apply Digital evidence chain of custody with scoped inputs, evidence and acceptance tests."
+---
+# Digital evidence chain of custody
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Record authorized acquisition, hashes, timestamps and custody transfers without altering originals.
+4. Verify copy hashes and audit gaps.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-resilience-budget
+description: "Apply Service resilience and error budgets with scoped inputs, evidence and acceptance tests."
+---
+# Service resilience and error budgets
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Set SLOs, burn rates, dependencies and degraded modes.
+4. Replay outages and compare alert precision with observed impact.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-finops
+description: "Apply FinOps cost allocation with scoped inputs, evidence and acceptance tests."
+---
+# FinOps cost allocation
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Allocate shared costs by measured usage and ownership tags.
+4. Reconcile allocation totals to invoices and show unallocated amounts.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-network-routing
+description: "Apply Network routing and segmentation QA with scoped inputs, evidence and acceptance tests."
+---
+# Network routing and segmentation QA
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Document authorized topology, prefixes, routing policy and isolation.
+4. Use lab routes and verify reachability and isolation matrix.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-backup-object-lock
+description: "Apply Immutable backup recovery exercises with scoped inputs, evidence and acceptance tests."
+---
+# Immutable backup recovery exercises
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csrc.nist.gov/projects/incident-response as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map RPO/RTO, retention and restore privileges.
+4. Restore isolated copies and compare integrity and elapsed time.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-rtl-verification
+description: "Apply RTL verification and clock domains with scoped inputs, evidence and acceptance tests."
+---
+# RTL verification and clock domains
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define timing assumptions, reset strategy and assertions for RTL.
+4. Simulate reset and CDC corner cases; flag unsynthesized results.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-asic-flow
+description: "Apply ASIC physical design review with scoped inputs, evidence and acceptance tests."
+---
+# ASIC physical design review
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Trace RTL to synthesis, placement, routing and signoff constraints.
+4. Check timing reports and DRC/LVS status with licensed tools.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-pcb-si-pi
+description: "Apply PCB signal and power integrity with scoped inputs, evidence and acceptance tests."
+---
+# PCB signal and power integrity
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Review stackup, return paths, impedance, decoupling and connectors.
+4. Compare simulation to measurement and check tolerances.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-emc-precompliance
+description: "Apply EMC precompliance engineering with scoped inputs, evidence and acceptance tests."
+---
+# EMC precompliance engineering
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Inventory emissions and immunity requirements by product class.
+4. Use qualified lab procedures and distinguish pretest from certification.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-industrial-plc
+description: "Apply PLC and SCADA documentation with scoped inputs, evidence and acceptance tests."
+---
+# PLC and SCADA documentation
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map authorized I/O, interlocks, historian tags and safe states.
+4. Use offline simulator and approved review before physical changes.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-manufacturing-dfm
+description: "Apply Design for manufacturing and assembly with scoped inputs, evidence and acceptance tests."
+---
+# Design for manufacturing and assembly
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Review tolerances, assembly sequence, tooling and defect modes.
+4. Compare prototype inspection to drawing and yield criteria.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-cnc-process
+description: "Apply CNC machining process planning with scoped inputs, evidence and acceptance tests."
+---
+# CNC machining process planning
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Choose setup datum, toolpath strategy and material compatibility with a qualified operator.
+4. Use simulation and dry-run checks; no unreviewed machine execution.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-additive-manufacturing
+description: "Apply Additive manufacturing qualification with scoped inputs, evidence and acceptance tests."
+---
+# Additive manufacturing qualification
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Select process, orientation, support and material traceability.
+4. Inspect dimensions and coupons against stated acceptance limits.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-metrology-gage
+description: "Apply Gage R&R and measurement systems with scoped inputs, evidence and acceptance tests."
+---
+# Gage R&R and measurement systems
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Design repeated operator-part measurements and assess variation.
+4. Check units, repeatability and reproducibility with known reference.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-industrial-maintenance
+description: "Apply Condition based maintenance with scoped inputs, evidence and acceptance tests."
+---
+# Condition based maintenance
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map failure modes, sensor trends and maintenance intervals.
+4. Validate alarms against historic failures and false alarms.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-supply-quality
+description: "Apply Supplier quality and traceability with scoped inputs, evidence and acceptance tests."
+---
+# Supplier quality and traceability
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define incoming acceptance, lot traceability and corrective action.
+4. Sample records and reconcile lots through product genealogy.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-circular-manufacturing
+description: "Apply Product life cycle and circularity with scoped inputs, evidence and acceptance tests."
+---
+# Product life cycle and circularity
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map material, repair, recovery and end-of-life scenarios.
+4. Check mass balance and compare functional units.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-workforce-capacity
+description: "Apply Workforce capacity planning with scoped inputs, evidence and acceptance tests."
+---
+# Workforce capacity planning
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Estimate demand, availability, skills and schedule constraints.
+4. Backtest staffing against peak load and avoid discriminatory criteria.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-service-blueprint
+description: "Apply Service blueprint design with scoped inputs, evidence and acceptance tests."
+---
+# Service blueprint design
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map customer steps, backstage handoffs, queues and failure points.
+4. Test representative journeys and recovery path.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-records-retention
+description: "Apply Records retention and archival governance with scoped inputs, evidence and acceptance tests."
+---
+# Records retention and archival governance
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Classify records by purpose, jurisdiction, hold and retention.
+4. Audit retrieval, deletion exceptions and access permissions.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-public-procurement
+description: "Apply Public procurement process review with scoped inputs, evidence and acceptance tests."
+---
+# Public procurement process review
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Identify applicable jurisdiction, eligibility, evaluation and conflict controls.
+4. Crosscheck scoring against tender criteria; refer legal questions to counsel.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-contract-deliverables
+description: "Apply Contract deliverable administration with scoped inputs, evidence and acceptance tests."
+---
+# Contract deliverable administration
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Extract obligations, acceptance, dates and change control from supplied text.
+4. Reconcile obligations to evidence and flag ambiguity for qualified review.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-insurance-claims
+description: "Apply Insurance claim documentation with scoped inputs, evidence and acceptance tests."
+---
+# Insurance claim documentation
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Organize policy terms, dates, evidence and exclusions without assuming coverage.
+4. Check missing documentation and distinguish insurer decisions from analysis.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-treasury-cash
+description: "Apply Treasury cash forecasting with scoped inputs, evidence and acceptance tests."
+---
+# Treasury cash forecasting
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Separate opening balances, receipts, payments and liquidity assumptions.
+4. Reconcile cash rollforward and stress-test timing.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-inventory-operations
+description: "Apply Inventory cycle counting with scoped inputs, evidence and acceptance tests."
+---
+# Inventory cycle counting
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map stock units, locations, movement and variance reasons.
+4. Reconcile physical count to ledger and investigate discrepancies.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-transport-dispatch
+description: "Apply Transport dispatch scheduling with scoped inputs, evidence and acceptance tests."
+---
+# Transport dispatch scheduling
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Model time windows, capacity, hours and disruptions.
+4. Check infeasible routes, local rules and recovery alternatives.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-hospitality-yield
+description: "Apply Hospitality capacity and revenue planning with scoped inputs, evidence and acceptance tests."
+---
+# Hospitality capacity and revenue planning
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Segment demand and constrain booking by capacity and service commitments.
+4. Backtest occupancy and revenue scenarios without misleading pricing.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-nonprofit-programs
+description: "Apply Nonprofit program evaluation with scoped inputs, evidence and acceptance tests."
+---
+# Nonprofit program evaluation
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Link activities, outputs, outcomes and beneficiary safeguards.
+4. Validate indicator definitions and attribution limitations.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-facilities-management
+description: "Apply Facilities maintenance planning with scoped inputs, evidence and acceptance tests."
+---
+# Facilities maintenance planning
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/content.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map assets, inspections, responsible owners and escalation.
+4. Review overdue critical inspections and qualified contractor requirements.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-clinical-study-reporting
+description: "Apply Clinical study reporting quality with scoped inputs, evidence and acceptance tests."
+---
+# Clinical study reporting quality
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://equator-network.org/reporting-guidelines/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Select EQUATOR guideline by study design, trace population and endpoints.
+4. Check missing reporting items without treating completeness as validity.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-clinical-diagnostic-accuracy
+description: "Apply Diagnostic accuracy evidence with scoped inputs, evidence and acceptance tests."
+---
+# Diagnostic accuracy evidence
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Extract reference standard, prevalence and threshold from studies.
+4. Recalculate sensitivity and specificity and examine spectrum bias.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-pharmacovigilance
+description: "Apply Pharmacovigilance evidence triage with scoped inputs, evidence and acceptance tests."
+---
+# Pharmacovigilance evidence triage
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Organize adverse event reports and exposure chronology.
+4. Distinguish signal from causality and refer clinical decisions to professionals.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-health-economic-evidence
+description: "Apply Health economic evidence appraisal with scoped inputs, evidence and acceptance tests."
+---
+# Health economic evidence appraisal
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Identify perspective, horizon, comparator and cost units.
+4. Test discounting and sensitivity assumptions; do not recommend individual treatment.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-food-haccp
+description: "Apply Food hygiene and HACCP review with scoped inputs, evidence and acceptance tests."
+---
+# Food hygiene and HACCP review
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.fao.org/good-hygiene-practices-haccp-toolbox/haccp/introduction-to-haccp/en as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map process, hazards, validated control limits and monitoring.
+4. Check corrective action records against FAO guidance and local rules.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-food-labeling
+description: "Apply Food labeling evidence review with scoped inputs, evidence and acceptance tests."
+---
+# Food labeling evidence review
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Identify ingredients, allergens, claims and jurisdiction.
+4. Reconcile label with formulation and refer approval to qualified personnel.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-agri-ipm
+description: "Apply Integrated pest management research with scoped inputs, evidence and acceptance tests."
+---
+# Integrated pest management research
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Identify crop, pest, monitoring threshold and nonchemical options.
+4. Check field evidence and local label restrictions; avoid hazardous recipes.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-soil-water-balance
+description: "Apply Soil and irrigation water balance with scoped inputs, evidence and acceptance tests."
+---
+# Soil and irrigation water balance
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Estimate soil capacity, crop demand and effective rainfall.
+4. Check mass balance and measured moisture trends.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-animal-welfare-audit
+description: "Apply Animal welfare evidence audit with scoped inputs, evidence and acceptance tests."
+---
+# Animal welfare evidence audit
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Review species-specific welfare indicators and veterinary oversight.
+4. Distinguish observations from diagnosis and escalate concerns.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-environmental-lca
+description: "Apply Environmental life cycle assessment with scoped inputs, evidence and acceptance tests."
+---
+# Environmental life cycle assessment
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define functional unit, boundary, inventory and allocation.
+4. Run sensitivity analysis and check mass/energy consistency.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-environmental-remediation
+description: "Apply Contaminated site evidence assessment with scoped inputs, evidence and acceptance tests."
+---
+# Contaminated site evidence assessment
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Identify pollutants, pathways, receptors and authorized sample data.
+4. Check detection limits and spatial uncertainty; refer remediation to specialists.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-disaster-logistics
+description: "Apply Disaster relief logistics planning with scoped inputs, evidence and acceptance tests."
+---
+# Disaster relief logistics planning
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.cochrane.org/handbook as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map needs, accessibility, stock, routing and coordination.
+4. Stress-test disruptions and prioritize verified humanitarian constraints.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-causal-inference
+description: "Apply Causal inference identification with scoped inputs, evidence and acceptance tests."
+---
+# Causal inference identification
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Specify DAG, estimand, confounders and identification assumptions.
+4. Test sensitivity to unmeasured confounding and avoid causal claims from association.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-time-series
+description: "Apply Time series forecasting and backtesting with scoped inputs, evidence and acceptance tests."
+---
+# Time series forecasting and backtesting
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Use chronological splits and seasonal baseline; specify horizon.
+4. Compare rolling forecast error without future leakage.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-survival-analysis
+description: "Apply Survival analysis methods with scoped inputs, evidence and acceptance tests."
+---
+# Survival analysis methods
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define event, censoring, time origin and risk set.
+4. Check proportional hazards assumptions and report uncertainty.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-inverse-problems
+description: "Apply Inverse problems regularization with scoped inputs, evidence and acceptance tests."
+---
+# Inverse problems regularization
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Form forward model and ill-conditioning assumptions.
+4. Use synthetic truth and regularization sensitivity.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-pde-discretization
+description: "Apply PDE discretization and convergence with scoped inputs, evidence and acceptance tests."
+---
+# PDE discretization and convergence
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Choose mesh, boundary conditions and stable time integration.
+4. Perform mesh refinement and conservation checks.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-uncertainty-propagation
+description: "Apply Uncertainty propagation and calibration with scoped inputs, evidence and acceptance tests."
+---
+# Uncertainty propagation and calibration
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Track distributions, covariance and units through model.
+4. Compare analytic and Monte Carlo uncertainty estimates.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-statistical-mechanics-computation
+description: "Apply Statistical mechanics computational experiments with scoped inputs, evidence and acceptance tests."
+---
+# Statistical mechanics computational experiments
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define ensemble, energy model and sampling strategy.
+4. Check equilibration, autocorrelation and known limiting cases.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-computational-materials
+description: "Apply Computational materials modeling with scoped inputs, evidence and acceptance tests."
+---
+# Computational materials modeling
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Choose model scale and potentials based on target property.
+4. Compare convergence and validation against reference measurements.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-geospatial-projections
+description: "Apply Geospatial coordinate transformations with scoped inputs, evidence and acceptance tests."
+---
+# Geospatial coordinate transformations
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Record CRS, datum, units and axis order.
+4. Test known control points and roundtrip errors.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-remote-sensing-classification
+description: "Apply Remote sensing classification QA with scoped inputs, evidence and acceptance tests."
+---
+# Remote sensing classification QA
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define sensor calibration, cloud masks and class labels.
+4. Check spatially separated validation and class-wise errors.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-acoustic-measurement
+description: "Apply Room acoustics measurement with scoped inputs, evidence and acceptance tests."
+---
+# Room acoustics measurement
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Specify calibration, microphone placement and impulse response.
+4. Compare repeat measurements and report uncertainty.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-scientific-data-provenance
+description: "Apply Scientific data provenance and FAIR with scoped inputs, evidence and acceptance tests."
+---
+# Scientific data provenance and FAIR
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://csed.acm.org/knowledge-areas/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Record identifiers, metadata, license and transformations.
+4. Reproduce a derived result from archived inputs and checksums.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-editorial-factcheck
+description: "Apply Editorial fact checking and corrections with scoped inputs, evidence and acceptance tests."
+---
+# Editorial fact checking and corrections
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Extract verifiable claims and distinguish quotations and allegations.
+4. Crosscheck primary records and maintain correction log.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-technical-localization
+description: "Apply Technical localization terminology QA with scoped inputs, evidence and acceptance tests."
+---
+# Technical localization terminology QA
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Build glossary, context examples and locale format rules.
+4. Check placeholders, plural rules and roundtrip layout.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-accessible-documents
+description: "Apply Accessible document publishing with scoped inputs, evidence and acceptance tests."
+---
+# Accessible document publishing
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Plan headings, reading order, meaningful alt text and table semantics.
+4. Test keyboard, screen reader and export with available tools.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-broadcast-delivery
+description: "Apply Broadcast media delivery QC with scoped inputs, evidence and acceptance tests."
+---
+# Broadcast media delivery QC
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Identify target codec, audio loudness, captions and frame standard.
+4. Inspect metadata, sync and playback on reference output.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-color-pipeline
+description: "Apply Scene-referred color pipeline with scoped inputs, evidence and acceptance tests."
+---
+# Scene-referred color pipeline
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Track camera encoding, working space, transforms and display targets.
+4. Verify color bars and avoid double transform or clipping.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-procedural-art
+description: "Apply Procedural asset pipeline with scoped inputs, evidence and acceptance tests."
+---
+# Procedural asset pipeline
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define parameter ranges, seeds and export contract.
+4. Regenerate assets and compare topology and performance budgets.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-rigging-animation
+description: "Apply Character rigging and animation QA with scoped inputs, evidence and acceptance tests."
+---
+# Character rigging and animation QA
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define skeleton, constraints, deformers and animation controls.
+4. Test extreme poses and export retargeting.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-interactive-exhibit
+description: "Apply Interactive exhibit design with scoped inputs, evidence and acceptance tests."
+---
+# Interactive exhibit design
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map audience, accessibility, sensors and environmental constraints.
+4. Test latency, failure recovery and safe physical interaction.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-print-production
+description: "Apply Print production preflight with scoped inputs, evidence and acceptance tests."
+---
+# Print production preflight
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Specify bleed, trim, resolution, ink profile and font embedding.
+4. Inspect proofs and verify file against printer requirements.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-music-arrangement
+description: "Apply Music arrangement and scoring with scoped inputs, evidence and acceptance tests."
+---
+# Music arrangement and scoring
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define meter, key, instrumentation and expressive intent.
+4. Check playable ranges, voice leading and source rights.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-user-research-ethics
+description: "Apply User research consent and synthesis with scoped inputs, evidence and acceptance tests."
+---
+# User research consent and synthesis
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define sampling, interview plan, consent and privacy.
+4. Trace themes to deidentified observations and counterexamples.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-crisis-communication
+description: "Apply Crisis communication verification with scoped inputs, evidence and acceptance tests."
+---
+# Crisis communication verification
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.w3.org/TR/WCAG22/ as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Identify confirmed facts, owners, audience and update cadence.
+4. Review message for unsupported claims and escalation clarity.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-read-only-execution
+description: "Apply Read-only parallel QA execution with scoped inputs, evidence and acceptance tests."
+---
+# Read-only parallel QA execution
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Use an explicit registry of local read-only operations; reject unknown actions and writes.
+4. Verify result ordering, concurrency bound and dependency blocking.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-held-out-evaluation
+description: "Apply Held-out skill evaluation design with scoped inputs, evidence and acceptance tests."
+---
+# Held-out skill evaluation design
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Freeze benchmark data and separate development cases from evaluation cases.
+4. Compare baseline and candidate with uncertainty, preserve failures.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-multimodal-evaluation
+description: "Apply Multimodal evaluation design with scoped inputs, evidence and acceptance tests."
+---
+# Multimodal evaluation design
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Define task inputs, modalities, human rubric and grounding criteria.
+4. Test missing modality and ambiguous content cases.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-retrieval-grounding
+description: "Apply Retrieval grounding verification with scoped inputs, evidence and acceptance tests."
+---
+# Retrieval grounding verification
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map answer claims to retrieved passages and source dates.
+4. Measure supported and unsupported claims on labeled cases.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-agent-budget-control
+description: "Apply Agent resource and budget control with scoped inputs, evidence and acceptance tests."
+---
+# Agent resource and budget control
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Set time, tokens, tool limits and stop conditions.
+4. Test limit exhaustion and ensure graceful partial results.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-tool-result-validation
+description: "Apply Tool result schema and error validation with scoped inputs, evidence and acceptance tests."
+---
+# Tool result schema and error validation
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Validate response shape, status, provenance and side effects.
+4. Test missing fields, malformed data and unknown outcomes.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-skill-deduplication
+description: "Apply Skill duplication and semantic review with scoped inputs, evidence and acceptance tests."
+---
+# Skill duplication and semantic review
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Compare normalized titles and content overlap while preserving distinct workflows.
+4. Report candidate duplicates without automatically deleting files.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-skill-coverage-audit
+description: "Apply Skill coverage gap audit with scoped inputs, evidence and acceptance tests."
+---
+# Skill coverage gap audit
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Map catalogue to external taxonomy and classify missing, partial and mapped topics.
+4. Review coverage with explicit scope and independent samples.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-cross-skill-conflict
+description: "Apply Cross-skill instruction conflict handling with scoped inputs, evidence and acceptance tests."
+---
+# Cross-skill instruction conflict handling
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Rank applicable guidance by authority, scope and risk; document incompatible advice.
+4. Test conflicting requirements with safe resolution examples.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-source-lifecycle
+description: "Apply Source lifecycle and freshness register with scoped inputs, evidence and acceptance tests."
+---
+# Source lifecycle and freshness register
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.onetcenter.org/database.html as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Record publisher, URL, version, retrieval date, license and review trigger.
+4. Flag missing provenance and stale review dates without assuming source truth.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-artifact-reproducibility
+description: "Apply Artifact reproducibility and environment lock with scoped inputs, evidence and acceptance tests."
+---
+# Artifact reproducibility and environment lock
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Record tool versions, inputs and build steps without storing secrets.
+4. Rebuild from clean inputs and compare deterministic outputs or tolerances.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.
+
+
+---
+name: ruun-v13-agent-incident-review
+description: "Apply Agent incident and near-miss review with scoped inputs, evidence and acceptance tests."
+---
+# Agent incident and near-miss review
+
+## Workflow
+1. Establish task-specific objective, constraints, target versions, authority, inputs, baseline and acceptance criteria. Inspect existing work and preserve user changes.
+2. Use https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence as a starting reference for the domain; retrieve applicable primary technical standards, local rules and tool documentation before use. A reference listing is not proof of a specific claim.
+3. Capture actual effects, root causes and corrective controls without personal data.
+4. Add regression case and verify failed actions remain reported.
+5. Produce a traceable result with assumptions, source/version, expected versus observed evidence, uncertainty and remaining issues. Use PASS only for actual successful checks; otherwise FAIL, BLOCKED or NOT RUN.
+
+## Safety and handoff
+Use authorized data and environments, minimize personal data, preserve licenses and professional boundaries. For high-impact work require appropriate qualified review and reversible changes; never imply that this workflow confers a professional license.

@@ -54,3 +54,7 @@ Total: 857; 748 previous files preserved. This is not all knowledge. Occupationa
 
 ## v12 extension
 990 skills (857 preserved, 133 new). Run `python orchestrator.py plan tasks.json` to compute dependency/resource-safe waves; `python -m unittest -v test_orchestrator.py` for planner tests. Planner does not invoke LLMs, apps or external tools.
+
+
+## v13 extension
+1086 skills; 990 unchanged and 96 new. See GAP_AUDIT.md and RUNTIME_GUIDE.md. The executor runs registered read-only local QA checks, not arbitrary agents or commands.

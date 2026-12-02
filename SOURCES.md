@@ -136,3 +136,20 @@ Original workflows; no complete third-party datasets or course contents imported
 - Kubernetes: https://kubernetes.io/docs/
 - Agent Skills: https://agentskills.io/specification
 REA references only; upstream implementation not installed or vendored.
+
+
+## v13 research starting points (reviewed 2026-12-02; verify versions and applicability for each task)
+- ACM CS2023 knowledge areas: https://csed.acm.org/knowledge-areas/
+- SFIA 9 skills directory: https://sfia-online.org/en/sfia-9/skills
+- O*NET content model: https://www.onetcenter.org/content.html
+- NIST generative AI risk profile: https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence
+- NIST incident response: https://csrc.nist.gov/projects/incident-response
+- NIST PQC publications: https://csrc.nist.gov/Projects/post-quantum-cryptography/publications
+- NIST smart manufacturing: https://www.nist.gov/programs-projects/digital-thread-smart-manufacturing
+- OpenMP specifications: https://www.openmp.org/specifications/
+- Cochrane handbook: https://www.cochrane.org/handbook
+- EQUATOR reporting guidelines: https://equator-network.org/reporting-guidelines/
+- FAO HACCP: https://www.fao.org/good-hygiene-practices-haccp-toolbox/haccp/introduction-to-haccp/en
+- W3C WCAG 2.2: https://www.w3.org/TR/WCAG22/
+- NASA systems engineering handbook appendix: https://www.nasa.gov/reference/system-engineering-handbook-appendix/
+Original task workflows, not a full reproduction or licensed import of the frameworks.

@@ -1189,5 +1189,677 @@
     "required": [
       "ruun-v12-release-evals"
     ]
+  },
+  {
+    "id": "v13-hpc-mpi",
+    "query": "Task: MPI distributed HPC",
+    "required": [
+      "ruun-v13-hpc-mpi"
+    ]
+  },
+  {
+    "id": "v13-hpc-openmp",
+    "query": "Task: OpenMP shared memory",
+    "required": [
+      "ruun-v13-hpc-openmp"
+    ]
+  },
+  {
+    "id": "v13-accelerator-portability",
+    "query": "Task: GPU accelerator portability",
+    "required": [
+      "ruun-v13-accelerator-portability"
+    ]
+  },
+  {
+    "id": "v13-vectorization",
+    "query": "Task: SIMD vectorization",
+    "required": [
+      "ruun-v13-vectorization"
+    ]
+  },
+  {
+    "id": "v13-memory-hierarchy",
+    "query": "Task: CPU cache and NUMA locality",
+    "required": [
+      "ruun-v13-memory-hierarchy"
+    ]
+  },
+  {
+    "id": "v13-distributed-consensus",
+    "query": "Task: Consensus protocol verification",
+    "required": [
+      "ruun-v13-distributed-consensus"
+    ]
+  },
+  {
+    "id": "v13-database-internals",
+    "query": "Task: Database storage engine internals",
+    "required": [
+      "ruun-v13-database-internals"
+    ]
+  },
+  {
+    "id": "v13-formal-types",
+    "query": "Task: Type theory and semantics",
+    "required": [
+      "ruun-v13-formal-types"
+    ]
+  },
+  {
+    "id": "v13-algorithm-complexity",
+    "query": "Task: Computational complexity analysis",
+    "required": [
+      "ruun-v13-algorithm-complexity"
+    ]
+  },
+  {
+    "id": "v13-constraint-solving",
+    "query": "Task: SAT SMT and constraint programming",
+    "required": [
+      "ruun-v13-constraint-solving"
+    ]
+  },
+  {
+    "id": "v13-computational-geometry",
+    "query": "Task: Computational geometry robustness",
+    "required": [
+      "ruun-v13-computational-geometry"
+    ]
+  },
+  {
+    "id": "v13-computer-vision-geometry",
+    "query": "Task: Multiview vision geometry",
+    "required": [
+      "ruun-v13-computer-vision-geometry"
+    ]
+  },
+  {
+    "id": "v13-pqc-migration",
+    "query": "Task: Post-quantum cryptography migration",
+    "required": [
+      "ruun-v13-pqc-migration"
+    ]
+  },
+  {
+    "id": "v13-incident-tabletop",
+    "query": "Task: Incident response tabletop",
+    "required": [
+      "ruun-v13-incident-tabletop"
+    ]
+  },
+  {
+    "id": "v13-sbom-attestation",
+    "query": "Task: SBOM provenance and attestations",
+    "required": [
+      "ruun-v13-sbom-attestation"
+    ]
+  },
+  {
+    "id": "v13-secure-update",
+    "query": "Task: Signed software update lifecycle",
+    "required": [
+      "ruun-v13-secure-update"
+    ]
+  },
+  {
+    "id": "v13-identity-federation",
+    "query": "Task: Identity federation and passkeys",
+    "required": [
+      "ruun-v13-identity-federation"
+    ]
+  },
+  {
+    "id": "v13-privacy-engineering",
+    "query": "Task: Privacy engineering data minimization",
+    "required": [
+      "ruun-v13-privacy-engineering"
+    ]
+  },
+  {
+    "id": "v13-threat-modeling",
+    "query": "Task: Threat modeling trust boundaries",
+    "required": [
+      "ruun-v13-threat-modeling"
+    ]
+  },
+  {
+    "id": "v13-forensic-preservation",
+    "query": "Task: Digital evidence chain of custody",
+    "required": [
+      "ruun-v13-forensic-preservation"
+    ]
+  },
+  {
+    "id": "v13-resilience-budget",
+    "query": "Task: Service resilience and error budgets",
+    "required": [
+      "ruun-v13-resilience-budget"
+    ]
+  },
+  {
+    "id": "v13-finops",
+    "query": "Task: FinOps cost allocation",
+    "required": [
+      "ruun-v13-finops"
+    ]
+  },
+  {
+    "id": "v13-network-routing",
+    "query": "Task: Network routing and segmentation QA",
+    "required": [
+      "ruun-v13-network-routing"
+    ]
+  },
+  {
+    "id": "v13-backup-object-lock",
+    "query": "Task: Immutable backup recovery exercises",
+    "required": [
+      "ruun-v13-backup-object-lock"
+    ]
+  },
+  {
+    "id": "v13-rtl-verification",
+    "query": "Task: RTL verification and clock domains",
+    "required": [
+      "ruun-v13-rtl-verification"
+    ]
+  },
+  {
+    "id": "v13-asic-flow",
+    "query": "Task: ASIC physical design review",
+    "required": [
+      "ruun-v13-asic-flow"
+    ]
+  },
+  {
+    "id": "v13-pcb-si-pi",
+    "query": "Task: PCB signal and power integrity",
+    "required": [
+      "ruun-v13-pcb-si-pi"
+    ]
+  },
+  {
+    "id": "v13-emc-precompliance",
+    "query": "Task: EMC precompliance engineering",
+    "required": [
+      "ruun-v13-emc-precompliance"
+    ]
+  },
+  {
+    "id": "v13-industrial-plc",
+    "query": "Task: PLC and SCADA documentation",
+    "required": [
+      "ruun-v13-industrial-plc"
+    ]
+  },
+  {
+    "id": "v13-manufacturing-dfm",
+    "query": "Task: Design for manufacturing and assembly",
+    "required": [
+      "ruun-v13-manufacturing-dfm"
+    ]
+  },
+  {
+    "id": "v13-cnc-process",
+    "query": "Task: CNC machining process planning",
+    "required": [
+      "ruun-v13-cnc-process"
+    ]
+  },
+  {
+    "id": "v13-additive-manufacturing",
+    "query": "Task: Additive manufacturing qualification",
+    "required": [
+      "ruun-v13-additive-manufacturing"
+    ]
+  },
+  {
+    "id": "v13-metrology-gage",
+    "query": "Task: Gage R&R and measurement systems",
+    "required": [
+      "ruun-v13-metrology-gage"
+    ]
+  },
+  {
+    "id": "v13-industrial-maintenance",
+    "query": "Task: Condition based maintenance",
+    "required": [
+      "ruun-v13-industrial-maintenance"
+    ]
+  },
+  {
+    "id": "v13-supply-quality",
+    "query": "Task: Supplier quality and traceability",
+    "required": [
+      "ruun-v13-supply-quality"
+    ]
+  },
+  {
+    "id": "v13-circular-manufacturing",
+    "query": "Task: Product life cycle and circularity",
+    "required": [
+      "ruun-v13-circular-manufacturing"
+    ]
+  },
+  {
+    "id": "v13-workforce-capacity",
+    "query": "Task: Workforce capacity planning",
+    "required": [
+      "ruun-v13-workforce-capacity"
+    ]
+  },
+  {
+    "id": "v13-service-blueprint",
+    "query": "Task: Service blueprint design",
+    "required": [
+      "ruun-v13-service-blueprint"
+    ]
+  },
+  {
+    "id": "v13-records-retention",
+    "query": "Task: Records retention and archival governance",
+    "required": [
+      "ruun-v13-records-retention"
+    ]
+  },
+  {
+    "id": "v13-public-procurement",
+    "query": "Task: Public procurement process review",
+    "required": [
+      "ruun-v13-public-procurement"
+    ]
+  },
+  {
+    "id": "v13-contract-deliverables",
+    "query": "Task: Contract deliverable administration",
+    "required": [
+      "ruun-v13-contract-deliverables"
+    ]
+  },
+  {
+    "id": "v13-insurance-claims",
+    "query": "Task: Insurance claim documentation",
+    "required": [
+      "ruun-v13-insurance-claims"
+    ]
+  },
+  {
+    "id": "v13-treasury-cash",
+    "query": "Task: Treasury cash forecasting",
+    "required": [
+      "ruun-v13-treasury-cash"
+    ]
+  },
+  {
+    "id": "v13-inventory-operations",
+    "query": "Task: Inventory cycle counting",
+    "required": [
+      "ruun-v13-inventory-operations"
+    ]
+  },
+  {
+    "id": "v13-transport-dispatch",
+    "query": "Task: Transport dispatch scheduling",
+    "required": [
+      "ruun-v13-transport-dispatch"
+    ]
+  },
+  {
+    "id": "v13-hospitality-yield",
+    "query": "Task: Hospitality capacity and revenue planning",
+    "required": [
+      "ruun-v13-hospitality-yield"
+    ]
+  },
+  {
+    "id": "v13-nonprofit-programs",
+    "query": "Task: Nonprofit program evaluation",
+    "required": [
+      "ruun-v13-nonprofit-programs"
+    ]
+  },
+  {
+    "id": "v13-facilities-management",
+    "query": "Task: Facilities maintenance planning",
+    "required": [
+      "ruun-v13-facilities-management"
+    ]
+  },
+  {
+    "id": "v13-clinical-study-reporting",
+    "query": "Task: Clinical study reporting quality",
+    "required": [
+      "ruun-v13-clinical-study-reporting"
+    ]
+  },
+  {
+    "id": "v13-clinical-diagnostic-accuracy",
+    "query": "Task: Diagnostic accuracy evidence",
+    "required": [
+      "ruun-v13-clinical-diagnostic-accuracy"
+    ]
+  },
+  {
+    "id": "v13-pharmacovigilance",
+    "query": "Task: Pharmacovigilance evidence triage",
+    "required": [
+      "ruun-v13-pharmacovigilance"
+    ]
+  },
+  {
+    "id": "v13-health-economic-evidence",
+    "query": "Task: Health economic evidence appraisal",
+    "required": [
+      "ruun-v13-health-economic-evidence"
+    ]
+  },
+  {
+    "id": "v13-food-haccp",
+    "query": "Task: Food hygiene and HACCP review",
+    "required": [
+      "ruun-v13-food-haccp"
+    ]
+  },
+  {
+    "id": "v13-food-labeling",
+    "query": "Task: Food labeling evidence review",
+    "required": [
+      "ruun-v13-food-labeling"
+    ]
+  },
+  {
+    "id": "v13-agri-ipm",
+    "query": "Task: Integrated pest management research",
+    "required": [
+      "ruun-v13-agri-ipm"
+    ]
+  },
+  {
+    "id": "v13-soil-water-balance",
+    "query": "Task: Soil and irrigation water balance",
+    "required": [
+      "ruun-v13-soil-water-balance"
+    ]
+  },
+  {
+    "id": "v13-animal-welfare-audit",
+    "query": "Task: Animal welfare evidence audit",
+    "required": [
+      "ruun-v13-animal-welfare-audit"
+    ]
+  },
+  {
+    "id": "v13-environmental-lca",
+    "query": "Task: Environmental life cycle assessment",
+    "required": [
+      "ruun-v13-environmental-lca"
+    ]
+  },
+  {
+    "id": "v13-environmental-remediation",
+    "query": "Task: Contaminated site evidence assessment",
+    "required": [
+      "ruun-v13-environmental-remediation"
+    ]
+  },
+  {
+    "id": "v13-disaster-logistics",
+    "query": "Task: Disaster relief logistics planning",
+    "required": [
+      "ruun-v13-disaster-logistics"
+    ]
+  },
+  {
+    "id": "v13-causal-inference",
+    "query": "Task: Causal inference identification",
+    "required": [
+      "ruun-v13-causal-inference"
+    ]
+  },
+  {
+    "id": "v13-time-series",
+    "query": "Task: Time series forecasting and backtesting",
+    "required": [
+      "ruun-v13-time-series"
+    ]
+  },
+  {
+    "id": "v13-survival-analysis",
+    "query": "Task: Survival analysis methods",
+    "required": [
+      "ruun-v13-survival-analysis"
+    ]
+  },
+  {
+    "id": "v13-inverse-problems",
+    "query": "Task: Inverse problems regularization",
+    "required": [
+      "ruun-v13-inverse-problems"
+    ]
+  },
+  {
+    "id": "v13-pde-discretization",
+    "query": "Task: PDE discretization and convergence",
+    "required": [
+      "ruun-v13-pde-discretization"
+    ]
+  },
+  {
+    "id": "v13-uncertainty-propagation",
+    "query": "Task: Uncertainty propagation and calibration",
+    "required": [
+      "ruun-v13-uncertainty-propagation"
+    ]
+  },
+  {
+    "id": "v13-statistical-mechanics-computation",
+    "query": "Task: Statistical mechanics computational experiments",
+    "required": [
+      "ruun-v13-statistical-mechanics-computation"
+    ]
+  },
+  {
+    "id": "v13-computational-materials",
+    "query": "Task: Computational materials modeling",
+    "required": [
+      "ruun-v13-computational-materials"
+    ]
+  },
+  {
+    "id": "v13-geospatial-projections",
+    "query": "Task: Geospatial coordinate transformations",
+    "required": [
+      "ruun-v13-geospatial-projections"
+    ]
+  },
+  {
+    "id": "v13-remote-sensing-classification",
+    "query": "Task: Remote sensing classification QA",
+    "required": [
+      "ruun-v13-remote-sensing-classification"
+    ]
+  },
+  {
+    "id": "v13-acoustic-measurement",
+    "query": "Task: Room acoustics measurement",
+    "required": [
+      "ruun-v13-acoustic-measurement"
+    ]
+  },
+  {
+    "id": "v13-scientific-data-provenance",
+    "query": "Task: Scientific data provenance and FAIR",
+    "required": [
+      "ruun-v13-scientific-data-provenance"
+    ]
+  },
+  {
+    "id": "v13-editorial-factcheck",
+    "query": "Task: Editorial fact checking and corrections",
+    "required": [
+      "ruun-v13-editorial-factcheck"
+    ]
+  },
+  {
+    "id": "v13-technical-localization",
+    "query": "Task: Technical localization terminology QA",
+    "required": [
+      "ruun-v13-technical-localization"
+    ]
+  },
+  {
+    "id": "v13-accessible-documents",
+    "query": "Task: Accessible document publishing",
+    "required": [
+      "ruun-v13-accessible-documents"
+    ]
+  },
+  {
+    "id": "v13-broadcast-delivery",
+    "query": "Task: Broadcast media delivery QC",
+    "required": [
+      "ruun-v13-broadcast-delivery"
+    ]
+  },
+  {
+    "id": "v13-color-pipeline",
+    "query": "Task: Scene-referred color pipeline",
+    "required": [
+      "ruun-v13-color-pipeline"
+    ]
+  },
+  {
+    "id": "v13-procedural-art",
+    "query": "Task: Procedural asset pipeline",
+    "required": [
+      "ruun-v13-procedural-art"
+    ]
+  },
+  {
+    "id": "v13-rigging-animation",
+    "query": "Task: Character rigging and animation QA",
+    "required": [
+      "ruun-v13-rigging-animation"
+    ]
+  },
+  {
+    "id": "v13-interactive-exhibit",
+    "query": "Task: Interactive exhibit design",
+    "required": [
+      "ruun-v13-interactive-exhibit"
+    ]
+  },
+  {
+    "id": "v13-print-production",
+    "query": "Task: Print production preflight",
+    "required": [
+      "ruun-v13-print-production"
+    ]
+  },
+  {
+    "id": "v13-music-arrangement",
+    "query": "Task: Music arrangement and scoring",
+    "required": [
+      "ruun-v13-music-arrangement"
+    ]
+  },
+  {
+    "id": "v13-user-research-ethics",
+    "query": "Task: User research consent and synthesis",
+    "required": [
+      "ruun-v13-user-research-ethics"
+    ]
+  },
+  {
+    "id": "v13-crisis-communication",
+    "query": "Task: Crisis communication verification",
+    "required": [
+      "ruun-v13-crisis-communication"
+    ]
+  },
+  {
+    "id": "v13-read-only-execution",
+    "query": "Task: Read-only parallel QA execution",
+    "required": [
+      "ruun-v13-read-only-execution"
+    ]
+  },
+  {
+    "id": "v13-held-out-evaluation",
+    "query": "Task: Held-out skill evaluation design",
+    "required": [
+      "ruun-v13-held-out-evaluation"
+    ]
+  },
+  {
+    "id": "v13-multimodal-evaluation",
+    "query": "Task: Multimodal evaluation design",
+    "required": [
+      "ruun-v13-multimodal-evaluation"
+    ]
+  },
+  {
+    "id": "v13-retrieval-grounding",
+    "query": "Task: Retrieval grounding verification",
+    "required": [
+      "ruun-v13-retrieval-grounding"
+    ]
+  },
+  {
+    "id": "v13-agent-budget-control",
+    "query": "Task: Agent resource and budget control",
+    "required": [
+      "ruun-v13-agent-budget-control"
+    ]
+  },
+  {
+    "id": "v13-tool-result-validation",
+    "query": "Task: Tool result schema and error validation",
+    "required": [
+      "ruun-v13-tool-result-validation"
+    ]
+  },
+  {
+    "id": "v13-skill-deduplication",
+    "query": "Task: Skill duplication and semantic review",
+    "required": [
+      "ruun-v13-skill-deduplication"
+    ]
+  },
+  {
+    "id": "v13-skill-coverage-audit",
+    "query": "Task: Skill coverage gap audit",
+    "required": [
+      "ruun-v13-skill-coverage-audit"
+    ]
+  },
+  {
+    "id": "v13-cross-skill-conflict",
+    "query": "Task: Cross-skill instruction conflict handling",
+    "required": [
+      "ruun-v13-cross-skill-conflict"
+    ]
+  },
+  {
+    "id": "v13-source-lifecycle",
+    "query": "Task: Source lifecycle and freshness register",
+    "required": [
+      "ruun-v13-source-lifecycle"
+    ]
+  },
+  {
+    "id": "v13-artifact-reproducibility",
+    "query": "Task: Artifact reproducibility and environment lock",
+    "required": [
+      "ruun-v13-artifact-reproducibility"
+    ]
+  },
+  {
+    "id": "v13-agent-incident-review",
+    "query": "Task: Agent incident and near-miss review",
+    "required": [
+      "ruun-v13-agent-incident-review"
+    ]
   }
 ]

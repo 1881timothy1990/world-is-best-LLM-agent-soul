@@ -5379,6 +5379,526 @@
       "id": "category-v12-orchestration",
       "type": "category",
       "title": "Orchestration"
+    },
+    {
+      "id": "ruun-v13-hpc-mpi",
+      "type": "skill",
+      "title": "MPI distributed HPC"
+    },
+    {
+      "id": "ruun-v13-hpc-openmp",
+      "type": "skill",
+      "title": "OpenMP shared memory"
+    },
+    {
+      "id": "ruun-v13-accelerator-portability",
+      "type": "skill",
+      "title": "GPU accelerator portability"
+    },
+    {
+      "id": "ruun-v13-vectorization",
+      "type": "skill",
+      "title": "SIMD vectorization"
+    },
+    {
+      "id": "ruun-v13-memory-hierarchy",
+      "type": "skill",
+      "title": "CPU cache and NUMA locality"
+    },
+    {
+      "id": "ruun-v13-distributed-consensus",
+      "type": "skill",
+      "title": "Consensus protocol verification"
+    },
+    {
+      "id": "ruun-v13-database-internals",
+      "type": "skill",
+      "title": "Database storage engine internals"
+    },
+    {
+      "id": "ruun-v13-formal-types",
+      "type": "skill",
+      "title": "Type theory and semantics"
+    },
+    {
+      "id": "ruun-v13-algorithm-complexity",
+      "type": "skill",
+      "title": "Computational complexity analysis"
+    },
+    {
+      "id": "ruun-v13-constraint-solving",
+      "type": "skill",
+      "title": "SAT SMT and constraint programming"
+    },
+    {
+      "id": "ruun-v13-computational-geometry",
+      "type": "skill",
+      "title": "Computational geometry robustness"
+    },
+    {
+      "id": "ruun-v13-computer-vision-geometry",
+      "type": "skill",
+      "title": "Multiview vision geometry"
+    },
+    {
+      "id": "ruun-v13-pqc-migration",
+      "type": "skill",
+      "title": "Post-quantum cryptography migration"
+    },
+    {
+      "id": "ruun-v13-incident-tabletop",
+      "type": "skill",
+      "title": "Incident response tabletop"
+    },
+    {
+      "id": "ruun-v13-sbom-attestation",
+      "type": "skill",
+      "title": "SBOM provenance and attestations"
+    },
+    {
+      "id": "ruun-v13-secure-update",
+      "type": "skill",
+      "title": "Signed software update lifecycle"
+    },
+    {
+      "id": "ruun-v13-identity-federation",
+      "type": "skill",
+      "title": "Identity federation and passkeys"
+    },
+    {
+      "id": "ruun-v13-privacy-engineering",
+      "type": "skill",
+      "title": "Privacy engineering data minimization"
+    },
+    {
+      "id": "ruun-v13-threat-modeling",
+      "type": "skill",
+      "title": "Threat modeling trust boundaries"
+    },
+    {
+      "id": "ruun-v13-forensic-preservation",
+      "type": "skill",
+      "title": "Digital evidence chain of custody"
+    },
+    {
+      "id": "ruun-v13-resilience-budget",
+      "type": "skill",
+      "title": "Service resilience and error budgets"
+    },
+    {
+      "id": "ruun-v13-finops",
+      "type": "skill",
+      "title": "FinOps cost allocation"
+    },
+    {
+      "id": "ruun-v13-network-routing",
+      "type": "skill",
+      "title": "Network routing and segmentation QA"
+    },
+    {
+      "id": "ruun-v13-backup-object-lock",
+      "type": "skill",
+      "title": "Immutable backup recovery exercises"
+    },
+    {
+      "id": "ruun-v13-rtl-verification",
+      "type": "skill",
+      "title": "RTL verification and clock domains"
+    },
+    {
+      "id": "ruun-v13-asic-flow",
+      "type": "skill",
+      "title": "ASIC physical design review"
+    },
+    {
+      "id": "ruun-v13-pcb-si-pi",
+      "type": "skill",
+      "title": "PCB signal and power integrity"
+    },
+    {
+      "id": "ruun-v13-emc-precompliance",
+      "type": "skill",
+      "title": "EMC precompliance engineering"
+    },
+    {
+      "id": "ruun-v13-industrial-plc",
+      "type": "skill",
+      "title": "PLC and SCADA documentation"
+    },
+    {
+      "id": "ruun-v13-manufacturing-dfm",
+      "type": "skill",
+      "title": "Design for manufacturing and assembly"
+    },
+    {
+      "id": "ruun-v13-cnc-process",
+      "type": "skill",
+      "title": "CNC machining process planning"
+    },
+    {
+      "id": "ruun-v13-additive-manufacturing",
+      "type": "skill",
+      "title": "Additive manufacturing qualification"
+    },
+    {
+      "id": "ruun-v13-metrology-gage",
+      "type": "skill",
+      "title": "Gage R&R and measurement systems"
+    },
+    {
+      "id": "ruun-v13-industrial-maintenance",
+      "type": "skill",
+      "title": "Condition based maintenance"
+    },
+    {
+      "id": "ruun-v13-supply-quality",
+      "type": "skill",
+      "title": "Supplier quality and traceability"
+    },
+    {
+      "id": "ruun-v13-circular-manufacturing",
+      "type": "skill",
+      "title": "Product life cycle and circularity"
+    },
+    {
+      "id": "ruun-v13-workforce-capacity",
+      "type": "skill",
+      "title": "Workforce capacity planning"
+    },
+    {
+      "id": "ruun-v13-service-blueprint",
+      "type": "skill",
+      "title": "Service blueprint design"
+    },
+    {
+      "id": "ruun-v13-records-retention",
+      "type": "skill",
+      "title": "Records retention and archival governance"
+    },
+    {
+      "id": "ruun-v13-public-procurement",
+      "type": "skill",
+      "title": "Public procurement process review"
+    },
+    {
+      "id": "ruun-v13-contract-deliverables",
+      "type": "skill",
+      "title": "Contract deliverable administration"
+    },
+    {
+      "id": "ruun-v13-insurance-claims",
+      "type": "skill",
+      "title": "Insurance claim documentation"
+    },
+    {
+      "id": "ruun-v13-treasury-cash",
+      "type": "skill",
+      "title": "Treasury cash forecasting"
+    },
+    {
+      "id": "ruun-v13-inventory-operations",
+      "type": "skill",
+      "title": "Inventory cycle counting"
+    },
+    {
+      "id": "ruun-v13-transport-dispatch",
+      "type": "skill",
+      "title": "Transport dispatch scheduling"
+    },
+    {
+      "id": "ruun-v13-hospitality-yield",
+      "type": "skill",
+      "title": "Hospitality capacity and revenue planning"
+    },
+    {
+      "id": "ruun-v13-nonprofit-programs",
+      "type": "skill",
+      "title": "Nonprofit program evaluation"
+    },
+    {
+      "id": "ruun-v13-facilities-management",
+      "type": "skill",
+      "title": "Facilities maintenance planning"
+    },
+    {
+      "id": "ruun-v13-clinical-study-reporting",
+      "type": "skill",
+      "title": "Clinical study reporting quality"
+    },
+    {
+      "id": "ruun-v13-clinical-diagnostic-accuracy",
+      "type": "skill",
+      "title": "Diagnostic accuracy evidence"
+    },
+    {
+      "id": "ruun-v13-pharmacovigilance",
+      "type": "skill",
+      "title": "Pharmacovigilance evidence triage"
+    },
+    {
+      "id": "ruun-v13-health-economic-evidence",
+      "type": "skill",
+      "title": "Health economic evidence appraisal"
+    },
+    {
+      "id": "ruun-v13-food-haccp",
+      "type": "skill",
+      "title": "Food hygiene and HACCP review"
+    },
+    {
+      "id": "ruun-v13-food-labeling",
+      "type": "skill",
+      "title": "Food labeling evidence review"
+    },
+    {
+      "id": "ruun-v13-agri-ipm",
+      "type": "skill",
+      "title": "Integrated pest management research"
+    },
+    {
+      "id": "ruun-v13-soil-water-balance",
+      "type": "skill",
+      "title": "Soil and irrigation water balance"
+    },
+    {
+      "id": "ruun-v13-animal-welfare-audit",
+      "type": "skill",
+      "title": "Animal welfare evidence audit"
+    },
+    {
+      "id": "ruun-v13-environmental-lca",
+      "type": "skill",
+      "title": "Environmental life cycle assessment"
+    },
+    {
+      "id": "ruun-v13-environmental-remediation",
+      "type": "skill",
+      "title": "Contaminated site evidence assessment"
+    },
+    {
+      "id": "ruun-v13-disaster-logistics",
+      "type": "skill",
+      "title": "Disaster relief logistics planning"
+    },
+    {
+      "id": "ruun-v13-causal-inference",
+      "type": "skill",
+      "title": "Causal inference identification"
+    },
+    {
+      "id": "ruun-v13-time-series",
+      "type": "skill",
+      "title": "Time series forecasting and backtesting"
+    },
+    {
+      "id": "ruun-v13-survival-analysis",
+      "type": "skill",
+      "title": "Survival analysis methods"
+    },
+    {
+      "id": "ruun-v13-inverse-problems",
+      "type": "skill",
+      "title": "Inverse problems regularization"
+    },
+    {
+      "id": "ruun-v13-pde-discretization",
+      "type": "skill",
+      "title": "PDE discretization and convergence"
+    },
+    {
+      "id": "ruun-v13-uncertainty-propagation",
+      "type": "skill",
+      "title": "Uncertainty propagation and calibration"
+    },
+    {
+      "id": "ruun-v13-statistical-mechanics-computation",
+      "type": "skill",
+      "title": "Statistical mechanics computational experiments"
+    },
+    {
+      "id": "ruun-v13-computational-materials",
+      "type": "skill",
+      "title": "Computational materials modeling"
+    },
+    {
+      "id": "ruun-v13-geospatial-projections",
+      "type": "skill",
+      "title": "Geospatial coordinate transformations"
+    },
+    {
+      "id": "ruun-v13-remote-sensing-classification",
+      "type": "skill",
+      "title": "Remote sensing classification QA"
+    },
+    {
+      "id": "ruun-v13-acoustic-measurement",
+      "type": "skill",
+      "title": "Room acoustics measurement"
+    },
+    {
+      "id": "ruun-v13-scientific-data-provenance",
+      "type": "skill",
+      "title": "Scientific data provenance and FAIR"
+    },
+    {
+      "id": "ruun-v13-editorial-factcheck",
+      "type": "skill",
+      "title": "Editorial fact checking and corrections"
+    },
+    {
+      "id": "ruun-v13-technical-localization",
+      "type": "skill",
+      "title": "Technical localization terminology QA"
+    },
+    {
+      "id": "ruun-v13-accessible-documents",
+      "type": "skill",
+      "title": "Accessible document publishing"
+    },
+    {
+      "id": "ruun-v13-broadcast-delivery",
+      "type": "skill",
+      "title": "Broadcast media delivery QC"
+    },
+    {
+      "id": "ruun-v13-color-pipeline",
+      "type": "skill",
+      "title": "Scene-referred color pipeline"
+    },
+    {
+      "id": "ruun-v13-procedural-art",
+      "type": "skill",
+      "title": "Procedural asset pipeline"
+    },
+    {
+      "id": "ruun-v13-rigging-animation",
+      "type": "skill",
+      "title": "Character rigging and animation QA"
+    },
+    {
+      "id": "ruun-v13-interactive-exhibit",
+      "type": "skill",
+      "title": "Interactive exhibit design"
+    },
+    {
+      "id": "ruun-v13-print-production",
+      "type": "skill",
+      "title": "Print production preflight"
+    },
+    {
+      "id": "ruun-v13-music-arrangement",
+      "type": "skill",
+      "title": "Music arrangement and scoring"
+    },
+    {
+      "id": "ruun-v13-user-research-ethics",
+      "type": "skill",
+      "title": "User research consent and synthesis"
+    },
+    {
+      "id": "ruun-v13-crisis-communication",
+      "type": "skill",
+      "title": "Crisis communication verification"
+    },
+    {
+      "id": "ruun-v13-read-only-execution",
+      "type": "skill",
+      "title": "Read-only parallel QA execution"
+    },
+    {
+      "id": "ruun-v13-held-out-evaluation",
+      "type": "skill",
+      "title": "Held-out skill evaluation design"
+    },
+    {
+      "id": "ruun-v13-multimodal-evaluation",
+      "type": "skill",
+      "title": "Multimodal evaluation design"
+    },
+    {
+      "id": "ruun-v13-retrieval-grounding",
+      "type": "skill",
+      "title": "Retrieval grounding verification"
+    },
+    {
+      "id": "ruun-v13-agent-budget-control",
+      "type": "skill",
+      "title": "Agent resource and budget control"
+    },
+    {
+      "id": "ruun-v13-tool-result-validation",
+      "type": "skill",
+      "title": "Tool result schema and error validation"
+    },
+    {
+      "id": "ruun-v13-skill-deduplication",
+      "type": "skill",
+      "title": "Skill duplication and semantic review"
+    },
+    {
+      "id": "ruun-v13-skill-coverage-audit",
+      "type": "skill",
+      "title": "Skill coverage gap audit"
+    },
+    {
+      "id": "ruun-v13-cross-skill-conflict",
+      "type": "skill",
+      "title": "Cross-skill instruction conflict handling"
+    },
+    {
+      "id": "ruun-v13-source-lifecycle",
+      "type": "skill",
+      "title": "Source lifecycle and freshness register"
+    },
+    {
+      "id": "ruun-v13-artifact-reproducibility",
+      "type": "skill",
+      "title": "Artifact reproducibility and environment lock"
+    },
+    {
+      "id": "ruun-v13-agent-incident-review",
+      "type": "skill",
+      "title": "Agent incident and near-miss review"
+    },
+    {
+      "id": "category-v13-advanced-computing",
+      "type": "category",
+      "title": "advanced-computing"
+    },
+    {
+      "id": "category-v13-security-and-reliability",
+      "type": "category",
+      "title": "security-and-reliability"
+    },
+    {
+      "id": "category-v13-hardware-and-production",
+      "type": "category",
+      "title": "hardware-and-production"
+    },
+    {
+      "id": "category-v13-professional-operations",
+      "type": "category",
+      "title": "professional-operations"
+    },
+    {
+      "id": "category-v13-health-food-environment",
+      "type": "category",
+      "title": "health-food-environment"
+    },
+    {
+      "id": "category-v13-science-and-math",
+      "type": "category",
+      "title": "science-and-math"
+    },
+    {
+      "id": "category-v13-creative-and-communication",
+      "type": "category",
+      "title": "creative-and-communication"
+    },
+    {
+      "id": "category-v13-agent-runtime-and-quality",
+      "type": "category",
+      "title": "agent-runtime-and-quality"
     }
   ],
   "edges": [
@@ -10376,6 +10896,486 @@
       "from": "ruun-v12-release-evals",
       "to": "category-v12-orchestration",
       "type": "belongs_to"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-hpc-mpi",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-hpc-openmp",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-accelerator-portability",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-vectorization",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-memory-hierarchy",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-distributed-consensus",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-database-internals",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-formal-types",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-algorithm-complexity",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-constraint-solving",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-computational-geometry",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-computer-vision-geometry",
+      "to": "category-v13-advanced-computing"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-pqc-migration",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-incident-tabletop",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-sbom-attestation",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-secure-update",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-identity-federation",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-privacy-engineering",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-threat-modeling",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-forensic-preservation",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-resilience-budget",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-finops",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-network-routing",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-backup-object-lock",
+      "to": "category-v13-security-and-reliability"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-rtl-verification",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-asic-flow",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-pcb-si-pi",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-emc-precompliance",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-industrial-plc",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-manufacturing-dfm",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-cnc-process",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-additive-manufacturing",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-metrology-gage",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-industrial-maintenance",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-supply-quality",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-circular-manufacturing",
+      "to": "category-v13-hardware-and-production"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-workforce-capacity",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-service-blueprint",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-records-retention",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-public-procurement",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-contract-deliverables",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-insurance-claims",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-treasury-cash",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-inventory-operations",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-transport-dispatch",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-hospitality-yield",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-nonprofit-programs",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-facilities-management",
+      "to": "category-v13-professional-operations"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-clinical-study-reporting",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-clinical-diagnostic-accuracy",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-pharmacovigilance",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-health-economic-evidence",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-food-haccp",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-food-labeling",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-agri-ipm",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-soil-water-balance",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-animal-welfare-audit",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-environmental-lca",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-environmental-remediation",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-disaster-logistics",
+      "to": "category-v13-health-food-environment"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-causal-inference",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-time-series",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-survival-analysis",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-inverse-problems",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-pde-discretization",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-uncertainty-propagation",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-statistical-mechanics-computation",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-computational-materials",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-geospatial-projections",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-remote-sensing-classification",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-acoustic-measurement",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-scientific-data-provenance",
+      "to": "category-v13-science-and-math"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-editorial-factcheck",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-technical-localization",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-accessible-documents",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-broadcast-delivery",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-color-pipeline",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-procedural-art",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-rigging-animation",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-interactive-exhibit",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-print-production",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-music-arrangement",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-user-research-ethics",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-crisis-communication",
+      "to": "category-v13-creative-and-communication"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-read-only-execution",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-held-out-evaluation",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-multimodal-evaluation",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-retrieval-grounding",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-agent-budget-control",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-tool-result-validation",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-skill-deduplication",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-skill-coverage-audit",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-cross-skill-conflict",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-source-lifecycle",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-artifact-reproducibility",
+      "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v13-agent-incident-review",
+      "to": "category-v13-agent-runtime-and-quality"
     }
   ]
 }
