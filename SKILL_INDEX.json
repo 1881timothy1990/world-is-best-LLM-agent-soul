@@ -7941,5 +7941,89 @@
     "category": "v13-agent-runtime-and-quality",
     "origin": "v13",
     "path": ".agents/skills/ruun-v13-agent-incident-review/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-mcp-legacy-transport",
+    "title": "MCP stdio interoperability",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-mcp-legacy-transport/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-mcp-modern-migration",
+    "title": "MCP modern protocol migration",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-mcp-modern-migration/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-tool-schema-contract",
+    "title": "Tool schema contract validation",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-tool-schema-contract/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-tool-capability-boundary",
+    "title": "Tool capability boundary",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-tool-capability-boundary/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-github-ci-matrix",
+    "title": "GitHub cross-platform QA automation",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-github-ci-matrix/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-github-supply-chain",
+    "title": "GitHub action supply chain review",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-github-supply-chain/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-release-quality-gate",
+    "title": "Automated release quality gate",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-release-quality-gate/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-versioned-skill-update",
+    "title": "Versioned skill update governance",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-versioned-skill-update/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-agent-host-integration",
+    "title": "Agent host integration and permissions",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-agent-host-integration/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-remote-mcp-deployment",
+    "title": "Remote MCP deployment readiness",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-remote-mcp-deployment/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-automation-failure-recovery",
+    "title": "Automation failure recovery",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-automation-failure-recovery/SKILL.md"
+  },
+  {
+    "name": "ruun-v14-knowledge-sync-provenance",
+    "title": "Knowledge synchronization provenance",
+    "category": "v14-automation",
+    "origin": "v14",
+    "path": ".agents/skills/ruun-v14-knowledge-sync-provenance/SKILL.md"
   }
 ]

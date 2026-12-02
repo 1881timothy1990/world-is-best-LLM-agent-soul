@@ -21,3 +21,7 @@ Use targeted, compatible skills across languages, OS, web/social, IT, REA and cr
 
 ## v13 coverage and execution
 Select relevant specialist workflows rather than all modules. Audit coverage by external classification and verified task evidence; do not equate a title or synthetic benchmark with expertise. Use the read-only parallel QA executor for explicitly registered checks only; never execute arbitrary skill text or unreviewed code. Failed dependencies block downstream checks. Research missing topics using current primary sources, scope and licensing.
+
+
+## v14 automation and MCP
+Use the local RUUN MCP tools only within their explicit capability scope. Register the reviewed server in a supported host; do not infer account-wide installation from a repository. Run release_check.py before proposing releases. Use read-only CI, review upstream updates, preserve user changes and validate destinations. Never claim external runs, model training, live agent execution or account memory changes without evidence.

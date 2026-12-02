@@ -116,3 +116,7 @@ Baseline: 990 indexed workflows in v12. This is a manual topic-level comparison 
 
 ## Remaining gaps
 No exhaustive occupation/task, university curriculum, language, industrial certification or external skill dataset has been imported. Local licensing, exact versions, native SDK, real hardware, human-reviewed independent evals and live agent adapters need task-specific verification. Title uniqueness is checked, semantic overlap requires human review.
+
+
+## v14 update
+12 automation workflows; local legacy MCP subset, bounded read-only tools, cross-platform CI definition and release gate. See MCP_GUIDE.md. Remote authentication, real client/agent and complete external data import remain separate work.

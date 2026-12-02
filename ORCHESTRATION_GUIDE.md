@@ -7,3 +7,7 @@ Test with `python -m unittest -v test_qa.py test_mega.py test_orchestrator.py`. 
 
 ## v13 extension
 1086 skills; 990 unchanged and 96 new. See GAP_AUDIT.md and RUNTIME_GUIDE.md. The executor runs registered read-only local QA checks, not arbitrary agents or commands.
+
+
+## v14 update
+12 automation workflows; local legacy MCP subset, bounded read-only tools, cross-platform CI definition and release gate. See MCP_GUIDE.md. Remote authentication, real client/agent and complete external data import remain separate work.

@@ -49,5 +49,8 @@
   "ruun-v13-held-out-evaluation",
   "ruun-v13-skill-coverage-audit",
   "ruun-v13-source-lifecycle",
-  "ruun-v13-cross-skill-conflict"
+  "ruun-v13-cross-skill-conflict",
+  "ruun-v14-mcp-legacy-transport",
+  "ruun-v14-mcp-modern-migration",
+  "ruun-v14-tool-schema-contract"
 ]

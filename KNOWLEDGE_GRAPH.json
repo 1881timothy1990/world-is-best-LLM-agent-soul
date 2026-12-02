@@ -5899,6 +5899,71 @@
       "id": "category-v13-agent-runtime-and-quality",
       "type": "category",
       "title": "agent-runtime-and-quality"
+    },
+    {
+      "id": "category-v14-automation",
+      "type": "category",
+      "title": "automation"
+    },
+    {
+      "id": "ruun-v14-mcp-legacy-transport",
+      "type": "skill",
+      "title": "MCP stdio interoperability"
+    },
+    {
+      "id": "ruun-v14-mcp-modern-migration",
+      "type": "skill",
+      "title": "MCP modern protocol migration"
+    },
+    {
+      "id": "ruun-v14-tool-schema-contract",
+      "type": "skill",
+      "title": "Tool schema contract validation"
+    },
+    {
+      "id": "ruun-v14-tool-capability-boundary",
+      "type": "skill",
+      "title": "Tool capability boundary"
+    },
+    {
+      "id": "ruun-v14-github-ci-matrix",
+      "type": "skill",
+      "title": "GitHub cross-platform QA automation"
+    },
+    {
+      "id": "ruun-v14-github-supply-chain",
+      "type": "skill",
+      "title": "GitHub action supply chain review"
+    },
+    {
+      "id": "ruun-v14-release-quality-gate",
+      "type": "skill",
+      "title": "Automated release quality gate"
+    },
+    {
+      "id": "ruun-v14-versioned-skill-update",
+      "type": "skill",
+      "title": "Versioned skill update governance"
+    },
+    {
+      "id": "ruun-v14-agent-host-integration",
+      "type": "skill",
+      "title": "Agent host integration and permissions"
+    },
+    {
+      "id": "ruun-v14-remote-mcp-deployment",
+      "type": "skill",
+      "title": "Remote MCP deployment readiness"
+    },
+    {
+      "id": "ruun-v14-automation-failure-recovery",
+      "type": "skill",
+      "title": "Automation failure recovery"
+    },
+    {
+      "id": "ruun-v14-knowledge-sync-provenance",
+      "type": "skill",
+      "title": "Knowledge synchronization provenance"
     }
   ],
   "edges": [
@@ -11376,6 +11441,66 @@
       "type": "belongs_to",
       "from": "ruun-v13-agent-incident-review",
       "to": "category-v13-agent-runtime-and-quality"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-mcp-legacy-transport",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-mcp-modern-migration",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-tool-schema-contract",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-tool-capability-boundary",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-github-ci-matrix",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-github-supply-chain",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-release-quality-gate",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-versioned-skill-update",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-agent-host-integration",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-remote-mcp-deployment",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-automation-failure-recovery",
+      "to": "category-v14-automation"
+    },
+    {
+      "type": "belongs_to",
+      "from": "ruun-v14-knowledge-sync-provenance",
+      "to": "category-v14-automation"
     }
   ]
 }

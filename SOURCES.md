@@ -153,3 +153,15 @@ REA references only; upstream implementation not installed or vendored.
 - W3C WCAG 2.2: https://www.w3.org/TR/WCAG22/
 - NASA systems engineering handbook appendix: https://www.nasa.gov/reference/system-engineering-handbook-appendix/
 Original task workflows, not a full reproduction or licensed import of the frameworks.
+
+
+## v14 automation sources (reviewed 2026-12-02)
+- https://blog.modelcontextprotocol.io/posts/mcp-roadmap/
+- https://developers.openai.com/learn/docs-mcp
+- https://developers.openai.com/plugins/build/mcp-server
+- https://docs.github.com/en/actions
+- https://docs.github.com/en/actions/reference/security/secure-use
+- https://docs.github.com/en/actions/tutorials/build-and-test-code/python
+- https://docs.github.com/en/pull-requests
+- https://docs.github.com/en/repositories
+- https://modelcontextprotocol.io/specification/2025-11-25

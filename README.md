@@ -1,16 +1,11 @@
-# RUUN v13 Coverage Expansion
+# RUUN v14 Automation
 
-1086 skills (990 preserved, 96 new). Adds HPC, advanced computing, defensive security, hardware and production, professional operations, health/food/environment, scientific methods, creative workflows, and runtime QA.
+1098 skill workflows (1086 preserved, 12 new). Local legacy MCP stdio server with eight bounded read-only tools; cross-platform QA workflow; repeatable release gate. See [MCP_GUIDE.md](MCP_GUIDE.md).
 
 ## Verify
-```sh
-python qa_engine.py validate
-python qa_engine.py benchmark
-python -m unittest -v test_qa.py test_mega.py test_orchestrator.py test_runtime.py
-python runtime.py EXAMPLE_QA_TASKS.json
-```
+`python release_check.py`
 
 ## Install
-`python install_ruun.py --scope global` previews; add `--profile full --apply` to install all skills. Project mode: `--scope project --project PATH`. Existing differing files are preserved. See RUNTIME_GUIDE.md.
+`python install_ruun.py --scope global` previews; add `--profile full --apply` for full local installation. Project mode: `--scope project --project PATH`. Review the source before running. Existing differing files are preserved.
 
-The catalogue is not model training, certification, exhaustive knowledge, or proof of general AI superiority.
+Not a trained model, independent agent runtime or account-memory installation. Live client, CI and hardware results require external verification.

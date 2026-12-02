@@ -2409,5 +2409,113 @@
     "skills": [
       "ruun-v13-agent-incident-review"
     ]
+  },
+  {
+    "id": "v14-mcp-legacy-transport",
+    "terms": [
+      "mcp stdio interoperability"
+    ],
+    "skills": [
+      "ruun-v14-mcp-legacy-transport"
+    ]
+  },
+  {
+    "id": "v14-mcp-modern-migration",
+    "terms": [
+      "mcp modern protocol migration"
+    ],
+    "skills": [
+      "ruun-v14-mcp-modern-migration"
+    ]
+  },
+  {
+    "id": "v14-tool-schema-contract",
+    "terms": [
+      "tool schema contract validation"
+    ],
+    "skills": [
+      "ruun-v14-tool-schema-contract"
+    ]
+  },
+  {
+    "id": "v14-tool-capability-boundary",
+    "terms": [
+      "tool capability boundary"
+    ],
+    "skills": [
+      "ruun-v14-tool-capability-boundary"
+    ]
+  },
+  {
+    "id": "v14-github-ci-matrix",
+    "terms": [
+      "github cross-platform qa automation"
+    ],
+    "skills": [
+      "ruun-v14-github-ci-matrix"
+    ]
+  },
+  {
+    "id": "v14-github-supply-chain",
+    "terms": [
+      "github action supply chain review"
+    ],
+    "skills": [
+      "ruun-v14-github-supply-chain"
+    ]
+  },
+  {
+    "id": "v14-release-quality-gate",
+    "terms": [
+      "automated release quality gate"
+    ],
+    "skills": [
+      "ruun-v14-release-quality-gate"
+    ]
+  },
+  {
+    "id": "v14-versioned-skill-update",
+    "terms": [
+      "versioned skill update governance"
+    ],
+    "skills": [
+      "ruun-v14-versioned-skill-update"
+    ]
+  },
+  {
+    "id": "v14-agent-host-integration",
+    "terms": [
+      "agent host integration and permissions"
+    ],
+    "skills": [
+      "ruun-v14-agent-host-integration"
+    ]
+  },
+  {
+    "id": "v14-remote-mcp-deployment",
+    "terms": [
+      "remote mcp deployment readiness"
+    ],
+    "skills": [
+      "ruun-v14-remote-mcp-deployment"
+    ]
+  },
+  {
+    "id": "v14-automation-failure-recovery",
+    "terms": [
+      "automation failure recovery"
+    ],
+    "skills": [
+      "ruun-v14-automation-failure-recovery"
+    ]
+  },
+  {
+    "id": "v14-knowledge-sync-provenance",
+    "terms": [
+      "knowledge synchronization provenance"
+    ],
+    "skills": [
+      "ruun-v14-knowledge-sync-provenance"
+    ]
   }
 ]

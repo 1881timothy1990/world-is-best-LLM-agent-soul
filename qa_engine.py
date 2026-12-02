@@ -17,7 +17,7 @@ def validate(root=ROOT):
     for e in index:
         name=e['name']; path=e['path']; f=root/path
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',name) or len(name)>64: errors.append('Invalid name: '+name)
-        if path!=f'.agents/skills/{name}/SKILL.md' or f.is_symlink() or not f.is_file(): errors.append('Invalid path: '+path); continue
+        if path!=f'.agents/skills/{name}/SKILL.md' or any(x.is_symlink() for x in (f,f.parent,f.parent.parent,f.parent.parent.parent)) or not f.is_file(): errors.append('Invalid path: '+path); continue
         raw=f.read_bytes()
         if hashlib.sha256(raw).hexdigest()!=manifest.get(path): errors.append('Hash mismatch: '+path)
         try: header=raw.decode('utf-8').split('---',2)[1]
@@ -36,7 +36,7 @@ def route(query, rules=None):
     if rules is None: rules=load('ROUTER_RULES.json')
     q=query.casefold(); scored=[]
     for r in rules:
-        hits=[t for t in r['terms'] if (re.search(r'(?<!\w)'+re.escape(t.casefold())+r'(?!\w)',q) if r['id'].startswith(('v12-','v13-')) else t.casefold() in q)]
+        hits=[t for t in r['terms'] if (re.search(r'(?<!\w)'+re.escape(t.casefold())+r'(?!\w)',q) if r['id'].startswith(('v12-','v13-','v14-')) else t.casefold() in q)]
         if hits: scored.append((len(hits),r['id'],r['skills'],hits))
     scored.sort(key=lambda x:(-x[0],x[1])); selected=list(dict.fromkeys(s for _,_,skills,_ in scored[:3] for s in skills))
     return {'skills':selected[:8],'matches':[{'rule':r,'terms':h} for _,r,_,h in scored[:3]],'status':'MATCH' if scored else 'NEEDS_REVIEW'}

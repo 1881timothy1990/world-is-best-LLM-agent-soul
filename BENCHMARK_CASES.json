@@ -1861,5 +1861,89 @@
     "required": [
       "ruun-v13-agent-incident-review"
     ]
+  },
+  {
+    "id": "v14-mcp-legacy-transport",
+    "query": "Task: MCP stdio interoperability",
+    "required": [
+      "ruun-v14-mcp-legacy-transport"
+    ]
+  },
+  {
+    "id": "v14-mcp-modern-migration",
+    "query": "Task: MCP modern protocol migration",
+    "required": [
+      "ruun-v14-mcp-modern-migration"
+    ]
+  },
+  {
+    "id": "v14-tool-schema-contract",
+    "query": "Task: Tool schema contract validation",
+    "required": [
+      "ruun-v14-tool-schema-contract"
+    ]
+  },
+  {
+    "id": "v14-tool-capability-boundary",
+    "query": "Task: Tool capability boundary",
+    "required": [
+      "ruun-v14-tool-capability-boundary"
+    ]
+  },
+  {
+    "id": "v14-github-ci-matrix",
+    "query": "Task: GitHub cross-platform QA automation",
+    "required": [
+      "ruun-v14-github-ci-matrix"
+    ]
+  },
+  {
+    "id": "v14-github-supply-chain",
+    "query": "Task: GitHub action supply chain review",
+    "required": [
+      "ruun-v14-github-supply-chain"
+    ]
+  },
+  {
+    "id": "v14-release-quality-gate",
+    "query": "Task: Automated release quality gate",
+    "required": [
+      "ruun-v14-release-quality-gate"
+    ]
+  },
+  {
+    "id": "v14-versioned-skill-update",
+    "query": "Task: Versioned skill update governance",
+    "required": [
+      "ruun-v14-versioned-skill-update"
+    ]
+  },
+  {
+    "id": "v14-agent-host-integration",
+    "query": "Task: Agent host integration and permissions",
+    "required": [
+      "ruun-v14-agent-host-integration"
+    ]
+  },
+  {
+    "id": "v14-remote-mcp-deployment",
+    "query": "Task: Remote MCP deployment readiness",
+    "required": [
+      "ruun-v14-remote-mcp-deployment"
+    ]
+  },
+  {
+    "id": "v14-automation-failure-recovery",
+    "query": "Task: Automation failure recovery",
+    "required": [
+      "ruun-v14-automation-failure-recovery"
+    ]
+  },
+  {
+    "id": "v14-knowledge-sync-provenance",
+    "query": "Task: Knowledge synchronization provenance",
+    "required": [
+      "ruun-v14-knowledge-sync-provenance"
+    ]
   }
 ]

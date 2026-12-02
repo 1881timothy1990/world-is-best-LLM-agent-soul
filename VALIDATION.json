@@ -1,31 +1,35 @@
 {
-  "version": "v13",
-  "skills": 1086,
-  "preserved": 990,
-  "added": 96,
+  "version": "v14",
+  "skills": 1098,
+  "preserved": 1086,
+  "added": 12,
   "yaml": "PASS",
   "structural": {
     "status": "PASS",
-    "skills": 1086,
-    "graph_nodes": 1180,
-    "graph_edges": 1095,
+    "skills": 1098,
+    "graph_nodes": 1193,
+    "graph_edges": 1107,
     "errors": []
   },
   "router": {
-    "passed": 258,
-    "total": 258,
-    "scope": "synthetic deterministic routing fixtures"
+    "passed": 270,
+    "total": 270,
+    "scope": "synthetic routing fixtures"
   },
   "unit": {
-    "passed": 47,
-    "total": 47
+    "passed": 63,
+    "total": 63
   },
+  "local_legacy_mcp_stdio": "PASS (subprocess protocol fixtures)",
   "read_only_runtime": "PASS",
   "temporary_full_install": "PASS",
   "repeat_install": "PASS",
   "user_instructions_preserved": "PASS",
-  "independent_llm_evaluation": "NOT RUN",
-  "real_native_sdk_hardware": "NOT RUN",
+  "workflow_yaml": "PASS (parse only)",
+  "github_actions": "NOT RUN",
+  "independent_client_interoperability": "NOT RUN",
+  "remote_mcp_2026_07_28": "NOT IMPLEMENTED",
   "live_external_agent_execution": "NOT RUN",
-  "complete_taxonomy_import": "NOT RUN"
+  "complete_taxonomy_import": "NOT RUN",
+  "account_memory": "NOT VERIFIED"
 }

@@ -1,4 +1,4 @@
-# RUUN v13 — 1086 skill
+# RUUN v14 — 1098 skill
 
 - Codebase reconnaissance / codebase mapping — `.agents/skills/ruun-codebase-reconnaissance-codebase-mapping/SKILL.md` (v4)
 - Requirements → specification → plan — `.agents/skills/ruun-requirements-specification-plan/SKILL.md` (v4)
@@ -1086,3 +1086,15 @@
 - Source lifecycle and freshness register — `.agents/skills/ruun-v13-source-lifecycle/SKILL.md` (v13)
 - Artifact reproducibility and environment lock — `.agents/skills/ruun-v13-artifact-reproducibility/SKILL.md` (v13)
 - Agent incident and near-miss review — `.agents/skills/ruun-v13-agent-incident-review/SKILL.md` (v13)
+- MCP stdio interoperability — `.agents/skills/ruun-v14-mcp-legacy-transport/SKILL.md` (v14)
+- MCP modern protocol migration — `.agents/skills/ruun-v14-mcp-modern-migration/SKILL.md` (v14)
+- Tool schema contract validation — `.agents/skills/ruun-v14-tool-schema-contract/SKILL.md` (v14)
+- Tool capability boundary — `.agents/skills/ruun-v14-tool-capability-boundary/SKILL.md` (v14)
+- GitHub cross-platform QA automation — `.agents/skills/ruun-v14-github-ci-matrix/SKILL.md` (v14)
+- GitHub action supply chain review — `.agents/skills/ruun-v14-github-supply-chain/SKILL.md` (v14)
+- Automated release quality gate — `.agents/skills/ruun-v14-release-quality-gate/SKILL.md` (v14)
+- Versioned skill update governance — `.agents/skills/ruun-v14-versioned-skill-update/SKILL.md` (v14)
+- Agent host integration and permissions — `.agents/skills/ruun-v14-agent-host-integration/SKILL.md` (v14)
+- Remote MCP deployment readiness — `.agents/skills/ruun-v14-remote-mcp-deployment/SKILL.md` (v14)
+- Automation failure recovery — `.agents/skills/ruun-v14-automation-failure-recovery/SKILL.md` (v14)
+- Knowledge synchronization provenance — `.agents/skills/ruun-v14-knowledge-sync-provenance/SKILL.md` (v14)

@@ -1084,5 +1084,17 @@
   ".agents/skills/ruun-v13-cross-skill-conflict/SKILL.md": "5d08aaea23f4f3ff15a2419acd01e190759224e64c5b349b245e8bfb91f418cf",
   ".agents/skills/ruun-v13-source-lifecycle/SKILL.md": "d017190982d65f97d8fa937eb5dd9fc520fc406d53fd9febfef69fe6d9b684df",
   ".agents/skills/ruun-v13-artifact-reproducibility/SKILL.md": "315f06d1d3d97247cdc2ef63bc8a13503bca46b7df9f20137f3e8cbdf3f7c0d1",
-  ".agents/skills/ruun-v13-agent-incident-review/SKILL.md": "a17d1590ce0b79114d99b0a94848ab4a4d95d59f27490594c31e3bce3f619cfd"
+  ".agents/skills/ruun-v13-agent-incident-review/SKILL.md": "a17d1590ce0b79114d99b0a94848ab4a4d95d59f27490594c31e3bce3f619cfd",
+  ".agents/skills/ruun-v14-mcp-legacy-transport/SKILL.md": "6dee18a0ba1ef19c854196208dfb5d904aa0cc00ef1847ec5ce1e1beee9ffd7a",
+  ".agents/skills/ruun-v14-mcp-modern-migration/SKILL.md": "c96f8b44e601ed2a8ea7b5102a3f19f9ba4a9c0376ce27f267f2efad7f943602",
+  ".agents/skills/ruun-v14-tool-schema-contract/SKILL.md": "bbdfcaed9dc8f29704ad6f3e0c816ccc37789bfaa2eedca8b171fbdadb26046e",
+  ".agents/skills/ruun-v14-tool-capability-boundary/SKILL.md": "7c7b8ed605aed22b59d27eff0454a2f1aad62cf407a45dd30bdd95295f8e0e00",
+  ".agents/skills/ruun-v14-github-ci-matrix/SKILL.md": "94b5778a325ed0b3dec8fbc50942f34fcdf645a4b22828cf84e87826cedbcb9e",
+  ".agents/skills/ruun-v14-github-supply-chain/SKILL.md": "d8826479b35aa5e4d8ce780130e507412617910ebb25a7672a04e32db0a2c2ea",
+  ".agents/skills/ruun-v14-release-quality-gate/SKILL.md": "edcee6f948f00270f2fdf968a3fd105ea8defe58647e5ba8025e3061eed4e25a",
+  ".agents/skills/ruun-v14-versioned-skill-update/SKILL.md": "8daf7f1ba86afc465e60dc3c40d835389a3fccd48f1610572eb5c497603ef1d9",
+  ".agents/skills/ruun-v14-agent-host-integration/SKILL.md": "745b0285807de7a6cfeb466e9d5656adb211726e2524b2ae50c6676ac7fee8f0",
+  ".agents/skills/ruun-v14-remote-mcp-deployment/SKILL.md": "2abb4adaacec0296afa9cc05460b54ae6fb1e2b395763f4fafc1f29c230aab55",
+  ".agents/skills/ruun-v14-automation-failure-recovery/SKILL.md": "17a441b3ce45c7a39001d56be0045909ecc5ca2ea14e2bfb7cf05f09037cd3a6",
+  ".agents/skills/ruun-v14-knowledge-sync-provenance/SKILL.md": "81940ea0d33ae35dd44008c38c572e2361c486be1331783f3b97e79b3d186402"
 }

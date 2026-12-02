@@ -1,0 +1,3 @@
+[mcp_servers.ruun]
+command = "python"
+args = ["-S", "/absolute/path/to/ruun/mcp_server.py"]

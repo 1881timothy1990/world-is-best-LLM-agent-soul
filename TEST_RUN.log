@@ -1,13 +1,29 @@
-test_complete_evidence (test_qa.TestQA.test_complete_evidence) ... ok
-test_invalid_status (test_qa.TestQA.test_invalid_status) ... ok
-test_manifest (test_qa.TestQA.test_manifest) ... ok
-test_missing_evidence (test_qa.TestQA.test_missing_evidence) ... ok
-test_multidomain (test_qa.TestQA.test_multidomain) ... ok
-test_route_casefold (test_qa.TestQA.test_route_casefold) ... ok
-test_router (test_qa.TestQA.test_router) ... ok
-test_tamper_and_graph (test_qa.TestQA.test_tamper_and_graph) ... ok
-test_unknown (test_qa.TestQA.test_unknown) ... ok
-test_unknown_claim (test_qa.TestQA.test_unknown_claim) ... ok
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_bad_init (test_mcp.MCPTests.test_bad_init) ... ok
+test_bad_limit (test_mcp.MCPTests.test_bad_limit) ... ok
+test_before_init (test_mcp.MCPTests.test_before_init) ... ok
+test_evidence (test_mcp.MCPTests.test_evidence) ... ok
+test_extra_args (test_mcp.MCPTests.test_extra_args) ... ok
+test_list (test_mcp.MCPTests.test_list) ... ok
+test_oversize (test_mcp.MCPTests.test_oversize) ... ok
+test_ping (test_mcp.MCPTests.test_ping) ... ok
+test_qa (test_mcp.MCPTests.test_qa) ... ok
+test_search (test_mcp.MCPTests.test_search) ... ok
+test_skill (test_mcp.MCPTests.test_skill) ... ok
+test_status (test_mcp.MCPTests.test_status) ... ok
+test_stdio (test_mcp.MCPTests.test_stdio) ... ok
+test_traversal (test_mcp.MCPTests.test_traversal) ... ok
+test_unknown_method (test_mcp.MCPTests.test_unknown_method) ... ok
+test_unknown_tool (test_mcp.MCPTests.test_unknown_tool) ... ok
 test_bell (test_mega.QuantumTests.test_bell) ... ok
 test_cosmo (test_mega.QuantumTests.test_cosmo) ... ok
 test_entropy (test_mega.QuantumTests.test_entropy) ... ok
@@ -35,6 +51,16 @@ test_select (test_orchestrator.TestPlanner.test_select) ... ok
 test_shared_reads (test_orchestrator.TestPlanner.test_shared_reads) ... ok
 test_unknown_skill (test_orchestrator.TestPlanner.test_unknown_skill) ... ok
 test_unmatched (test_orchestrator.TestPlanner.test_unmatched) ... ok
+test_complete_evidence (test_qa.TestQA.test_complete_evidence) ... ok
+test_invalid_status (test_qa.TestQA.test_invalid_status) ... ok
+test_manifest (test_qa.TestQA.test_manifest) ... ok
+test_missing_evidence (test_qa.TestQA.test_missing_evidence) ... ok
+test_multidomain (test_qa.TestQA.test_multidomain) ... ok
+test_route_casefold (test_qa.TestQA.test_route_casefold) ... ok
+test_router (test_qa.TestQA.test_router) ... ok
+test_tamper_and_graph (test_qa.TestQA.test_tamper_and_graph) ... ok
+test_unknown (test_qa.TestQA.test_unknown) ... ok
+test_unknown_claim (test_qa.TestQA.test_unknown_claim) ... ok
 test_actual_parallel (test_runtime.RuntimeTests.test_actual_parallel) ... ok
 test_args (test_runtime.RuntimeTests.test_args) ... ok
 test_bad_claims (test_runtime.RuntimeTests.test_bad_claims) ... ok
@@ -47,6 +73,6 @@ test_unknown_action (test_runtime.RuntimeTests.test_unknown_action) ... ok
 test_write_rejected (test_runtime.RuntimeTests.test_write_rejected) ... ok
 
 ----------------------------------------------------------------------
-Ran 47 tests in 1.073s
+Ran 63 tests in 1.573s
 
 OK
