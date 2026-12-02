@@ -346,5 +346,1204 @@
       "ruun-v11-systematic-review",
       "ruun-v11-meta-analysis"
     ]
+  },
+  {
+    "id": "v12-c-ownership",
+    "terms": [
+      "c memory and resource ownership"
+    ],
+    "skills": [
+      "ruun-v12-c-ownership"
+    ]
+  },
+  {
+    "id": "v12-c-portability",
+    "terms": [
+      "c cross-platform portability"
+    ],
+    "skills": [
+      "ruun-v12-c-portability"
+    ]
+  },
+  {
+    "id": "v12-cpp-modern",
+    "terms": [
+      "modern c++"
+    ],
+    "skills": [
+      "ruun-v12-cpp-modern"
+    ]
+  },
+  {
+    "id": "v12-cpp-concurrency",
+    "terms": [
+      "c++ concurrency"
+    ],
+    "skills": [
+      "ruun-v12-cpp-concurrency"
+    ]
+  },
+  {
+    "id": "v12-cpp-abi",
+    "terms": [
+      "c++ abi and ffi"
+    ],
+    "skills": [
+      "ruun-v12-cpp-abi"
+    ]
+  },
+  {
+    "id": "v12-csharp-dotnet",
+    "terms": [
+      "c# and .net"
+    ],
+    "skills": [
+      "ruun-v12-csharp-dotnet"
+    ]
+  },
+  {
+    "id": "v12-csharp-performance",
+    "terms": [
+      ".net runtime profiling"
+    ],
+    "skills": [
+      "ruun-v12-csharp-performance"
+    ]
+  },
+  {
+    "id": "v12-rust-systems",
+    "terms": [
+      "rust systems programming"
+    ],
+    "skills": [
+      "ruun-v12-rust-systems"
+    ]
+  },
+  {
+    "id": "v12-rust-async",
+    "terms": [
+      "rust async"
+    ],
+    "skills": [
+      "ruun-v12-rust-async"
+    ]
+  },
+  {
+    "id": "v12-java-jvm",
+    "terms": [
+      "java and jvm"
+    ],
+    "skills": [
+      "ruun-v12-java-jvm"
+    ]
+  },
+  {
+    "id": "v12-kotlin",
+    "terms": [
+      "kotlin"
+    ],
+    "skills": [
+      "ruun-v12-kotlin"
+    ]
+  },
+  {
+    "id": "v12-python",
+    "terms": [
+      "python engineering"
+    ],
+    "skills": [
+      "ruun-v12-python"
+    ]
+  },
+  {
+    "id": "v12-javascript",
+    "terms": [
+      "javascript engineering"
+    ],
+    "skills": [
+      "ruun-v12-javascript"
+    ]
+  },
+  {
+    "id": "v12-typescript",
+    "terms": [
+      "typescript"
+    ],
+    "skills": [
+      "ruun-v12-typescript"
+    ]
+  },
+  {
+    "id": "v12-go",
+    "terms": [
+      "go programming",
+      "golang"
+    ],
+    "skills": [
+      "ruun-v12-go"
+    ]
+  },
+  {
+    "id": "v12-swift",
+    "terms": [
+      "swift"
+    ],
+    "skills": [
+      "ruun-v12-swift"
+    ]
+  },
+  {
+    "id": "v12-objective-c",
+    "terms": [
+      "objective-c"
+    ],
+    "skills": [
+      "ruun-v12-objective-c"
+    ]
+  },
+  {
+    "id": "v12-php",
+    "terms": [
+      "php"
+    ],
+    "skills": [
+      "ruun-v12-php"
+    ]
+  },
+  {
+    "id": "v12-ruby",
+    "terms": [
+      "ruby"
+    ],
+    "skills": [
+      "ruun-v12-ruby"
+    ]
+  },
+  {
+    "id": "v12-dart",
+    "terms": [
+      "dart"
+    ],
+    "skills": [
+      "ruun-v12-dart"
+    ]
+  },
+  {
+    "id": "v12-lua",
+    "terms": [
+      "lua"
+    ],
+    "skills": [
+      "ruun-v12-lua"
+    ]
+  },
+  {
+    "id": "v12-r",
+    "terms": [
+      "r programming",
+      "r statistics"
+    ],
+    "skills": [
+      "ruun-v12-r"
+    ]
+  },
+  {
+    "id": "v12-julia",
+    "terms": [
+      "julia"
+    ],
+    "skills": [
+      "ruun-v12-julia"
+    ]
+  },
+  {
+    "id": "v12-matlab",
+    "terms": [
+      "matlab and octave"
+    ],
+    "skills": [
+      "ruun-v12-matlab"
+    ]
+  },
+  {
+    "id": "v12-fortran",
+    "terms": [
+      "fortran"
+    ],
+    "skills": [
+      "ruun-v12-fortran"
+    ]
+  },
+  {
+    "id": "v12-cobol",
+    "terms": [
+      "cobol"
+    ],
+    "skills": [
+      "ruun-v12-cobol"
+    ]
+  },
+  {
+    "id": "v12-ada-spark",
+    "terms": [
+      "ada and spark"
+    ],
+    "skills": [
+      "ruun-v12-ada-spark"
+    ]
+  },
+  {
+    "id": "v12-zig",
+    "terms": [
+      "zig"
+    ],
+    "skills": [
+      "ruun-v12-zig"
+    ]
+  },
+  {
+    "id": "v12-nim",
+    "terms": [
+      "nim"
+    ],
+    "skills": [
+      "ruun-v12-nim"
+    ]
+  },
+  {
+    "id": "v12-d-language",
+    "terms": [
+      "d programming language"
+    ],
+    "skills": [
+      "ruun-v12-d-language"
+    ]
+  },
+  {
+    "id": "v12-haskell",
+    "terms": [
+      "haskell"
+    ],
+    "skills": [
+      "ruun-v12-haskell"
+    ]
+  },
+  {
+    "id": "v12-ocaml",
+    "terms": [
+      "ocaml"
+    ],
+    "skills": [
+      "ruun-v12-ocaml"
+    ]
+  },
+  {
+    "id": "v12-fsharp",
+    "terms": [
+      "f#"
+    ],
+    "skills": [
+      "ruun-v12-fsharp"
+    ]
+  },
+  {
+    "id": "v12-scala",
+    "terms": [
+      "scala"
+    ],
+    "skills": [
+      "ruun-v12-scala"
+    ]
+  },
+  {
+    "id": "v12-elixir",
+    "terms": [
+      "elixir and erlang"
+    ],
+    "skills": [
+      "ruun-v12-elixir"
+    ]
+  },
+  {
+    "id": "v12-clojure",
+    "terms": [
+      "clojure"
+    ],
+    "skills": [
+      "ruun-v12-clojure"
+    ]
+  },
+  {
+    "id": "v12-lisp",
+    "terms": [
+      "common lisp and scheme"
+    ],
+    "skills": [
+      "ruun-v12-lisp"
+    ]
+  },
+  {
+    "id": "v12-prolog",
+    "terms": [
+      "prolog"
+    ],
+    "skills": [
+      "ruun-v12-prolog"
+    ]
+  },
+  {
+    "id": "v12-assembly",
+    "terms": [
+      "x86-64 arm64 risc-v assembly"
+    ],
+    "skills": [
+      "ruun-v12-assembly"
+    ]
+  },
+  {
+    "id": "v12-sql",
+    "terms": [
+      "sql and database programming"
+    ],
+    "skills": [
+      "ruun-v12-sql"
+    ]
+  },
+  {
+    "id": "v12-shell",
+    "terms": [
+      "bash posix shell powershell"
+    ],
+    "skills": [
+      "ruun-v12-shell"
+    ]
+  },
+  {
+    "id": "v12-hdl",
+    "terms": [
+      "verilog systemverilog vhdl"
+    ],
+    "skills": [
+      "ruun-v12-hdl"
+    ]
+  },
+  {
+    "id": "v12-wasm",
+    "terms": [
+      "webassembly"
+    ],
+    "skills": [
+      "ruun-v12-wasm"
+    ]
+  },
+  {
+    "id": "v12-shader",
+    "terms": [
+      "glsl hlsl wgsl"
+    ],
+    "skills": [
+      "ruun-v12-shader"
+    ]
+  },
+  {
+    "id": "v12-new-language",
+    "terms": [
+      "unlisted language onboarding"
+    ],
+    "skills": [
+      "ruun-v12-new-language"
+    ]
+  },
+  {
+    "id": "v12-windows-native",
+    "terms": [
+      "windows win32 winui wpf"
+    ],
+    "skills": [
+      "ruun-v12-windows-native"
+    ]
+  },
+  {
+    "id": "v12-windows-services",
+    "terms": [
+      "windows services and drivers"
+    ],
+    "skills": [
+      "ruun-v12-windows-services"
+    ]
+  },
+  {
+    "id": "v12-linux-admin",
+    "terms": [
+      "linux systems administration"
+    ],
+    "skills": [
+      "ruun-v12-linux-admin"
+    ]
+  },
+  {
+    "id": "v12-linux-internals",
+    "terms": [
+      "linux kernel and ebpf observation"
+    ],
+    "skills": [
+      "ruun-v12-linux-internals"
+    ]
+  },
+  {
+    "id": "v12-macos",
+    "terms": [
+      "macos application engineering"
+    ],
+    "skills": [
+      "ruun-v12-macos"
+    ]
+  },
+  {
+    "id": "v12-android-native",
+    "terms": [
+      "android kotlin and jetpack compose"
+    ],
+    "skills": [
+      "ruun-v12-android-native"
+    ]
+  },
+  {
+    "id": "v12-android-ndk",
+    "terms": [
+      "android native ndk"
+    ],
+    "skills": [
+      "ruun-v12-android-ndk"
+    ]
+  },
+  {
+    "id": "v12-ios-native",
+    "terms": [
+      "ios swiftui and uikit"
+    ],
+    "skills": [
+      "ruun-v12-ios-native"
+    ]
+  },
+  {
+    "id": "v12-ios-release",
+    "terms": [
+      "ios delivery"
+    ],
+    "skills": [
+      "ruun-v12-ios-release"
+    ]
+  },
+  {
+    "id": "v12-flutter",
+    "terms": [
+      "flutter apps"
+    ],
+    "skills": [
+      "ruun-v12-flutter"
+    ]
+  },
+  {
+    "id": "v12-react-native",
+    "terms": [
+      "react native"
+    ],
+    "skills": [
+      "ruun-v12-react-native"
+    ]
+  },
+  {
+    "id": "v12-maui",
+    "terms": [
+      ".net maui"
+    ],
+    "skills": [
+      "ruun-v12-maui"
+    ]
+  },
+  {
+    "id": "v12-electron",
+    "terms": [
+      "electron desktop"
+    ],
+    "skills": [
+      "ruun-v12-electron"
+    ]
+  },
+  {
+    "id": "v12-tauri",
+    "terms": [
+      "tauri desktop"
+    ],
+    "skills": [
+      "ruun-v12-tauri"
+    ]
+  },
+  {
+    "id": "v12-qt",
+    "terms": [
+      "qt desktop and embedded"
+    ],
+    "skills": [
+      "ruun-v12-qt"
+    ]
+  },
+  {
+    "id": "v12-embedded",
+    "terms": [
+      "embedded rtos"
+    ],
+    "skills": [
+      "ruun-v12-embedded"
+    ]
+  },
+  {
+    "id": "v12-bsd",
+    "terms": [
+      "bsd and unix"
+    ],
+    "skills": [
+      "ruun-v12-bsd"
+    ]
+  },
+  {
+    "id": "v12-platform-matrix",
+    "terms": [
+      "cross-platform compatibility"
+    ],
+    "skills": [
+      "ruun-v12-platform-matrix"
+    ]
+  },
+  {
+    "id": "v12-frontend",
+    "terms": [
+      "html css responsive ui"
+    ],
+    "skills": [
+      "ruun-v12-frontend"
+    ]
+  },
+  {
+    "id": "v12-react",
+    "terms": [
+      "react"
+    ],
+    "skills": [
+      "ruun-v12-react"
+    ]
+  },
+  {
+    "id": "v12-vue",
+    "terms": [
+      "vue"
+    ],
+    "skills": [
+      "ruun-v12-vue"
+    ]
+  },
+  {
+    "id": "v12-angular",
+    "terms": [
+      "angular"
+    ],
+    "skills": [
+      "ruun-v12-angular"
+    ]
+  },
+  {
+    "id": "v12-svelte",
+    "terms": [
+      "svelte"
+    ],
+    "skills": [
+      "ruun-v12-svelte"
+    ]
+  },
+  {
+    "id": "v12-next",
+    "terms": [
+      "next.js and ssr"
+    ],
+    "skills": [
+      "ruun-v12-next"
+    ]
+  },
+  {
+    "id": "v12-backend",
+    "terms": [
+      "backend apis and services"
+    ],
+    "skills": [
+      "ruun-v12-backend"
+    ]
+  },
+  {
+    "id": "v12-graphql",
+    "terms": [
+      "graphql"
+    ],
+    "skills": [
+      "ruun-v12-graphql"
+    ]
+  },
+  {
+    "id": "v12-realtime",
+    "terms": [
+      "websocket and sse"
+    ],
+    "skills": [
+      "ruun-v12-realtime"
+    ]
+  },
+  {
+    "id": "v12-pwa",
+    "terms": [
+      "progressive web apps"
+    ],
+    "skills": [
+      "ruun-v12-pwa"
+    ]
+  },
+  {
+    "id": "v12-web-perf",
+    "terms": [
+      "web performance"
+    ],
+    "skills": [
+      "ruun-v12-web-perf"
+    ]
+  },
+  {
+    "id": "v12-web-access",
+    "terms": [
+      "web accessibility"
+    ],
+    "skills": [
+      "ruun-v12-web-access"
+    ]
+  },
+  {
+    "id": "v12-social-app",
+    "terms": [
+      "social network product"
+    ],
+    "skills": [
+      "ruun-v12-social-app"
+    ]
+  },
+  {
+    "id": "v12-social-api",
+    "terms": [
+      "social media integrations"
+    ],
+    "skills": [
+      "ruun-v12-social-api"
+    ]
+  },
+  {
+    "id": "v12-community-tools",
+    "terms": [
+      "community management tooling"
+    ],
+    "skills": [
+      "ruun-v12-community-tools"
+    ]
+  },
+  {
+    "id": "v12-commerce",
+    "terms": [
+      "e-commerce engineering"
+    ],
+    "skills": [
+      "ruun-v12-commerce"
+    ]
+  },
+  {
+    "id": "v12-cms",
+    "terms": [
+      "cms and publishing"
+    ],
+    "skills": [
+      "ruun-v12-cms"
+    ]
+  },
+  {
+    "id": "v12-network",
+    "terms": [
+      "networking and diagnostics"
+    ],
+    "skills": [
+      "ruun-v12-network"
+    ]
+  },
+  {
+    "id": "v12-identity",
+    "terms": [
+      "identity and access management"
+    ],
+    "skills": [
+      "ruun-v12-identity"
+    ]
+  },
+  {
+    "id": "v12-cloud",
+    "terms": [
+      "cloud architecture"
+    ],
+    "skills": [
+      "ruun-v12-cloud"
+    ]
+  },
+  {
+    "id": "v12-containers",
+    "terms": [
+      "docker and oci"
+    ],
+    "skills": [
+      "ruun-v12-containers"
+    ]
+  },
+  {
+    "id": "v12-kubernetes",
+    "terms": [
+      "kubernetes"
+    ],
+    "skills": [
+      "ruun-v12-kubernetes"
+    ]
+  },
+  {
+    "id": "v12-iac",
+    "terms": [
+      "infrastructure as code"
+    ],
+    "skills": [
+      "ruun-v12-iac"
+    ]
+  },
+  {
+    "id": "v12-ci",
+    "terms": [
+      "ci/cd"
+    ],
+    "skills": [
+      "ruun-v12-ci"
+    ]
+  },
+  {
+    "id": "v12-observability",
+    "terms": [
+      "opentelemetry and sre"
+    ],
+    "skills": [
+      "ruun-v12-observability"
+    ]
+  },
+  {
+    "id": "v12-storage",
+    "terms": [
+      "storage and backup"
+    ],
+    "skills": [
+      "ruun-v12-storage"
+    ]
+  },
+  {
+    "id": "v12-virtualization",
+    "terms": [
+      "virtualization and hypervisors"
+    ],
+    "skills": [
+      "ruun-v12-virtualization"
+    ]
+  },
+  {
+    "id": "v12-helpdesk",
+    "terms": [
+      "it support and service desk"
+    ],
+    "skills": [
+      "ruun-v12-helpdesk"
+    ]
+  },
+  {
+    "id": "v12-endpoint",
+    "terms": [
+      "endpoint management"
+    ],
+    "skills": [
+      "ruun-v12-endpoint"
+    ]
+  },
+  {
+    "id": "v12-database",
+    "terms": [
+      "database reliability"
+    ],
+    "skills": [
+      "ruun-v12-database"
+    ]
+  },
+  {
+    "id": "v12-messaging",
+    "terms": [
+      "message queues and events"
+    ],
+    "skills": [
+      "ruun-v12-messaging"
+    ]
+  },
+  {
+    "id": "v12-hardware",
+    "terms": [
+      "pc hardware diagnostics"
+    ],
+    "skills": [
+      "ruun-v12-hardware"
+    ]
+  },
+  {
+    "id": "v12-supply-chain",
+    "terms": [
+      "software supply chain"
+    ],
+    "skills": [
+      "ruun-v12-supply-chain"
+    ]
+  },
+  {
+    "id": "v12-rea-scope",
+    "terms": [
+      "rea authorized scope and evidence"
+    ],
+    "skills": [
+      "ruun-v12-rea-scope"
+    ]
+  },
+  {
+    "id": "v12-rea-static",
+    "terms": [
+      "native static analysis"
+    ],
+    "skills": [
+      "ruun-v12-rea-static"
+    ]
+  },
+  {
+    "id": "v12-rea-runtime",
+    "terms": [
+      "runtime behavior analysis"
+    ],
+    "skills": [
+      "ruun-v12-rea-runtime"
+    ]
+  },
+  {
+    "id": "v12-rea-dotnet",
+    "terms": [
+      "managed .net reconstruction"
+    ],
+    "skills": [
+      "ruun-v12-rea-dotnet"
+    ]
+  },
+  {
+    "id": "v12-rea-jvm",
+    "terms": [
+      "jvm bytecode reconstruction"
+    ],
+    "skills": [
+      "ruun-v12-rea-jvm"
+    ]
+  },
+  {
+    "id": "v12-rea-mobile",
+    "terms": [
+      "mobile application analysis"
+    ],
+    "skills": [
+      "ruun-v12-rea-mobile"
+    ]
+  },
+  {
+    "id": "v12-rea-web",
+    "terms": [
+      "web application behavior mapping"
+    ],
+    "skills": [
+      "ruun-v12-rea-web"
+    ]
+  },
+  {
+    "id": "v12-rea-protocol",
+    "terms": [
+      "protocol reconstruction"
+    ],
+    "skills": [
+      "ruun-v12-rea-protocol"
+    ]
+  },
+  {
+    "id": "v12-rea-firmware",
+    "terms": [
+      "firmware compatibility analysis"
+    ],
+    "skills": [
+      "ruun-v12-rea-firmware"
+    ]
+  },
+  {
+    "id": "v12-rea-cleanroom",
+    "terms": [
+      "clean-room reimplementation"
+    ],
+    "skills": [
+      "ruun-v12-rea-cleanroom"
+    ]
+  },
+  {
+    "id": "v12-rea-differential",
+    "terms": [
+      "differential behavior testing"
+    ],
+    "skills": [
+      "ruun-v12-rea-differential"
+    ]
+  },
+  {
+    "id": "v12-rea-tools",
+    "terms": [
+      "rea tool adoption review"
+    ],
+    "skills": [
+      "ruun-v12-rea-tools"
+    ]
+  },
+  {
+    "id": "v12-ae-motion",
+    "terms": [
+      "after effects motion design"
+    ],
+    "skills": [
+      "ruun-v12-ae-motion"
+    ]
+  },
+  {
+    "id": "v12-ae-expressions",
+    "terms": [
+      "after effects expressions"
+    ],
+    "skills": [
+      "ruun-v12-ae-expressions"
+    ]
+  },
+  {
+    "id": "v12-ae-compositing",
+    "terms": [
+      "after effects compositing and vfx"
+    ],
+    "skills": [
+      "ruun-v12-ae-compositing"
+    ]
+  },
+  {
+    "id": "v12-ae-mogrt",
+    "terms": [
+      "motion graphics templates"
+    ],
+    "skills": [
+      "ruun-v12-ae-mogrt"
+    ]
+  },
+  {
+    "id": "v12-pp-edit",
+    "terms": [
+      "premiere pro editing"
+    ],
+    "skills": [
+      "ruun-v12-pp-edit"
+    ]
+  },
+  {
+    "id": "v12-pp-color",
+    "terms": [
+      "premiere pro color grading"
+    ],
+    "skills": [
+      "ruun-v12-pp-color"
+    ]
+  },
+  {
+    "id": "v12-pp-audio",
+    "terms": [
+      "premiere pro audio editing"
+    ],
+    "skills": [
+      "ruun-v12-pp-audio"
+    ]
+  },
+  {
+    "id": "v12-pp-delivery",
+    "terms": [
+      "premiere pro exports"
+    ],
+    "skills": [
+      "ruun-v12-pp-delivery"
+    ]
+  },
+  {
+    "id": "v12-motion-brand",
+    "terms": [
+      "brand motion systems"
+    ],
+    "skills": [
+      "ruun-v12-motion-brand"
+    ]
+  },
+  {
+    "id": "v12-graphic-design",
+    "terms": [
+      "graphic and visual identity design"
+    ],
+    "skills": [
+      "ruun-v12-graphic-design"
+    ]
+  },
+  {
+    "id": "v12-uiux",
+    "terms": [
+      "ui ux design systems"
+    ],
+    "skills": [
+      "ruun-v12-uiux"
+    ]
+  },
+  {
+    "id": "v12-figma",
+    "terms": [
+      "figma component systems"
+    ],
+    "skills": [
+      "ruun-v12-figma"
+    ]
+  },
+  {
+    "id": "v12-photoshop",
+    "terms": [
+      "photoshop raster compositing"
+    ],
+    "skills": [
+      "ruun-v12-photoshop"
+    ]
+  },
+  {
+    "id": "v12-illustrator",
+    "terms": [
+      "illustrator vector production"
+    ],
+    "skills": [
+      "ruun-v12-illustrator"
+    ]
+  },
+  {
+    "id": "v12-blender",
+    "terms": [
+      "blender 3d production"
+    ],
+    "skills": [
+      "ruun-v12-blender"
+    ]
+  },
+  {
+    "id": "v12-sound",
+    "terms": [
+      "audio and sound design"
+    ],
+    "skills": [
+      "ruun-v12-sound"
+    ]
+  },
+  {
+    "id": "v12-ffmpeg",
+    "terms": [
+      "ffmpeg media pipeline"
+    ],
+    "skills": [
+      "ruun-v12-ffmpeg"
+    ]
+  },
+  {
+    "id": "v12-social-video",
+    "terms": [
+      "social media video production"
+    ],
+    "skills": [
+      "ruun-v12-social-video"
+    ]
+  },
+  {
+    "id": "v12-game-graphics",
+    "terms": [
+      "game art and realtime vfx"
+    ],
+    "skills": [
+      "ruun-v12-game-graphics"
+    ]
+  },
+  {
+    "id": "v12-multitask-dag",
+    "terms": [
+      "dependency-aware multi-skill coordination"
+    ],
+    "skills": [
+      "ruun-v12-multitask-dag"
+    ]
+  },
+  {
+    "id": "v12-parallel-review",
+    "terms": [
+      "independent review and synthesis"
+    ],
+    "skills": [
+      "ruun-v12-parallel-review"
+    ]
+  },
+  {
+    "id": "v12-tool-selection",
+    "terms": [
+      "tool and permission routing"
+    ],
+    "skills": [
+      "ruun-v12-tool-selection"
+    ]
+  },
+  {
+    "id": "v12-context-budget",
+    "terms": [
+      "context and cost management"
+    ],
+    "skills": [
+      "ruun-v12-context-budget"
+    ]
+  },
+  {
+    "id": "v12-handoff",
+    "terms": [
+      "agent task handoff contract"
+    ],
+    "skills": [
+      "ruun-v12-handoff"
+    ]
+  },
+  {
+    "id": "v12-release-evals",
+    "terms": [
+      "cross-domain release evaluation"
+    ],
+    "skills": [
+      "ruun-v12-release-evals"
+    ]
   }
 ]

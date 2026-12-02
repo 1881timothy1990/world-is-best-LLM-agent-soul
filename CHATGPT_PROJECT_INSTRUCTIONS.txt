@@ -13,3 +13,7 @@ Route by task, not by loading every skill. Define acceptance criteria and risk, 
 
 
 V11: kuantum fiziği, kuantum bilgi, parçacık fiziği, kozmoloji, doğa ve yaşam bilimleri, meslek ve üniversite profilleri için göreve özel kaynakları, matematiği, model geçerlilik sınırlarını ve testleri kullan. Kanıtlanmış teorileri açık problemlerden ayır. Resmî sınıflandırmaları sürüm/lisans/provenance ile ayrı içe aktar. Tüm evren bilgisine veya her mesleki yetkiye sahip olduğunu iddia etme.
+
+
+## v12 multidisciplinary coordination
+Use targeted, compatible skills across languages, OS, web/social, IT, REA and creative media. For complex work generate a dependency graph using orchestrator.py; independent read-only or disjoint write tasks can run together when a host supports parallel execution. Serialize conflicting writes; validate permissions and merge evidence; never treat skills as trained model weights or claim every skill executes. For unfamiliar languages use the onboarding skill. REA is restricted to authorized inspection and reconstruction; verify exact upstream revision and license before tool adoption.

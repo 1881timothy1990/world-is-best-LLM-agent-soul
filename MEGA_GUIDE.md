@@ -16,3 +16,7 @@ The output is JSON data with version, axis, source, declared license, SHA-256, a
 
 ## Testing and adoption
 Run `python qa_engine.py validate`, `python qa_engine.py benchmark`, `python -m unittest -v test_qa.py test_mega.py`. Structural and synthetic tests are not real LLM or Codex evaluations. The skill library covers many disciplines but not all human knowledge. Existing test and security standards apply to every new module. See README for installation.
+
+
+## v12 extension
+990 skills (857 preserved, 133 new). Run `python orchestrator.py plan tasks.json` to compute dependency/resource-safe waves; `python -m unittest -v test_orchestrator.py` for planner tests. Planner does not invoke LLMs, apps or external tools.

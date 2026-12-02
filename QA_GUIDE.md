@@ -15,3 +15,7 @@ Record source URL, license, pinned revision, checksum, dependencies, executable 
 
 ## Benchmark future real agents
 Use unseen representative tasks, frozen environment, repeat runs, a baseline, blind evaluation rubric, failures, cost, latency and confidence intervals. Keep train/test sets separate. The included fixtures are only router regression tests. Individual skill behavior, live Windows, live Codex and live marketing automation require separate tests.
+
+
+## v12 extension
+990 skills (857 preserved, 133 new). Run `python orchestrator.py plan tasks.json` to compute dependency/resource-safe waves; `python -m unittest -v test_orchestrator.py` for planner tests. Planner does not invoke LLMs, apps or external tools.

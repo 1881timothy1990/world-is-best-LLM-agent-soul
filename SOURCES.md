@@ -118,3 +118,21 @@ Original RUUN workflows; no certification or external skill installation claimed
 - CROSSREF: [Crossref REST metadata](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)
 
 Original workflows; no complete third-party datasets or course contents imported. Links are entry points, not proof of every module.
+
+
+## v12 primary reference index (recheck versions before use)
+- C#: https://learn.microsoft.com/en-us/dotnet/csharp/
+- Rust: https://doc.rust-lang.org/stable/reference/
+- Android: https://developer.android.com/training/testing/fundamentals
+- Apple: https://developer.apple.com/documentation/testing/
+- MDN: https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility
+- Windows: https://learn.microsoft.com/en-us/windows/apps/
+- Linux: https://docs.kernel.org/
+- Java: https://dev.java/learn/
+- REA: https://github.com/morluto/rea
+- REA Skill: https://github.com/smartworldarafath/REA_Skill
+- After Effects: https://helpx.adobe.com/after-effects/desktop.html
+- Premiere: https://www.adobe.com/learn/premiere-pro/web/create-edit-sequence
+- Kubernetes: https://kubernetes.io/docs/
+- Agent Skills: https://agentskills.io/specification
+REA references only; upstream implementation not installed or vendored.

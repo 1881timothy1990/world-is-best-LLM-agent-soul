@@ -21,8 +21,22 @@ test_dangling (test_mega.TaxonomyTests.test_dangling) ... ok
 test_duplicate (test_mega.TaxonomyTests.test_duplicate) ... ok
 test_import (test_mega.TaxonomyTests.test_import) ... ok
 test_missing_columns (test_mega.TaxonomyTests.test_missing_columns) ... ok
+test_conflicting_writes (test_orchestrator.TestPlanner.test_conflicting_writes) ... ok
+test_cycle (test_orchestrator.TestPlanner.test_cycle) ... ok
+test_dependency (test_orchestrator.TestPlanner.test_dependency) ... ok
+test_duplicate (test_orchestrator.TestPlanner.test_duplicate) ... ok
+test_missing_dep (test_orchestrator.TestPlanner.test_missing_dep) ... ok
+test_never_executed (test_orchestrator.TestPlanner.test_never_executed) ... ok
+test_no_approval (test_orchestrator.TestPlanner.test_no_approval) ... ok
+test_parallel (test_orchestrator.TestPlanner.test_parallel) ... ok
+test_parallel_limit (test_orchestrator.TestPlanner.test_parallel_limit) ... ok
+test_read_write (test_orchestrator.TestPlanner.test_read_write) ... ok
+test_select (test_orchestrator.TestPlanner.test_select) ... ok
+test_shared_reads (test_orchestrator.TestPlanner.test_shared_reads) ... ok
+test_unknown_skill (test_orchestrator.TestPlanner.test_unknown_skill) ... ok
+test_unmatched (test_orchestrator.TestPlanner.test_unmatched) ... ok
 
 ----------------------------------------------------------------------
-Ran 23 tests in 0.390s
+Ran 37 tests in 0.579s
 
 OK

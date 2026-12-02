@@ -258,5 +258,936 @@
       "ruun-v11-meta-analysis"
     ],
     "unmatched": false
+  },
+  {
+    "id": "v12-c-ownership",
+    "query": "Task: C memory and resource ownership",
+    "required": [
+      "ruun-v12-c-ownership"
+    ]
+  },
+  {
+    "id": "v12-c-portability",
+    "query": "Task: C cross-platform portability",
+    "required": [
+      "ruun-v12-c-portability"
+    ]
+  },
+  {
+    "id": "v12-cpp-modern",
+    "query": "Task: Modern C++",
+    "required": [
+      "ruun-v12-cpp-modern"
+    ]
+  },
+  {
+    "id": "v12-cpp-concurrency",
+    "query": "Task: C++ concurrency",
+    "required": [
+      "ruun-v12-cpp-concurrency"
+    ]
+  },
+  {
+    "id": "v12-cpp-abi",
+    "query": "Task: C++ ABI and FFI",
+    "required": [
+      "ruun-v12-cpp-abi"
+    ]
+  },
+  {
+    "id": "v12-csharp-dotnet",
+    "query": "Task: C# and .NET",
+    "required": [
+      "ruun-v12-csharp-dotnet"
+    ]
+  },
+  {
+    "id": "v12-csharp-performance",
+    "query": "Task: .NET runtime profiling",
+    "required": [
+      "ruun-v12-csharp-performance"
+    ]
+  },
+  {
+    "id": "v12-rust-systems",
+    "query": "Task: Rust systems programming",
+    "required": [
+      "ruun-v12-rust-systems"
+    ]
+  },
+  {
+    "id": "v12-rust-async",
+    "query": "Task: Rust async",
+    "required": [
+      "ruun-v12-rust-async"
+    ]
+  },
+  {
+    "id": "v12-java-jvm",
+    "query": "Task: Java and JVM",
+    "required": [
+      "ruun-v12-java-jvm"
+    ]
+  },
+  {
+    "id": "v12-kotlin",
+    "query": "Task: Kotlin",
+    "required": [
+      "ruun-v12-kotlin"
+    ]
+  },
+  {
+    "id": "v12-python",
+    "query": "Task: Python engineering",
+    "required": [
+      "ruun-v12-python"
+    ]
+  },
+  {
+    "id": "v12-javascript",
+    "query": "Task: JavaScript engineering",
+    "required": [
+      "ruun-v12-javascript"
+    ]
+  },
+  {
+    "id": "v12-typescript",
+    "query": "Task: TypeScript",
+    "required": [
+      "ruun-v12-typescript"
+    ]
+  },
+  {
+    "id": "v12-go",
+    "query": "Task: go programming",
+    "required": [
+      "ruun-v12-go"
+    ]
+  },
+  {
+    "id": "v12-swift",
+    "query": "Task: Swift",
+    "required": [
+      "ruun-v12-swift"
+    ]
+  },
+  {
+    "id": "v12-objective-c",
+    "query": "Task: Objective-C",
+    "required": [
+      "ruun-v12-objective-c"
+    ]
+  },
+  {
+    "id": "v12-php",
+    "query": "Task: PHP",
+    "required": [
+      "ruun-v12-php"
+    ]
+  },
+  {
+    "id": "v12-ruby",
+    "query": "Task: Ruby",
+    "required": [
+      "ruun-v12-ruby"
+    ]
+  },
+  {
+    "id": "v12-dart",
+    "query": "Task: Dart",
+    "required": [
+      "ruun-v12-dart"
+    ]
+  },
+  {
+    "id": "v12-lua",
+    "query": "Task: Lua",
+    "required": [
+      "ruun-v12-lua"
+    ]
+  },
+  {
+    "id": "v12-r",
+    "query": "Task: r programming",
+    "required": [
+      "ruun-v12-r"
+    ]
+  },
+  {
+    "id": "v12-julia",
+    "query": "Task: Julia",
+    "required": [
+      "ruun-v12-julia"
+    ]
+  },
+  {
+    "id": "v12-matlab",
+    "query": "Task: MATLAB and Octave",
+    "required": [
+      "ruun-v12-matlab"
+    ]
+  },
+  {
+    "id": "v12-fortran",
+    "query": "Task: Fortran",
+    "required": [
+      "ruun-v12-fortran"
+    ]
+  },
+  {
+    "id": "v12-cobol",
+    "query": "Task: COBOL",
+    "required": [
+      "ruun-v12-cobol"
+    ]
+  },
+  {
+    "id": "v12-ada-spark",
+    "query": "Task: Ada and SPARK",
+    "required": [
+      "ruun-v12-ada-spark"
+    ]
+  },
+  {
+    "id": "v12-zig",
+    "query": "Task: Zig",
+    "required": [
+      "ruun-v12-zig"
+    ]
+  },
+  {
+    "id": "v12-nim",
+    "query": "Task: Nim",
+    "required": [
+      "ruun-v12-nim"
+    ]
+  },
+  {
+    "id": "v12-d-language",
+    "query": "Task: d programming language",
+    "required": [
+      "ruun-v12-d-language"
+    ]
+  },
+  {
+    "id": "v12-haskell",
+    "query": "Task: Haskell",
+    "required": [
+      "ruun-v12-haskell"
+    ]
+  },
+  {
+    "id": "v12-ocaml",
+    "query": "Task: OCaml",
+    "required": [
+      "ruun-v12-ocaml"
+    ]
+  },
+  {
+    "id": "v12-fsharp",
+    "query": "Task: F#",
+    "required": [
+      "ruun-v12-fsharp"
+    ]
+  },
+  {
+    "id": "v12-scala",
+    "query": "Task: Scala",
+    "required": [
+      "ruun-v12-scala"
+    ]
+  },
+  {
+    "id": "v12-elixir",
+    "query": "Task: Elixir and Erlang",
+    "required": [
+      "ruun-v12-elixir"
+    ]
+  },
+  {
+    "id": "v12-clojure",
+    "query": "Task: Clojure",
+    "required": [
+      "ruun-v12-clojure"
+    ]
+  },
+  {
+    "id": "v12-lisp",
+    "query": "Task: Common Lisp and Scheme",
+    "required": [
+      "ruun-v12-lisp"
+    ]
+  },
+  {
+    "id": "v12-prolog",
+    "query": "Task: Prolog",
+    "required": [
+      "ruun-v12-prolog"
+    ]
+  },
+  {
+    "id": "v12-assembly",
+    "query": "Task: x86-64 ARM64 RISC-V assembly",
+    "required": [
+      "ruun-v12-assembly"
+    ]
+  },
+  {
+    "id": "v12-sql",
+    "query": "Task: SQL and database programming",
+    "required": [
+      "ruun-v12-sql"
+    ]
+  },
+  {
+    "id": "v12-shell",
+    "query": "Task: Bash POSIX shell PowerShell",
+    "required": [
+      "ruun-v12-shell"
+    ]
+  },
+  {
+    "id": "v12-hdl",
+    "query": "Task: Verilog SystemVerilog VHDL",
+    "required": [
+      "ruun-v12-hdl"
+    ]
+  },
+  {
+    "id": "v12-wasm",
+    "query": "Task: WebAssembly",
+    "required": [
+      "ruun-v12-wasm"
+    ]
+  },
+  {
+    "id": "v12-shader",
+    "query": "Task: GLSL HLSL WGSL",
+    "required": [
+      "ruun-v12-shader"
+    ]
+  },
+  {
+    "id": "v12-new-language",
+    "query": "Task: Unlisted language onboarding",
+    "required": [
+      "ruun-v12-new-language"
+    ]
+  },
+  {
+    "id": "v12-windows-native",
+    "query": "Task: Windows Win32 WinUI WPF",
+    "required": [
+      "ruun-v12-windows-native"
+    ]
+  },
+  {
+    "id": "v12-windows-services",
+    "query": "Task: Windows services and drivers",
+    "required": [
+      "ruun-v12-windows-services"
+    ]
+  },
+  {
+    "id": "v12-linux-admin",
+    "query": "Task: Linux systems administration",
+    "required": [
+      "ruun-v12-linux-admin"
+    ]
+  },
+  {
+    "id": "v12-linux-internals",
+    "query": "Task: Linux kernel and eBPF observation",
+    "required": [
+      "ruun-v12-linux-internals"
+    ]
+  },
+  {
+    "id": "v12-macos",
+    "query": "Task: macOS application engineering",
+    "required": [
+      "ruun-v12-macos"
+    ]
+  },
+  {
+    "id": "v12-android-native",
+    "query": "Task: Android Kotlin and Jetpack Compose",
+    "required": [
+      "ruun-v12-android-native"
+    ]
+  },
+  {
+    "id": "v12-android-ndk",
+    "query": "Task: Android native NDK",
+    "required": [
+      "ruun-v12-android-ndk"
+    ]
+  },
+  {
+    "id": "v12-ios-native",
+    "query": "Task: iOS SwiftUI and UIKit",
+    "required": [
+      "ruun-v12-ios-native"
+    ]
+  },
+  {
+    "id": "v12-ios-release",
+    "query": "Task: iOS delivery",
+    "required": [
+      "ruun-v12-ios-release"
+    ]
+  },
+  {
+    "id": "v12-flutter",
+    "query": "Task: Flutter apps",
+    "required": [
+      "ruun-v12-flutter"
+    ]
+  },
+  {
+    "id": "v12-react-native",
+    "query": "Task: React Native",
+    "required": [
+      "ruun-v12-react-native"
+    ]
+  },
+  {
+    "id": "v12-maui",
+    "query": "Task: .NET MAUI",
+    "required": [
+      "ruun-v12-maui"
+    ]
+  },
+  {
+    "id": "v12-electron",
+    "query": "Task: Electron desktop",
+    "required": [
+      "ruun-v12-electron"
+    ]
+  },
+  {
+    "id": "v12-tauri",
+    "query": "Task: Tauri desktop",
+    "required": [
+      "ruun-v12-tauri"
+    ]
+  },
+  {
+    "id": "v12-qt",
+    "query": "Task: Qt desktop and embedded",
+    "required": [
+      "ruun-v12-qt"
+    ]
+  },
+  {
+    "id": "v12-embedded",
+    "query": "Task: Embedded RTOS",
+    "required": [
+      "ruun-v12-embedded"
+    ]
+  },
+  {
+    "id": "v12-bsd",
+    "query": "Task: BSD and Unix",
+    "required": [
+      "ruun-v12-bsd"
+    ]
+  },
+  {
+    "id": "v12-platform-matrix",
+    "query": "Task: Cross-platform compatibility",
+    "required": [
+      "ruun-v12-platform-matrix"
+    ]
+  },
+  {
+    "id": "v12-frontend",
+    "query": "Task: HTML CSS responsive UI",
+    "required": [
+      "ruun-v12-frontend"
+    ]
+  },
+  {
+    "id": "v12-react",
+    "query": "Task: React",
+    "required": [
+      "ruun-v12-react"
+    ]
+  },
+  {
+    "id": "v12-vue",
+    "query": "Task: Vue",
+    "required": [
+      "ruun-v12-vue"
+    ]
+  },
+  {
+    "id": "v12-angular",
+    "query": "Task: Angular",
+    "required": [
+      "ruun-v12-angular"
+    ]
+  },
+  {
+    "id": "v12-svelte",
+    "query": "Task: Svelte",
+    "required": [
+      "ruun-v12-svelte"
+    ]
+  },
+  {
+    "id": "v12-next",
+    "query": "Task: Next.js and SSR",
+    "required": [
+      "ruun-v12-next"
+    ]
+  },
+  {
+    "id": "v12-backend",
+    "query": "Task: Backend APIs and services",
+    "required": [
+      "ruun-v12-backend"
+    ]
+  },
+  {
+    "id": "v12-graphql",
+    "query": "Task: GraphQL",
+    "required": [
+      "ruun-v12-graphql"
+    ]
+  },
+  {
+    "id": "v12-realtime",
+    "query": "Task: WebSocket and SSE",
+    "required": [
+      "ruun-v12-realtime"
+    ]
+  },
+  {
+    "id": "v12-pwa",
+    "query": "Task: Progressive web apps",
+    "required": [
+      "ruun-v12-pwa"
+    ]
+  },
+  {
+    "id": "v12-web-perf",
+    "query": "Task: Web performance",
+    "required": [
+      "ruun-v12-web-perf"
+    ]
+  },
+  {
+    "id": "v12-web-access",
+    "query": "Task: Web accessibility",
+    "required": [
+      "ruun-v12-web-access"
+    ]
+  },
+  {
+    "id": "v12-social-app",
+    "query": "Task: Social network product",
+    "required": [
+      "ruun-v12-social-app"
+    ]
+  },
+  {
+    "id": "v12-social-api",
+    "query": "Task: Social media integrations",
+    "required": [
+      "ruun-v12-social-api"
+    ]
+  },
+  {
+    "id": "v12-community-tools",
+    "query": "Task: Community management tooling",
+    "required": [
+      "ruun-v12-community-tools"
+    ]
+  },
+  {
+    "id": "v12-commerce",
+    "query": "Task: E-commerce engineering",
+    "required": [
+      "ruun-v12-commerce"
+    ]
+  },
+  {
+    "id": "v12-cms",
+    "query": "Task: CMS and publishing",
+    "required": [
+      "ruun-v12-cms"
+    ]
+  },
+  {
+    "id": "v12-network",
+    "query": "Task: Networking and diagnostics",
+    "required": [
+      "ruun-v12-network"
+    ]
+  },
+  {
+    "id": "v12-identity",
+    "query": "Task: Identity and access management",
+    "required": [
+      "ruun-v12-identity"
+    ]
+  },
+  {
+    "id": "v12-cloud",
+    "query": "Task: Cloud architecture",
+    "required": [
+      "ruun-v12-cloud"
+    ]
+  },
+  {
+    "id": "v12-containers",
+    "query": "Task: Docker and OCI",
+    "required": [
+      "ruun-v12-containers"
+    ]
+  },
+  {
+    "id": "v12-kubernetes",
+    "query": "Task: Kubernetes",
+    "required": [
+      "ruun-v12-kubernetes"
+    ]
+  },
+  {
+    "id": "v12-iac",
+    "query": "Task: Infrastructure as code",
+    "required": [
+      "ruun-v12-iac"
+    ]
+  },
+  {
+    "id": "v12-ci",
+    "query": "Task: CI/CD",
+    "required": [
+      "ruun-v12-ci"
+    ]
+  },
+  {
+    "id": "v12-observability",
+    "query": "Task: OpenTelemetry and SRE",
+    "required": [
+      "ruun-v12-observability"
+    ]
+  },
+  {
+    "id": "v12-storage",
+    "query": "Task: Storage and backup",
+    "required": [
+      "ruun-v12-storage"
+    ]
+  },
+  {
+    "id": "v12-virtualization",
+    "query": "Task: Virtualization and hypervisors",
+    "required": [
+      "ruun-v12-virtualization"
+    ]
+  },
+  {
+    "id": "v12-helpdesk",
+    "query": "Task: IT support and service desk",
+    "required": [
+      "ruun-v12-helpdesk"
+    ]
+  },
+  {
+    "id": "v12-endpoint",
+    "query": "Task: Endpoint management",
+    "required": [
+      "ruun-v12-endpoint"
+    ]
+  },
+  {
+    "id": "v12-database",
+    "query": "Task: Database reliability",
+    "required": [
+      "ruun-v12-database"
+    ]
+  },
+  {
+    "id": "v12-messaging",
+    "query": "Task: Message queues and events",
+    "required": [
+      "ruun-v12-messaging"
+    ]
+  },
+  {
+    "id": "v12-hardware",
+    "query": "Task: PC hardware diagnostics",
+    "required": [
+      "ruun-v12-hardware"
+    ]
+  },
+  {
+    "id": "v12-supply-chain",
+    "query": "Task: Software supply chain",
+    "required": [
+      "ruun-v12-supply-chain"
+    ]
+  },
+  {
+    "id": "v12-rea-scope",
+    "query": "Task: REA authorized scope and evidence",
+    "required": [
+      "ruun-v12-rea-scope"
+    ]
+  },
+  {
+    "id": "v12-rea-static",
+    "query": "Task: Native static analysis",
+    "required": [
+      "ruun-v12-rea-static"
+    ]
+  },
+  {
+    "id": "v12-rea-runtime",
+    "query": "Task: Runtime behavior analysis",
+    "required": [
+      "ruun-v12-rea-runtime"
+    ]
+  },
+  {
+    "id": "v12-rea-dotnet",
+    "query": "Task: Managed .NET reconstruction",
+    "required": [
+      "ruun-v12-rea-dotnet"
+    ]
+  },
+  {
+    "id": "v12-rea-jvm",
+    "query": "Task: JVM bytecode reconstruction",
+    "required": [
+      "ruun-v12-rea-jvm"
+    ]
+  },
+  {
+    "id": "v12-rea-mobile",
+    "query": "Task: Mobile application analysis",
+    "required": [
+      "ruun-v12-rea-mobile"
+    ]
+  },
+  {
+    "id": "v12-rea-web",
+    "query": "Task: Web application behavior mapping",
+    "required": [
+      "ruun-v12-rea-web"
+    ]
+  },
+  {
+    "id": "v12-rea-protocol",
+    "query": "Task: Protocol reconstruction",
+    "required": [
+      "ruun-v12-rea-protocol"
+    ]
+  },
+  {
+    "id": "v12-rea-firmware",
+    "query": "Task: Firmware compatibility analysis",
+    "required": [
+      "ruun-v12-rea-firmware"
+    ]
+  },
+  {
+    "id": "v12-rea-cleanroom",
+    "query": "Task: Clean-room reimplementation",
+    "required": [
+      "ruun-v12-rea-cleanroom"
+    ]
+  },
+  {
+    "id": "v12-rea-differential",
+    "query": "Task: Differential behavior testing",
+    "required": [
+      "ruun-v12-rea-differential"
+    ]
+  },
+  {
+    "id": "v12-rea-tools",
+    "query": "Task: REA tool adoption review",
+    "required": [
+      "ruun-v12-rea-tools"
+    ]
+  },
+  {
+    "id": "v12-ae-motion",
+    "query": "Task: After Effects motion design",
+    "required": [
+      "ruun-v12-ae-motion"
+    ]
+  },
+  {
+    "id": "v12-ae-expressions",
+    "query": "Task: After Effects expressions",
+    "required": [
+      "ruun-v12-ae-expressions"
+    ]
+  },
+  {
+    "id": "v12-ae-compositing",
+    "query": "Task: After Effects compositing and VFX",
+    "required": [
+      "ruun-v12-ae-compositing"
+    ]
+  },
+  {
+    "id": "v12-ae-mogrt",
+    "query": "Task: Motion Graphics templates",
+    "required": [
+      "ruun-v12-ae-mogrt"
+    ]
+  },
+  {
+    "id": "v12-pp-edit",
+    "query": "Task: Premiere Pro editing",
+    "required": [
+      "ruun-v12-pp-edit"
+    ]
+  },
+  {
+    "id": "v12-pp-color",
+    "query": "Task: Premiere Pro color grading",
+    "required": [
+      "ruun-v12-pp-color"
+    ]
+  },
+  {
+    "id": "v12-pp-audio",
+    "query": "Task: Premiere Pro audio editing",
+    "required": [
+      "ruun-v12-pp-audio"
+    ]
+  },
+  {
+    "id": "v12-pp-delivery",
+    "query": "Task: Premiere Pro exports",
+    "required": [
+      "ruun-v12-pp-delivery"
+    ]
+  },
+  {
+    "id": "v12-motion-brand",
+    "query": "Task: Brand motion systems",
+    "required": [
+      "ruun-v12-motion-brand"
+    ]
+  },
+  {
+    "id": "v12-graphic-design",
+    "query": "Task: Graphic and visual identity design",
+    "required": [
+      "ruun-v12-graphic-design"
+    ]
+  },
+  {
+    "id": "v12-uiux",
+    "query": "Task: UI UX design systems",
+    "required": [
+      "ruun-v12-uiux"
+    ]
+  },
+  {
+    "id": "v12-figma",
+    "query": "Task: Figma component systems",
+    "required": [
+      "ruun-v12-figma"
+    ]
+  },
+  {
+    "id": "v12-photoshop",
+    "query": "Task: Photoshop raster compositing",
+    "required": [
+      "ruun-v12-photoshop"
+    ]
+  },
+  {
+    "id": "v12-illustrator",
+    "query": "Task: Illustrator vector production",
+    "required": [
+      "ruun-v12-illustrator"
+    ]
+  },
+  {
+    "id": "v12-blender",
+    "query": "Task: Blender 3D production",
+    "required": [
+      "ruun-v12-blender"
+    ]
+  },
+  {
+    "id": "v12-sound",
+    "query": "Task: Audio and sound design",
+    "required": [
+      "ruun-v12-sound"
+    ]
+  },
+  {
+    "id": "v12-ffmpeg",
+    "query": "Task: FFmpeg media pipeline",
+    "required": [
+      "ruun-v12-ffmpeg"
+    ]
+  },
+  {
+    "id": "v12-social-video",
+    "query": "Task: Social media video production",
+    "required": [
+      "ruun-v12-social-video"
+    ]
+  },
+  {
+    "id": "v12-game-graphics",
+    "query": "Task: Game art and realtime VFX",
+    "required": [
+      "ruun-v12-game-graphics"
+    ]
+  },
+  {
+    "id": "v12-multitask-dag",
+    "query": "Task: Dependency-aware multi-skill coordination",
+    "required": [
+      "ruun-v12-multitask-dag"
+    ]
+  },
+  {
+    "id": "v12-parallel-review",
+    "query": "Task: Independent review and synthesis",
+    "required": [
+      "ruun-v12-parallel-review"
+    ]
+  },
+  {
+    "id": "v12-tool-selection",
+    "query": "Task: Tool and permission routing",
+    "required": [
+      "ruun-v12-tool-selection"
+    ]
+  },
+  {
+    "id": "v12-context-budget",
+    "query": "Task: Context and cost management",
+    "required": [
+      "ruun-v12-context-budget"
+    ]
+  },
+  {
+    "id": "v12-handoff",
+    "query": "Task: Agent task handoff contract",
+    "required": [
+      "ruun-v12-handoff"
+    ]
+  },
+  {
+    "id": "v12-release-evals",
+    "query": "Task: Cross-domain release evaluation",
+    "required": [
+      "ruun-v12-release-evals"
+    ]
   }
 ]

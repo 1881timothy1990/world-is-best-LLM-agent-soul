@@ -1,1018 +1,992 @@
-# RUUN v11 Mega Knowledge — 857 skill
-
-748 preserved; 109 new.
-
-## AI veri ve guvenli operasyon (12)
-- **ruun-dataset-validation** — Veri seti doğrulama
-- **ruun-ml-baseline-design** — ML baseline
-- **ruun-model-calibration** — Model kalibrasyonu
-- **ruun-llm-eval-design** — LLM eval
-- **ruun-retrieval-evaluation** — RAG retrieval eval
-- **ruun-agent-tool-contracts** — Agent tool sözleşmesi
-- **ruun-prompt-injection-defense** — Prompt injection savunması
-- **ruun-pipeline-data-lineage** — Veri lineage
-- **ruun-ci-quality-gates** — CI kalite kapıları
-- **ruun-container-hardening** — Container güvenliği
-- **ruun-backup-restore-validation** — Backup ve restore
-- **ruun-security-remediation** — Güvenlik düzeltme
-
-## Anlama ve muhakeme (10)
-- **ruun-intent-extraction** — İstek ve hedef çözümleme
-- **ruun-constraint-analysis** — Kısıt ve varsayım analizi
-- **ruun-problem-decomposition** — Problem ayrıştırma
-- **ruun-concept-mapping** — Kavram ve mekanizma haritalama
-- **ruun-ambiguity-resolution** — Belirsizlik çözümü
-- **ruun-counterexample-analysis** — Karşı örnek ve yanlışlama
-- **ruun-decision-matrix** — Çok ölçütlü karar
-- **ruun-mental-model-check** — Zihinsel model doğrulama
-- **ruun-context-reconciliation** — Bağlam uzlaştırma
-- **ruun-uncertainty-calibration** — Belirsizlik kalibrasyonu
-
-## Arastirma ve kanit (10)
-- **ruun-search-query-design** — Araştırma sorgusu tasarımı
-- **ruun-primary-source-tracing** — Birincil kaynağa ulaşma
-- **ruun-citation-audit** — Atıf denetimi
-- **ruun-contradiction-resolution** — Çelişkili kaynak çözümü
-- **ruun-research-gap-analysis** — Araştırma boşluğu
-- **ruun-evidence-synthesis** — Kanıt sentezi
-- **ruun-source-reproducibility** — Kaynak yeniden üretilebilirliği
-- **ruun-standards-version-audit** — Standart ve sürüm denetimi
-- **ruun-technical-benchmark-research** — Benchmark araştırması
-- **ruun-patent-literature-search** — Patent literatürü araştırması
-
-## Bilgi yönetimi (6)
-- **ruun-decision-record** — Karar kaydı
-- **ruun-knowledge-taxonomy** — Bilgi taksonomisi
-- **ruun-document-version-control** — Belge sürüm kontrolü
-- **ruun-skill-provenance** — Skill kaynak denetimi
-- **ruun-skill-evaluation** — Skill değerlendirme
-- **ruun-skill-deduplication** — Skill tekrar analizi
-
-## Bilim (10)
-- **ruun-astronomy-data** — Astronomi verisi
-- **ruun-geology** — Jeoloji
-- **ruun-climate-models** — İklim modeli değerlendirme
-- **ruun-microbiology-literature** — Mikrobiyoloji literatürü
-- **ruun-neuroscience-evidence** — Sinirbilim kanıtı
-- **ruun-genomic-annotation** — Genom anotasyonu
-- **ruun-materials-characterization** — Malzeme karakterizasyonu
-- **ruun-spectroscopy** — Spektroskopi
-- **ruun-fluid-experiment** — Akış deneyleri
-- **ruun-scientific-data-curation** — Bilimsel veri kürasyonu
-
-## Bilim ve matematik (18)
-- **ruun-hypothesis-design** — Bilimsel hipotez
-- **ruun-experimental-design** — Deney tasarımı
-- **ruun-statistical-inference** — İstatistiksel çıkarım
-- **ruun-power-analysis** — İstatistiksel güç
-- **ruun-bayesian-modeling** — Bayesçi modelleme
-- **ruun-meta-analysis** — Meta analiz
-- **ruun-measurement-uncertainty** — Ölçüm belirsizliği
-- **ruun-dimensional-analysis** — Boyut analizi
-- **ruun-linear-algebra** — Lineer cebir
-- **ruun-optimization-methods** — Optimizasyon
-- **ruun-symbolic-mathematics** — Sembolik matematik
-- **ruun-monte-carlo** — Monte Carlo simülasyonu
-- **ruun-ode-pde-solvers** — Diferansiyel denklem çözümü
-- **ruun-physics-modeling** — Fiziksel modelleme
-- **ruun-chemistry-computation** — Hesaplamalı kimya
-- **ruun-omics-data-quality** — Omics veri kalitesi
-- **ruun-reproducible-notebooks** — Yeniden üretilebilir notebook
-- **ruun-scientific-peer-review** — Bilimsel hakemlik
-
-## Debug ve performans (12)
-- **ruun-log-timeline-analysis** — Log zaman çizelgesi
-- **ruun-stacktrace-analysis** — Stack trace analizi
-- **ruun-minimal-reproducer** — Minimal reproducer
-- **ruun-binary-search-debug** — Bisect teşhisi
-- **ruun-memory-leak-diagnosis** — Bellek sızıntısı
-- **ruun-race-condition-diagnosis** — Race condition teşhisi
-- **ruun-deadlock-diagnosis** — Deadlock teşhisi
-- **ruun-cpu-profiling** — CPU profiling
-- **ruun-gpu-profiling** — GPU profiling
-- **ruun-io-profiling** — I/O profiling
-- **ruun-network-latency-debug** — Ağ gecikmesi teşhisi
-- **ruun-benchmark-design** — Benchmark tasarımı
-
-## Eğitim (4)
-- **ruun-spaced-retrieval** — Aralıklı tekrar
-- **ruun-misconception-diagnosis** — Kavram yanılgısı teşhisi
-- **ruun-rubric-design** — Rubrik tasarımı
-- **ruun-technical-interview** — Teknik mülakat
-
-## Hata onleme ve test (17)
-- **ruun-acceptance-test-design** — Kabul testi
-- **ruun-boundary-value-testing** — Sınır değer testi
-- **ruun-property-based-testing** — Property based test
-- **ruun-metamorphic-testing** — Metamorfik test
-- **ruun-differential-testing** — Diferansiyel test
-- **ruun-mutation-testing** — Mutation testi
-- **ruun-fuzz-testing** — Parser fuzz testi
-- **ruun-integration-testing** — Entegrasyon testi
-- **ruun-end-to-end-testing** — Uçtan uca test
-- **ruun-regression-test-design** — Regresyon testi
-- **ruun-flaky-test-triage** — Flaky test teşhisi
-- **ruun-coverage-gap-analysis** — Test kapsama boşluğu
-- **ruun-fault-injection** — Hata enjeksiyonu
-- **ruun-release-verification** — Teslim öncesi doğrulama
-- **ruun-review-adversarial** — Eleştirel kod inceleme
-- **ruun-formal-invariants** — Biçimsel invariant
-- **ruun-static-analysis-triage** — Statik analiz triage
-
-## Matematik (8)
-- **ruun-graph-theory** — Graf kuramı
-- **ruun-number-theory** — Sayı teorisi
-- **ruun-combinatorics** — Kombinatorik
-- **ruun-convex-analysis** — Konveks analiz
-- **ruun-information-theory** — Bilgi teorisi
-- **ruun-formal-logic** — Biçimsel mantık
-- **ruun-numerical-linear-solvers** — Sayısal doğrusal çözücüler
-- **ruun-signal-processing** — Sinyal işleme
-
-## Mühendislik (10)
-- **ruun-optical-system-design** — Optik sistemler
-- **ruun-acoustics-analysis** — Akustik
-- **ruun-renewable-energy-model** — Yenilenebilir enerji
-- **ruun-battery-degradation** — Batarya yaşlanması
-- **ruun-sensor-fusion** — Sensör füzyonu
-- **ruun-digital-twin-validation** — Dijital ikiz
-- **ruun-manufacturing-spc** — İstatistiksel proses kontrolü
-- **ruun-industrial-maintenance** — Endüstriyel bakım
-- **ruun-surveying-gis** — Haritacılık
-- **ruun-water-resource-model** — Su kaynakları
-
-## Programlama dilleri (17)
-- **ruun-c-memory-safety** — C programlama
-- **ruun-cpp-modern-engineering** — Modern C++
-- **ruun-rust-ownership** — Rust
-- **ruun-python-engineering** — Python
-- **ruun-javascript-runtime** — JavaScript
-- **ruun-typescript-contracts** — TypeScript
-- **ruun-csharp-dotnet** — C# ve .NET
-- **ruun-java-jvm** — Java JVM
-- **ruun-kotlin-coroutines** — Kotlin
-- **ruun-go-concurrency** — Go
-- **ruun-swift-engineering** — Swift
-- **ruun-zig-systems** — Zig
-- **ruun-shell-automation** — Shell otomasyonu
-- **ruun-powershell-automation** — PowerShell
-- **ruun-sql-correctness** — SQL
-- **ruun-assembly-reading** — Assembly okuma
-- **ruun-functional-programming** — Fonksiyonel programlama
-
-## Sağlık ve hukuk (6)
-- **ruun-clinical-guideline-review** — Klinik kılavuz inceleme
-- **ruun-medical-statistics** — Tıbbi istatistik
-- **ruun-nutrition-evidence** — Beslenme kanıtı
-- **ruun-contract-issue-spotting** — Sözleşme incelemesi
-- **ruun-privacy-impact-review** — Gizlilik etki analizi
-- **ruun-regulatory-change-monitor** — Mevzuat değişikliği analizi
-
-## Sistem ve derleyici (10)
-- **ruun-compiler-diagnostics** — Derleyici teşhisi
-- **ruun-linker-diagnostics** — Linker teşhisi
-- **ruun-build-reproducibility** — Tekrarlanabilir build
-- **ruun-parser-implementation** — Parser geliştirme
-- **ruun-compiler-ir-analysis** — Compiler IR
-- **ruun-os-process-diagnostics** — OS process analizi
-- **ruun-kernel-driver-diagnostics** — Kernel ve driver teşhisi
-- **ruun-filesystem-diagnostics** — Dosya sistemi teşhisi
-- **ruun-embedded-firmware-design** — Embedded firmware
-- **ruun-real-time-scheduling** — Gerçek zamanlı scheduling
-
-## Tersine mühendislik (8)
-- **ruun-re-symbol-recovery** — Sembol kurtarma
-- **ruun-re-debug-symbols** — Debug sembol eşleştirme
-- **ruun-re-parser-validation** — Format parser doğrulama
-- **ruun-re-compiler-artifacts** — Derleyici izi analizi
-- **ruun-re-license-review** — RE lisans ve kapsam
-- **ruun-re-memory-layout** — Bellek yerleşimi analizi
-- **ruun-re-emulation-validation** — Emülasyon doğrulama
-- **ruun-re-evidence-report** — RE kanıt raporu
-
-## Uygulama ve mimari (15)
-- **ruun-algorithm-selection** — Algoritma seçimi
-- **ruun-data-structure-design** — Veri yapısı tasarımı
-- **ruun-state-machine-design** — Durum makinesi
-- **ruun-concurrency-design** — Eşzamanlılık tasarımı
-- **ruun-transaction-design** — Transaction tasarımı
-- **ruun-idempotency-design** — Idempotency
-- **ruun-distributed-consistency** — Dağıtık tutarlılık
-- **ruun-schema-evolution** — Şema evrimi
-- **ruun-api-contract-testing** — API sözleşmesi
-- **ruun-frontend-state-management** — Frontend state
-- **ruun-backend-service-design** — Backend servis
-- **ruun-mobile-lifecycle** — Mobil yaşam döngüsü
-- **ruun-desktop-app-packaging** — Masaüstü paketleme
-- **ruun-migration-planning** — Migration
-- **ruun-legacy-characterization** — Legacy kod karakterizasyonu
-
-## Yaratıcılık (9)
-- **ruun-typography** — Tipografi
-- **ruun-color-management** — Renk yönetimi
-- **ruun-visual-composition** — Görsel kompozisyon
-- **ruun-character-design** — Karakter tasarımı
-- **ruun-level-design** — Oyun seviye tasarımı
-- **ruun-shader-authoring** — Shader tasarımı
-- **ruun-sound-design** — Ses tasarımı
-- **ruun-story-editing** — Hikâye düzenleme
-- **ruun-photography-planning** — Fotoğraf planlama
-
-## Yazılım (26)
-- **ruun-haskell-engineering** — Haskell
-- **ruun-ocaml-engineering** — OCaml
-- **ruun-elixir-engineering** — Elixir OTP
-- **ruun-scala-engineering** — Scala
-- **ruun-ruby-engineering** — Ruby
-- **ruun-php-engineering** — PHP
-- **ruun-lua-engineering** — Lua
-- **ruun-julia-engineering** — Julia
-- **ruun-r-engineering** — R
-- **ruun-wasm-engineering** — WebAssembly
-- **ruun-fortran-engineering** — Fortran
-- **ruun-dart-flutter** — Dart ve Flutter
-- **ruun-react-architecture** — React
-- **ruun-vue-architecture** — Vue
-- **ruun-angular-architecture** — Angular
-- **ruun-svelte-architecture** — Svelte
-- **ruun-database-index-design** — Veritabanı indeks tasarımı
-- **ruun-event-stream-design** — Event streaming
-- **ruun-distributed-tracing** — Dağıtık tracing
-- **ruun-kubernetes-operations** — Kubernetes operasyonları
-- **ruun-terraform-review** — IaC inceleme
-- **ruun-api-versioning** — API sürümleme
-- **ruun-serialization-compatibility** — Serileştirme uyumluluğu
-- **ruun-distributed-cache** — Dağıtık cache
-- **ruun-accessibility-testing** — Erişilebilirlik testi
-- **ruun-localization-testing** — Yerelleştirme testi
-
-## Yetkili tersine muhendislik (14)
-- **ruun-re-scope-and-provenance** — RE kapsam ve köken
-- **ruun-re-binary-format** — Binary format analizi
-- **ruun-re-static-analysis** — Statik RE
-- **ruun-re-control-flow** — Kontrol akışı analizi
-- **ruun-re-data-flow** — Veri akışı analizi
-- **ruun-re-debugger-observation** — Dinamik RE gözlemi
-- **ruun-re-abi-reconstruction** — ABI ve veri tipi çıkarımı
-- **ruun-re-file-format** — Dosya formatı çıkarımı
-- **ruun-re-protocol-documentation** — Protokol dokümantasyonu
-- **ruun-re-binary-diff** — Binary diff
-- **ruun-re-firmware-inventory** — Firmware envanteri
-- **ruun-re-decompiler-validation** — Decompiler doğrulama
-- **ruun-re-malware-defensive-triage** — Savunma amaçlı malware triage
-- **ruun-re-clean-room-spec** — Clean room uyumluluk
-
-## academic-00 (3)
-- **ruun-field-literacy** — Temel okuryazarlık
-- **ruun-field-numeracy** — Temel matematik ve sayısal okuryazarlık
-- **ruun-field-personal-development** — Kişisel gelişim ve yaşam becerileri
-
-## academic-01 (6)
-- **ruun-field-pedagogy** — Eğitim bilimleri ve pedagoji
-- **ruun-field-early-childhood** — Okul öncesi eğitim
-- **ruun-field-special-education** — Özel eğitim
-- **ruun-field-curriculum** — Program geliştirme
-- **ruun-field-educational-assessment** — Eğitimde ölçme ve değerlendirme
-- **ruun-field-vocational-education** — Mesleki ve teknik eğitim
-
-## academic-02 (18)
-- **ruun-field-art-history** — Sanat tarihi
-- **ruun-field-fine-arts** — Güzel sanatlar
-- **ruun-field-musicology** — Müzikoloji ve müzik
-- **ruun-field-theatre** — Tiyatro ve sahne sanatları
-- **ruun-field-film-studies** — Sinema ve televizyon
-- **ruun-field-graphic-design** — Grafik tasarım
-- **ruun-field-industrial-design** — Endüstriyel tasarım
-- **ruun-field-fashion-design** — Moda ve tekstil tasarımı
-- **ruun-field-interior-design** — İç mimarlık
-- **ruun-field-history** — Tarih
-- **ruun-field-archaeology** — Arkeoloji
-- **ruun-field-philosophy** — Felsefe
-- **ruun-field-religious-studies** — İlahiyat ve din bilimleri
-- **ruun-field-linguistics** — Dilbilim
-- **ruun-field-literature** — Edebiyat
-- **ruun-field-translation** — Mütercim tercümanlık
-- **ruun-field-classics** — Klasik filoloji
-- **ruun-field-cultural-heritage** — Kültürel miras ve restorasyon
-
-## academic-03 (11)
-- **ruun-field-economics** — İktisat
-- **ruun-field-political-science** — Siyaset bilimi
-- **ruun-field-international-relations** — Uluslararası ilişkiler
-- **ruun-field-sociology** — Sosyoloji
-- **ruun-field-psychology** — Psikoloji
-- **ruun-field-anthropology** — Antropoloji
-- **ruun-field-human-geography** — Beşeri coğrafya
-- **ruun-field-demography** — Demografi
-- **ruun-field-journalism** — Gazetecilik
-- **ruun-field-information-science** — Bilgi ve belge yönetimi
-- **ruun-field-communication-studies** — İletişim bilimleri
-
-## academic-04 (10)
-- **ruun-field-accounting** — Muhasebe
-- **ruun-field-finance** — Finans ve bankacılık
-- **ruun-field-business-management** — İşletme ve yönetim
-- **ruun-field-marketing** — Pazarlama ve marka
-- **ruun-field-human-resources** — İnsan kaynakları
-- **ruun-field-public-administration** — Kamu yönetimi
-- **ruun-field-law** — Hukuk
-- **ruun-field-logistics** — Lojistik ve tedarik zinciri
-- **ruun-field-entrepreneurship** — Girişimcilik
-- **ruun-field-insurance** — Sigortacılık
-
-## academic-05 (16)
-- **ruun-field-biology** — Biyoloji
-- **ruun-field-genetics** — Genetik ve moleküler biyoloji
-- **ruun-field-biochemistry** — Biyokimya
-- **ruun-field-microbiology** — Mikrobiyoloji
-- **ruun-field-ecology** — Ekoloji
-- **ruun-field-environmental-science** — Çevre bilimleri
-- **ruun-field-physics** — Fizik
-- **ruun-field-chemistry** — Kimya
-- **ruun-field-astronomy** — Astronomi ve astrofizik
-- **ruun-field-geology** — Jeoloji
-- **ruun-field-geophysics** — Jeofizik
-- **ruun-field-meteorology** — Meteoroloji
-- **ruun-field-oceanography** — Oşinografi
-- **ruun-field-mathematics** — Matematik
-- **ruun-field-statistics** — İstatistik
-- **ruun-field-actuarial-science** — Aktüerya
-
-## academic-06 (7)
-- **ruun-field-computer-science** — Bilgisayar bilimi
-- **ruun-field-software-engineering** — Yazılım mühendisliği
-- **ruun-field-information-systems** — Yönetim bilişim sistemleri
-- **ruun-field-data-science** — Veri bilimi
-- **ruun-field-cybersecurity** — Siber güvenlik
-- **ruun-field-network-engineering** — Ağ ve iletişim teknolojileri
-- **ruun-field-hci** — İnsan bilgisayar etkileşimi
-
-## academic-07 (20)
-- **ruun-field-mechanical-engineering** — Makine mühendisliği
-- **ruun-field-electrical-engineering** — Elektrik mühendisliği
-- **ruun-field-electronics-engineering** — Elektronik mühendisliği
-- **ruun-field-chemical-engineering** — Kimya mühendisliği
-- **ruun-field-civil-engineering** — İnşaat mühendisliği
-- **ruun-field-architecture** — Mimarlık
-- **ruun-field-urban-planning** — Şehir ve bölge planlama
-- **ruun-field-industrial-engineering** — Endüstri mühendisliği
-- **ruun-field-materials-engineering** — Metalurji ve malzeme mühendisliği
-- **ruun-field-aerospace-engineering** — Havacılık ve uzay mühendisliği
-- **ruun-field-automotive-engineering** — Otomotiv mühendisliği
-- **ruun-field-mechatronics** — Mekatronik ve robotik
-- **ruun-field-biomedical-engineering** — Biyomedikal mühendisliği
-- **ruun-field-energy-engineering** — Enerji sistemleri
-- **ruun-field-mining-engineering** — Maden mühendisliği
-- **ruun-field-food-engineering** — Gıda mühendisliği
-- **ruun-field-textile-engineering** — Tekstil mühendisliği
-- **ruun-field-manufacturing** — Üretim teknolojileri
-- **ruun-field-surveying** — Harita ve geomatik mühendisliği
-- **ruun-field-naval-architecture** — Gemi inşaatı ve deniz mühendisliği
-
-## academic-08 (7)
-- **ruun-field-agronomy** — Tarla bitkileri ve agronomi
-- **ruun-field-horticulture** — Bahçe bitkileri
-- **ruun-field-soil-science** — Toprak bilimi
-- **ruun-field-animal-science** — Zootekni
-- **ruun-field-forestry** — Orman mühendisliği
-- **ruun-field-fisheries** — Su ürünleri ve balıkçılık
-- **ruun-field-veterinary** — Veterinerlik
-
-## academic-09 (14)
-- **ruun-field-medicine** — Tıp
-- **ruun-field-dentistry** — Diş hekimliği
-- **ruun-field-pharmacy** — Eczacılık
-- **ruun-field-nursing** — Hemşirelik
-- **ruun-field-midwifery** — Ebelik
-- **ruun-field-physiotherapy** — Fizyoterapi ve rehabilitasyon
-- **ruun-field-nutrition** — Beslenme ve diyetetik
-- **ruun-field-public-health** — Halk sağlığı ve epidemiyoloji
-- **ruun-field-medical-laboratory** — Tıbbi laboratuvar bilimleri
-- **ruun-field-radiology** — Tıbbi görüntüleme
-- **ruun-field-occupational-therapy** — Ergoterapi
-- **ruun-field-speech-therapy** — Dil ve konuşma terapisi
-- **ruun-field-social-work** — Sosyal hizmet
-- **ruun-field-health-administration** — Sağlık yönetimi
-
-## academic-10 (10)
-- **ruun-field-tourism** — Turizm ve otelcilik
-- **ruun-field-culinary-arts** — Gastronomi ve mutfak sanatları
-- **ruun-field-sports-science** — Spor bilimleri
-- **ruun-field-occupational-safety** — İş sağlığı ve güvenliği
-- **ruun-field-disaster-management** — Afet ve acil durum yönetimi
-- **ruun-field-aviation-management** — Havacılık yönetimi
-- **ruun-field-maritime-transport** — Denizcilik ve ulaştırma
-- **ruun-field-land-transport** — Kara ve demir yolu ulaştırması
-- **ruun-field-personal-services** — Kişisel bakım ve hizmetler
-- **ruun-field-protective-services** — Koruyucu hizmetler
-
-## aerospace (4)
-- **ruun-havacilik-sistemleri-icin-calisma-modu** — Havacılık sistemleri için çalışma modu
-- **ruun-aerodinamik-ve-ucus-mekanigi** — Aerodinamik ve uçuş mekaniği
-- **ruun-structures-propulsion-gnc-ve-avionics** — Structures, propulsion, GNC ve avionics
-- **ruun-sertifikasyon-ve-standart-kullanimi** — Sertifikasyon ve standart kullanımı
-
-## ai (10)
-- **ruun-ml-foundations** — ML foundations
-- **ruun-model-families** — Model families
-- **ruun-llm-application-engineering** — LLM application engineering
-- **ruun-rag-and-knowledge-systems** — RAG and knowledge systems
-- **ruun-fine-tuning-and-model-adaptation** — Fine-tuning and model adaptation
-- **ruun-inference-and-serving** — Inference and serving
-- **ruun-evaluation-science** — Evaluation science
-- **ruun-agent-lifecycle** — Agent lifecycle
-- **ruun-agent-patterns** — Agent patterns
-- **ruun-context-engineering** — Context engineering
-
-## aiops (12)
-- **ruun-aiops-agent-workflow-design** — AI agent workflow tasarımı
-- **ruun-aiops-tool-integration-mcp** — MCP ve araç entegrasyonu
-- **ruun-aiops-rag-quality** — RAG ve bilgi getirme kalitesi
-- **ruun-aiops-structured-outputs** — Structured output ve parser doğrulama
-- **ruun-aiops-agent-evaluation** — Agent eval ve iz kayıtları
-- **ruun-aiops-prompt-injection-defense** — Prompt injection ve agent güvenliği
-- **ruun-aiops-workflow-orchestration** — Workflow orchestration ve job güvenilirliği
-- **ruun-aiops-business-rpa** — RPA ve iş süreci otomasyonu
-- **ruun-aiops-cost-latency** — LLM maliyet ve gecikme optimizasyonu
-- **ruun-aiops-human-approval** — Human-in-the-loop ve action governance
-- **ruun-aiops-ai-data-governance** — AI veri yönetişimi ve privacy
-- **ruun-aiops-automation-observability** — Otomasyon gözlemlenebilirliği
-
-## automotive (3)
-- **ruun-arac-sistemi-ve-dinamikleri** — Araç sistemi ve dinamikleri
-- **ruun-elektrikli-arac-ve-batarya-sistemi** — Elektrikli araç ve batarya sistemi
-- **ruun-ecu-aglar-ve-functional-safety** — ECU, ağlar ve functional safety
-
-## business (7)
-- **ruun-business-model-and-unit-economics** — Business model and unit economics
-- **ruun-financial-planning-and-budgeting** — Financial planning and budgeting
-- **ruun-operations-and-process-improvement** — Operations and process improvement
-- **ruun-negotiation-and-stakeholder-management** — Negotiation and stakeholder management
-- **ruun-hiring-and-career-development** — Hiring and career development
-- **ruun-legal-and-regulatory-research** — Legal and regulatory research
-- **ruun-supply-chain-and-procurement** — Supply chain and procurement
-
-## civil (5)
-- **ruun-once-mevzuat-ve-tasarim-esasi** — Önce mevzuat ve tasarım esası
-- **ruun-yuk-yolu-ve-yapi-analizi** — Yük yolu ve yapı analizi
-- **ruun-betonarme-ve-donati-detaylandirma** — Betonarme ve donatı detaylandırma
-- **ruun-celik-geoteknik-ve-altyapi** — Çelik, geoteknik ve altyapı
-- **ruun-bim-ve-cizim-incelemesi** — BIM ve çizim incelemesi
-
-## cm (8)
-- **ruun-cm-community-health** — Topluluk sağlığı ve community KPI
-- **ruun-cm-discord-architecture** — Discord topluluk mimarisi
-- **ruun-cm-moderation-operations** — Moderasyon operasyonu ve escalation
-- **ruun-cm-player-feedback-loop** — Oyuncu geri bildirimi ve oyun operasyonu
-- **ruun-cm-community-events** — Topluluk etkinliği ve esports operasyonu
-- **ruun-cm-support-triage** — Müşteri desteği ve ticket triage
-- **ruun-cm-partnership-negotiation** — Community partnership ve müzakere
-- **ruun-cm-liveops-communication** — LiveOps ve patch iletişimi
-
-## communication (4)
-- **ruun-translation-and-localization** — Translation and localization
-- **ruun-professional-editing** — Professional editing
-- **ruun-presentation-storytelling** — Presentation storytelling
-- **ruun-technical-documentation-and-tutorials** — Technical documentation and tutorials
-
-## creative (9)
-- **ruun-creative-ideation** — Creative ideation
-- **ruun-brand-identity-and-art-direction** — Brand identity and art direction
-- **ruun-illustration-and-concept-art** — Illustration and concept art
-- **ruun-3d-modeling-and-texturing** — 3D modeling and texturing
-- **ruun-animation-and-motion-design** — Animation and motion design
-- **ruun-video-editing-and-storytelling** — Video editing and storytelling
-- **ruun-audio-production** — Audio production
-- **ruun-game-design-and-balancing** — Game design and balancing
-- **ruun-narrative-and-worldbuilding** — Narrative and worldbuilding
-
-## data (5)
-- **ruun-exploratory-data-analysis** — Exploratory data analysis
-- **ruun-causal-inference-and-experiments** — Causal inference and experiments
-- **ruun-spreadsheet-modeling** — Spreadsheet modeling
-- **ruun-data-visualization-and-dashboards** — Data visualization and dashboards
-- **ruun-time-series-analysis** — Time series analysis
-
-## debugging (7)
-- **ruun-systematic-debugging** — Systematic debugging
-- **ruun-root-cause-analysis** — Root-cause analysis
-- **ruun-crash-dump-and-memory-forensics** — Crash, dump and memory forensics
-- **ruun-os-and-kernel-internals** — OS and kernel internals
-- **ruun-performance-engineering** — Performance engineering
-- **ruun-reliability-and-incident-response** — Reliability and incident response
-- **ruun-windows-linux-tuning-discipline** — Windows/Linux tuning discipline
-
-## education (2)
-- **ruun-curriculum-and-lesson-design** — Curriculum and lesson design
-- **ruun-tutoring-and-assessment** — Tutoring and assessment
-
-## education-router (11)
-- **ruun-education-route-00** — Eğitim alanı 00 — Genel eğitim ve yaşam becerileri
-- **ruun-education-route-01** — Eğitim alanı 01 — Eğitim
-- **ruun-education-route-02** — Eğitim alanı 02 — Sanat ve beşeri bilimler
-- **ruun-education-route-03** — Eğitim alanı 03 — Sosyal bilimler, gazetecilik ve bilgi
-- **ruun-education-route-04** — Eğitim alanı 04 — İşletme, yönetim ve hukuk
-- **ruun-education-route-05** — Eğitim alanı 05 — Doğa bilimleri, matematik ve istatistik
-- **ruun-education-route-06** — Eğitim alanı 06 — Bilgi ve iletişim teknolojileri
-- **ruun-education-route-07** — Eğitim alanı 07 — Mühendislik, imalat ve inşaat
-- **ruun-education-route-08** — Eğitim alanı 08 — Tarım, ormancılık, balıkçılık ve veterinerlik
-- **ruun-education-route-09** — Eğitim alanı 09 — Sağlık ve sosyal refah
-- **ruun-education-route-10** — Eğitim alanı 10 — Hizmetler
-
-## electronics (5)
-- **ruun-datasheet-ve-komponent-secimi** — Datasheet ve komponent seçimi
-- **ruun-devre-analizi-ve-worst-case** — Devre analizi ve worst-case
-- **ruun-pcb-layout-si-pi-ve-emc** — PCB layout, SI/PI ve EMC
-- **ruun-olcum-ve-donanim-hata-ayiklama** — Ölçüm ve donanım hata ayıklama
-- **ruun-guc-elektronigi-ve-enerji-depolama** — Güç elektroniği ve enerji depolama
-
-## global-meta (3)
-- **ruun-specialty-profile-builder** — Yeni uzmanlık ve meslek profili üretimi
-- **ruun-global-taxonomy-router** — Küresel eğitim, meslek ve sektör yönlendiricisi
-- **ruun-competency-evaluation** — Mesleki ve akademik yetkinlik değerlendirmesi
-
-## marketing (24)
-- **ruun-product-positioning** — Product positioning
-- **ruun-seo-strategy-and-audit** — SEO strategy and audit
-- **ruun-conversion-rate-optimization** — Conversion rate optimization
-- **ruun-paid-media-planning** — Paid media planning
-- **ruun-social-media-and-content-strategy** — Social media and content strategy
-- **ruun-partnerships-and-sponsorships** — Partnerships and sponsorships
-- **ruun-community-management** — Community management
-- **ruun-lifecycle-and-retention** — Lifecycle and retention
-- **ruun-public-relations-and-crisis-communication** — Public relations and crisis communication
-- **ruun-marketing-copywriting** — Marketing copywriting
-- **ruun-marketing-market-sizing-and-segmentation** — Pazar boyutu ve segmentasyon
-- **ruun-marketing-brand-positioning** — Marka konumlandırma
-- **ruun-marketing-technical-seo-audit** — Teknik SEO denetimi
-- **ruun-marketing-content-search-intent** — İçerik SEO ve arama niyeti
-- **ruun-marketing-paid-search** — Google Ads ve PPC
-- **ruun-marketing-paid-social** — Meta ve sosyal reklamlar
-- **ruun-marketing-analytics-measurement** — GA4 ve ölçüm mimarisi
-- **ruun-marketing-attribution-incrementality** — Attribution ve incrementality
-- **ruun-marketing-cro-experiment** — CRO ve A/B test
-- **ruun-marketing-lifecycle-crm** — CRM ve lifecycle marketing
-- **ruun-marketing-affiliate-partnerships** — Affiliate ve sponsorluk
-- **ruun-marketing-ecommerce-funnel** — E-ticaret funnel ve merchandising
-- **ruun-marketing-marketing-budget** — Pazarlama bütçesi ve birim ekonomi
-- **ruun-marketing-creative-performance** — Reklam kreatifi ve copy testi
-
-## mechanical (8)
-- **ruun-tasarim-probleminden-gereksinime** — Tasarım probleminden gereksinime
-- **ruun-cad-ve-parametrik-modelleme** — CAD ve parametrik modelleme
-- **ruun-makine-elemanlari-ve-mukavemet** — Makine elemanları ve mukavemet
-- **ruun-fea-fem-sonlu-eleman-analizi** — FEA / FEM — sonlu eleman analizi
-- **ruun-cfd-hesaplamali-akiskanlar-dinamigi** — CFD — hesaplamalı akışkanlar dinamiği
-- **ruun-tolerans-gd-t-ve-olcum-sistemi** — Tolerans, GD&T ve ölçüm sistemi
-- **ruun-uretim-ve-imalat-muhendisligi** — Üretim ve imalat mühendisliği
-- **ruun-mekanik-tasarim-ciktilari** — Mekanik tasarım çıktıları
-
-## meta9 (3)
-- **ruun-meta9-source-freshness** — Güncellik ve sürüm kaynak denetimi
-- **ruun-meta9-cross-domain-orchestration** — Windows, ürün, pazarlama ve AI uzmanlık yönlendirme
-- **ruun-meta9-skill-supply-chain** — Harici skill tedarik zinciri ve eval
-
-## occupation-router (43)
-- **ruun-occupation-route-11** — Meslek grubu 11 — Üst yönetim ve yasama
-- **ruun-occupation-route-12** — Meslek grubu 12 — İdari ve ticari yönetim
-- **ruun-occupation-route-13** — Meslek grubu 13 — Üretim ve uzman hizmet yönetimi
-- **ruun-occupation-route-14** — Meslek grubu 14 — Ağırlama, perakende ve hizmet yönetimi
-- **ruun-occupation-route-21** — Meslek grubu 21 — Bilim ve mühendislik uzmanları
-- **ruun-occupation-route-22** — Meslek grubu 22 — Sağlık uzmanları
-- **ruun-occupation-route-23** — Meslek grubu 23 — Öğretim uzmanları
-- **ruun-occupation-route-24** — Meslek grubu 24 — İşletme ve idare uzmanları
-- **ruun-occupation-route-25** — Meslek grubu 25 — Bilişim uzmanları
-- **ruun-occupation-route-26** — Meslek grubu 26 — Hukuk, sosyal ve kültürel uzmanlar
-- **ruun-occupation-route-31** — Meslek grubu 31 — Bilim ve mühendislik teknikerleri
-- **ruun-occupation-route-32** — Meslek grubu 32 — Yardımcı sağlık uzmanları
-- **ruun-occupation-route-33** — Meslek grubu 33 — İş ve idare yardımcı uzmanları
-- **ruun-occupation-route-34** — Meslek grubu 34 — Sosyal, kültürel ve hukuk yardımcı uzmanları
-- **ruun-occupation-route-35** — Meslek grubu 35 — Bilgi ve iletişim teknisyenleri
-- **ruun-occupation-route-41** — Meslek grubu 41 — Genel büro ve veri giriş çalışanları
-- **ruun-occupation-route-42** — Meslek grubu 42 — Müşteri hizmetleri büro çalışanları
-- **ruun-occupation-route-43** — Meslek grubu 43 — Sayısal ve malzeme kayıt çalışanları
-- **ruun-occupation-route-44** — Meslek grubu 44 — Diğer büro destek çalışanları
-- **ruun-occupation-route-51** — Meslek grubu 51 — Kişisel hizmet çalışanları
-- **ruun-occupation-route-52** — Meslek grubu 52 — Satış çalışanları
-- **ruun-occupation-route-53** — Meslek grubu 53 — Kişisel bakım çalışanları
-- **ruun-occupation-route-54** — Meslek grubu 54 — Koruma hizmeti çalışanları
-- **ruun-occupation-route-61** — Meslek grubu 61 — Ticari tarım çalışanları
-- **ruun-occupation-route-62** — Meslek grubu 62 — Orman ve balıkçılık çalışanları
-- **ruun-occupation-route-63** — Meslek grubu 63 — Geçimlik tarım ve toplama
-- **ruun-occupation-route-71** — Meslek grubu 71 — Yapı ustaları ve inşaat meslekleri
-- **ruun-occupation-route-72** — Meslek grubu 72 — Metal ve makine ustaları
-- **ruun-occupation-route-73** — Meslek grubu 73 — El sanatları ve baskı çalışanları
-- **ruun-occupation-route-74** — Meslek grubu 74 — Elektrik ve elektronik ustaları
-- **ruun-occupation-route-75** — Meslek grubu 75 — Gıda, ahşap ve giysi ustaları
-- **ruun-occupation-route-81** — Meslek grubu 81 — Sabit tesis ve makine operatörleri
-- **ruun-occupation-route-82** — Meslek grubu 82 — Montaj çalışanları
-- **ruun-occupation-route-83** — Meslek grubu 83 — Sürücü ve mobil makine operatörleri
-- **ruun-occupation-route-91** — Meslek grubu 91 — Temizlik ve yardımcı hizmetler
-- **ruun-occupation-route-92** — Meslek grubu 92 — Tarım, orman ve balıkçılık işçileri
-- **ruun-occupation-route-93** — Meslek grubu 93 — Maden, inşaat, imalat ve taşıma işçileri
-- **ruun-occupation-route-94** — Meslek grubu 94 — Yemek hazırlama yardımcıları
-- **ruun-occupation-route-95** — Meslek grubu 95 — Sokak satış ve hizmet çalışanları
-- **ruun-occupation-route-96** — Meslek grubu 96 — Atık ve diğer temel işlerde çalışanlar
-- **ruun-occupation-route-01** — Meslek grubu 01 — Silahlı kuvvetler subayları
-- **ruun-occupation-route-02** — Meslek grubu 02 — Silahlı kuvvetler astsubayları
-- **ruun-occupation-route-03** — Meslek grubu 03 — Diğer silahlı kuvvetler meslekleri
-
-## process-energy (5)
-- **ruun-proses-sistemini-anlama** — Proses sistemini anlama
-- **ruun-termodinamik-model-ve-property-secimi** — Termodinamik model ve property seçimi
-- **ruun-akis-ve-ekipman-hesabi** — Akış ve ekipman hesabı
-- **ruun-reaktor-ve-ayirma-islemleri** — Reaktör ve ayırma işlemleri
-- **ruun-relief-safety-instrumented-systems-ve-proses-emniyeti** — Relief, safety instrumented systems ve proses emniyeti
-
-## product (9)
-- **ruun-product-customer-discovery** — Ürün keşfi ve kullanıcı araştırması
-- **ruun-product-jtbd-and-value** — Jobs to be Done ve değer önerisi
-- **ruun-product-prd-and-acceptance** — PRD ve kabul kriterleri
-- **ruun-product-roadmap-prioritization** — Roadmap ve önceliklendirme
-- **ruun-product-product-analytics** — Ürün analitiği ve retention
-- **ruun-product-pricing-packaging** — Fiyatlandırma ve paketleme
-- **ruun-product-ux-prototype-testing** — UX prototip ve usability test
-- **ruun-product-product-launch-gtm** — Ürün lansmanı ve GTM
-- **ruun-product-product-operations** — Product Ops ve karar kayıtları
-
-## product-communication (7)
-- **ruun-product-discovery** — Product discovery
-- **ruun-product-planning** — Product planning
-- **ruun-project-management** — Project management
-- **ruun-ux-design-systems** — UX/design systems
-- **ruun-technical-writing** — Technical writing
-- **ruun-communication** — Communication
-- **ruun-business-and-operations** — Business and operations
-
-## research (6)
-- **ruun-systematic-literature-review** — Systematic literature review
-- **ruun-fact-checking-and-claim-verification** — Fact checking and claim verification
-- **ruun-historical-and-archival-research** — Historical and archival research
-- **ruun-competitive-intelligence** — Competitive intelligence
-- **ruun-forecasting-and-scenario-analysis** — Forecasting and scenario analysis
-- **ruun-geospatial-analysis** — Geospatial analysis
-
-## robotics (3)
-- **ruun-kontrol-sistemi-modelleme** — Kontrol sistemi modelleme
-- **ruun-plc-scada-ve-endustriyel-kontrol** — PLC, SCADA ve endüstriyel kontrol
-- **ruun-robotik-ve-mekatronik** — Robotik ve mekatronik
-
-## science (6)
-- **ruun-scientific-critical-thinking** — Scientific critical thinking
-- **ruun-bioinformatics-analysis** — Bioinformatics analysis
-- **ruun-chemistry-and-materials-research** — Chemistry and materials research
-- **ruun-ecology-and-environmental-assessment** — Ecology and environmental assessment
-- **ruun-medical-evidence-literacy** — Medical evidence literacy
-- **ruun-mathematical-proof-and-modeling** — Mathematical proof and modeling
-
-## scientific-computing (3)
-- **ruun-sayisal-dogruluk-onceligi** — Sayısal doğruluk önceliği
-- **ruun-numerical-methods-ve-stability** — Numerical methods ve stability
-- **ruun-research-software-engineering** — Research software engineering
-
-## sector-router (22)
-- **ruun-sector-route-a** — Sektör A — Tarım, ormancılık ve balıkçılık
-- **ruun-sector-route-b** — Sektör B — Madencilik ve taş ocakları
-- **ruun-sector-route-c** — Sektör C — İmalat
-- **ruun-sector-route-d** — Sektör D — Elektrik, gaz ve ısı tedariki
-- **ruun-sector-route-e** — Sektör E — Su, kanalizasyon ve atık
-- **ruun-sector-route-f** — Sektör F — İnşaat
-- **ruun-sector-route-g** — Sektör G — Toptan ve perakende ticaret
-- **ruun-sector-route-h** — Sektör H — Ulaştırma ve depolama
-- **ruun-sector-route-i** — Sektör I — Konaklama ve yiyecek hizmeti
-- **ruun-sector-route-j** — Sektör J — Yayıncılık, yayın ve içerik sektörü
-- **ruun-sector-route-k** — Sektör K — Telekomünikasyon, bilişim ve bilgi hizmeti
-- **ruun-sector-route-l** — Sektör L — Finans ve sigorta
-- **ruun-sector-route-m** — Sektör M — Gayrimenkul
-- **ruun-sector-route-n** — Sektör N — Profesyonel, bilimsel ve teknik hizmetler
-- **ruun-sector-route-o** — Sektör O — İdari ve destek hizmetleri
-- **ruun-sector-route-p** — Sektör P — Kamu yönetimi, savunma ve sosyal güvenlik
-- **ruun-sector-route-q** — Sektör Q — Eğitim
-- **ruun-sector-route-r** — Sektör R — İnsan sağlığı ve sosyal hizmet
-- **ruun-sector-route-s** — Sektör S — Sanat, spor ve rekreasyon
-- **ruun-sector-route-t** — Sektör T — Diğer hizmetler
-- **ruun-sector-route-u** — Sektör U — Hanelerin işveren ve kendi kullanım faaliyetleri
-- **ruun-sector-route-v** — Sektör V — Uluslararası kuruluşlar
-
-## security (7)
-- **ruun-threat-modeling** — Threat modeling
-- **ruun-web-api-security** — Web/API security
-- **ruun-network-security** — Network security
-- **ruun-reverse-engineering-izinli** — Reverse engineering (izinli)
-- **ruun-malware-analysis-and-forensics** — Malware analysis and forensics
-- **ruun-vulnerability-management** — Vulnerability management
-- **ruun-secure-coding** — Secure coding
-
-## smm (7)
-- **ruun-smm-platform-strategy** — Sosyal medya platform stratejisi
-- **ruun-smm-editorial-calendar** — İçerik takvimi ve yayın planlama
-- **ruun-smm-short-video-production** — Short-form video ve retention
-- **ruun-smm-social-listening** — Social listening ve sentiment
-- **ruun-smm-creator-campaigns** — Creator ve influencer kampanyası
-- **ruun-smm-platform-api-publishing** — Sosyal platform API yayın otomasyonu
-- **ruun-smm-reputation-response** — İtibar ve kriz iletişimi
-
-## software (13)
-- **ruun-codebase-reconnaissance-codebase-mapping** — Codebase reconnaissance / codebase mapping
-- **ruun-requirements-specification-plan** — Requirements → specification → plan
-- **ruun-spec-driven-development** — Spec-driven development
-- **ruun-test-driven-development-tdd** — Test-driven development (TDD)
-- **ruun-feature-implementation** — Feature implementation
-- **ruun-code-review** — Code review
-- **ruun-refactoring** — Refactoring
-- **ruun-api-and-protocol-design** — API and protocol design
-- **ruun-error-handling-resilience** — Error handling / resilience
-- **ruun-dependency-and-package-management** — Dependency and package management
-- **ruun-git-and-collaboration** — Git and collaboration
-- **ruun-compiler-language-tooling-and-build-systems** — Compiler, language tooling and build systems
-- **ruun-diller-ve-paradigmalara-gore-kapsam** — Diller ve paradigmalara göre kapsam
-
-## software-extension (10)
-- **ruun-accessibility-and-inclusive-design** — Accessibility and inclusive design
-- **ruun-web-performance-and-core-web-vitals** — Web performance and Core Web Vitals
-- **ruun-observability-instrumentation** — Observability instrumentation
-- **ruun-database-query-optimization** — Database query optimization
-- **ruun-cloud-cost-and-capacity** — Cloud cost and capacity
-- **ruun-game-performance-profiling** — Game performance profiling
-- **ruun-software-supply-chain-audit** — Software supply chain audit
-- **ruun-skill-discovery-and-evaluation** — Skill discovery and evaluation
-- **ruun-agent-prompt-and-context-security** — Agent prompt and context security
-- **ruun-browser-and-ui-quality-assurance** — Browser and UI quality assurance
-
-## systems (4)
-- **ruun-requirements-ve-architecture** — Requirements ve architecture
-- **ruun-verification-validation-v-v** — Verification & Validation (V&V)
-- **ruun-fmea-fmeca-fta-hazop** — FMEA / FMECA / FTA / HAZOP
-- **ruun-reliability-maintainability-ve-quality** — Reliability, maintainability ve quality
-
-## trust (9)
-- **ruun-trust-fraud-risk-assessment** — Dolandırıcılık risk haritası
-- **ruun-trust-payment-fraud-detection** — Ödeme sahtekârlığı tespiti
-- **ruun-trust-invoice-verification** — Sahte fatura ve BEC önleme
-- **ruun-trust-phishing-awareness** — Phishing ve sosyal mühendislik farkındalığı
-- **ruun-trust-account-takeover-defense** — Hesap ele geçirme tespiti ve müdahale
-- **ruun-trust-ad-fraud-monitoring** — Reklam sahtekârlığı ve sahte trafik tespiti
-- **ruun-trust-scam-investigation** — Dolandırıcılık adli inceleme ve kanıt
-- **ruun-trust-deepfake-verification** — Deepfake ve kimlik taklidi doğrulama
-- **ruun-trust-platform-integrity** — Spam, bot ve community abuse önleme
-
-## v10-engineering (5)
-- **ruun-v10-formal-specification** — Formal specification
-- **ruun-v10-numerical-stability** — Numerical stability
-- **ruun-v10-reliability-fmea** — Failure mode analysis
-- **ruun-v10-safety-case** — Safety case review
-- **ruun-v10-architecture-tradeoffs** — Architecture decision quality
-
-## v10-meta (11)
-- **ruun-v10-skill-benchmark-engine** — Skill benchmark engine
-- **ruun-v10-knowledge-graph** — Knowledge graph engineering
-- **ruun-v10-skill-security** — Skill supply chain review
-- **ruun-v10-adaptive-routing** — Adaptive skill routing
-- **ruun-v10-skill-regression** — Skill version regression
-- **ruun-v10-context-continuity** — Context continuity
-- **ruun-v10-skill-lifecycle** — Skill lifecycle management
-- **ruun-v10-tool-contract-eval** — Agent tool contract QA
-- **ruun-v10-agent-trace-eval** — Agent trace evaluation
-- **ruun-v10-prompt-injection-test** — Prompt injection defense QA
-- **ruun-v10-continuous-improvement** — Continuous improvement
-
-## v10-qa (40)
-- **ruun-v10-risk-based-test-strategy** — Risk based QA strategy
-- **ruun-v10-requirements-traceability** — Requirements traceability
-- **ruun-v10-equivalence-boundary** — Equivalence classes and boundary analysis
-- **ruun-v10-decision-table** — Decision table testing
-- **ruun-v10-state-transition** — State transition testing
-- **ruun-v10-pairwise-combinatorial** — Combinatorial testing
-- **ruun-v10-exploratory-session** — Exploratory QA
-- **ruun-v10-unit-oracles** — Unit test oracles
-- **ruun-v10-integration-isolation** — Integration testing
-- **ruun-v10-consumer-contract** — Consumer contract tests
-- **ruun-v10-end-to-end-journeys** — End to end testing
-- **ruun-v10-acceptance-gate** — User acceptance QA
-- **ruun-v10-regression-selection** — Regression test selection
-- **ruun-v10-mutation-analysis** — Mutation test analysis
-- **ruun-v10-property-based** — Property based test engineering
-- **ruun-v10-metamorphic** — Metamorphic testing
-- **ruun-v10-fuzz-harness** — Authorized fuzz testing
-- **ruun-v10-flaky-test-triage** — Flaky test diagnosis
-- **ruun-v10-test-data-privacy** — Test data governance
-- **ruun-v10-test-environment** — Test environment parity
-- **ruun-v10-accessibility-audit** — Accessibility QA
-- **ruun-v10-localization-audit** — Localization QA
-- **ruun-v10-visual-regression** — Visual regression testing
-- **ruun-v10-load-stress-soak** — Load stress and soak testing
-- **ruun-v10-recovery-chaos** — Recovery and fault injection
-- **ruun-v10-release-go-no-go** — Release readiness gate
-- **ruun-v10-defect-triage** — Defect severity and priority
-- **ruun-v10-root-cause-capa** — Corrective and preventive action
-- **ruun-v10-ci-quality-gates** — CI quality gates
-- **ruun-v10-data-quality** — Data QA
-- **ruun-v10-database-migration** — Migration testing
-- **ruun-v10-security-verification** — Defensive security QA
-- **ruun-v10-windows-tweak-regression** — Windows tweak QA
-- **ruun-v10-powershell-pester** — PowerShell Pester QA
-- **ruun-v10-marketing-measurement** — Marketing measurement QA
-- **ruun-v10-product-experiment** — Product experiment QA
-- **ruun-v10-community-operations** — Community management QA
-- **ruun-v10-creative-deliverable** — Creative production QA
-- **ruun-v10-scientific-reproducibility** — Scientific reproducibility QA
-- **ruun-v10-regulated-domain-review** — Regulated domain review
-
-## v10-reason (4)
-- **ruun-v10-hypothesis-ranking** — Hypothesis ranking
-- **ruun-v10-argument-mapping** — Argument mapping
-- **ruun-v10-uncertainty-calibration** — Uncertainty calibration
-- **ruun-v10-decision-robustness** — Robust decision analysis
-
-## v10-research (5)
-- **ruun-v10-systematic-evidence** — Systematic evidence review
-- **ruun-v10-claim-evidence-audit** — Claim evidence verification
-- **ruun-v10-source-freshness** — Source version freshness
-- **ruun-v10-citation-entailment** — Citation entailment
-- **ruun-v10-independent-crosscheck** — Independent crosscheck
-
-## v11-cosmos (16)
-- **ruun-v11-special-relativity** — Özel görelilik
-- **ruun-v11-general-relativity** — Genel görelilik
-- **ruun-v11-cosmology** — Kozmolojik model ve genişleme
-- **ruun-v11-cmb** — Kozmik mikrodalga arka planı
-- **ruun-v11-dark-matter** — Karanlık madde
-- **ruun-v11-dark-energy** — Karanlık enerji
-- **ruun-v11-black-holes** — Kara delik fiziği
-- **ruun-v11-stellar** — Yıldız evrimi
-- **ruun-v11-nucleosynthesis** — Kozmik nükleosentez
-- **ruun-v11-gravitational-waves** — Kütleçekim dalgası analizi
-- **ruun-v11-exoplanets** — Ötegezegen veri analizi
-- **ruun-v11-galaxies** — Galaksi morfolojisi ve evrim
-- **ruun-v11-astro-spectra** — Astronomik spektroskopi
-- **ruun-v11-planetary** — Gezegen bilimi
-- **ruun-v11-astrobiology** — Astrobiyoloji
-- **ruun-v11-space-weather** — Uzay havası
-
-## v11-global-professions (10)
-- **ruun-v11-qualification-map** — Mesleki yeterlilik haritalama
-- **ruun-v11-curriculum-map** — Üniversite müfredatı ve bölüm eşleme
-- **ruun-v11-vocational-training** — Mesleki eğitim ve çıraklık
-- **ruun-v11-trade-diagnostics** — Zanaat ve bakım teşhisi
-- **ruun-v11-competency-gap** — Yetkinlik boşluğu analizi
-- **ruun-v11-regulated-profession** — Düzenlemeye tabi meslek analizi
-- **ruun-v11-occupational-task** — Meslek görev analizi
-- **ruun-v11-sector-value-chain** — Sektör değer zinciri
-- **ruun-v11-career-path** — Kariyer yolu ve geçiş becerileri
-- **ruun-v11-crosswalk** — Sınıflandırmalar arası eşleme
-
-## v11-knowledge-engineering (10)
-- **ruun-v11-literature-search** — Literatür tarama tasarımı
-- **ruun-v11-systematic-review** — Sistematik derleme
-- **ruun-v11-meta-analysis** — Meta analiz
-- **ruun-v11-citation-metadata** — DOI ve bibliyografik veri
-- **ruun-v11-ontology** — Ontoloji ve bilgi grafiği
-- **ruun-v11-historical-knowledge** — Tarihsel kaynak eleştirisi
-- **ruun-v11-language-knowledge** — Dil ve terminoloji haritalama
-- **ruun-v11-knowledge-intake** — Bilgi tabanı veri alımı
-- **ruun-v11-knowledge-refresh** — Bilgi güncellik denetimi
-- **ruun-v11-scientific-claim** — Bilimsel iddia sınıflandırma
-
-## v11-life-health (10)
-- **ruun-v11-genomics** — Genomik ve biyoinformatik
-- **ruun-v11-proteomics** — Proteomik
-- **ruun-v11-systems-biology** — Sistem biyolojisi
-- **ruun-v11-evolution** — Evrim ve popülasyon genetiği
-- **ruun-v11-neuroscience** — Sinirbilim
-- **ruun-v11-pharmacology** — Farmakoloji kanıt analizi
-- **ruun-v11-clinical-evidence** — Klinik kanıt değerlendirmesi
-- **ruun-v11-epidemiology** — Epidemiyoloji
-- **ruun-v11-public-health** — Halk sağlığı programları
-- **ruun-v11-conservation** — Ekoloji ve koruma biyolojisi
-
-## v11-physical-earth (12)
-- **ruun-v11-lagrangian** — Lagrange ve Hamilton mekaniği
-- **ruun-v11-fluid** — Akışkanlar ve türbülans
-- **ruun-v11-thermo** — Termodinamik ve istatistiksel fizik
-- **ruun-v11-em** — Elektromanyetizma ve dalgalar
-- **ruun-v11-plasma** — Plazma fiziği
-- **ruun-v11-metrology** — Ölçüm bilimi
-- **ruun-v11-geology** — Jeoloji ve stratigrafi
-- **ruun-v11-seismology** — Sismoloji
-- **ruun-v11-climate** — İklim modelleme
-- **ruun-v11-ocean** — Oşinografi
-- **ruun-v11-hydrology** — Hidroloji ve su kaynakları
-- **ruun-v11-remote-sensing** — Uydu ve uzaktan algılama
-
-## v11-quantum-foundations (16)
-- **ruun-v11-state-space** — Hilbert uzayı ve durum vektörleri
-- **ruun-v11-born-rule** — Born kuralı ve ölçüm
-- **ruun-v11-operators** — Operatörler ve gözlenebilirler
-- **ruun-v11-schrodinger** — Schrödinger denklemi
-- **ruun-v11-infinite-well** — Sonsuz potansiyel kuyusu
-- **ruun-v11-harmonic-oscillator** — Kuantum harmonik osilatör
-- **ruun-v11-uncertainty** — Belirsizlik ilkesi
-- **ruun-v11-spin** — Spin ve açısal momentum
-- **ruun-v11-hydrogen** — Hidrojen atomu
-- **ruun-v11-perturbation** — Pertürbasyon teorisi
-- **ruun-v11-variational** — Varyasyon yöntemi
-- **ruun-v11-scattering** — Kuantum saçılması
-- **ruun-v11-wkb** — WKB ve tünelleme
-- **ruun-v11-identical** — Özdeş parçacıklar
-- **ruun-v11-measurement** — Genelleştirilmiş ölçümler
-- **ruun-v11-interpretations** — Kuantum yorumları ve bilim felsefesi
-
-## v11-quantum-information (20)
-- **ruun-v11-qubit-gates** — Qubit ve kuantum kapıları
-- **ruun-v11-bell** — Dolanıklık ve Bell eşitsizlikleri
-- **ruun-v11-circuits** — Kuantum devre simülasyonu
-- **ruun-v11-channels** — Yoğunluk matrisi ve kuantum kanalları
-- **ruun-v11-decoherence** — Dekoherens ve gürültü
-- **ruun-v11-tomography** — Kuantum durum tomografisi
-- **ruun-v11-entropy** — Kuantum entropisi ve bilgi
-- **ruun-v11-teleportation** — Kuantum teleportasyonu
-- **ruun-v11-qft-circuit** — Kuantum Fourier dönüşümü
-- **ruun-v11-phase-estimation** — Kuantum faz kestirimi
-- **ruun-v11-grover** — Grover arama algoritması
-- **ruun-v11-shor** — Shor algoritmasının matematiği
-- **ruun-v11-vqe** — VQE ve varyasyonel kuantum algoritmaları
-- **ruun-v11-qaoa** — QAOA ve kombinatoryal optimizasyon
-- **ruun-v11-qec** — Kuantum hata düzeltme
-- **ruun-v11-fault-tolerance** — Hata toleranslı kuantum hesaplama
-- **ruun-v11-surface-code** — Surface code analizi
-- **ruun-v11-quantum-advantage** — Kuantum avantajı benchmark
-- **ruun-v11-qkd** — Kuantum anahtar dağıtımı güvenlik kavramları
-- **ruun-v11-sdk** — Kuantum SDK ve donanım entegrasyonu
-
-## v11-quantum-matter (15)
-- **ruun-v11-field-theory** — Kuantum alan teorisi
-- **ruun-v11-qed** — Kuantum elektrodinamiği
-- **ruun-v11-qcd** — Kuantum renk dinamiği
-- **ruun-v11-standard-model** — Standart Model
-- **ruun-v11-renormalization** — Renormalizasyon ve efektif teoriler
-- **ruun-v11-many-body** — Çok cisim kuantum fiziği
-- **ruun-v11-bands** — Katıhal bant yapısı
-- **ruun-v11-superconductivity** — Süperiletkenlik
-- **ruun-v11-magnetism** — Kuantum manyetizma
-- **ruun-v11-topological** — Topolojik madde
-- **ruun-v11-quantum-optics** — Kuantum optiği
-- **ruun-v11-atomic-clocks** — Atom saatleri ve kuantum metroloji
-- **ruun-v11-quantum-chemistry** — Kuantum kimyası
-- **ruun-v11-open-systems** — Açık kuantum sistemleri
-- **ruun-v11-quantum-gravity** — Kuantum kütleçekimi araştırmaları
-
-## win11 (38)
-- **ruun-win11-release-compatibility** — Windows 11 sürüm ve destek denetimi
-- **ruun-win11-settings-inventory** — Windows 11 ayar envanteri
-- **ruun-win11-registry-change-review** — Registry tweak inceleme
-- **ruun-win11-policy-precedence** — GPO, CSP ve Intune policy
-- **ruun-win11-tweak-evidence** — Tweak iddialarının deneysel doğrulanması
-- **ruun-win11-startup-audit** — Başlangıç ve Autoruns inceleme
-- **ruun-win11-services-dependencies** — Servis ve bağımlılık yönetimi
-- **ruun-win11-scheduled-tasks** — Task Scheduler denetimi
-- **ruun-win11-appx-debloat** — Appx ve bloatware yönetimi
-- **ruun-win11-optional-features** — Optional Features, DISM ve FoD
-- **ruun-win11-update-repair** — Windows Update ve servicing tanısı
-- **ruun-win11-component-health** — DISM, SFC ve bileşen deposu
-- **ruun-win11-driver-triage** — Sürücü, PnP ve aygıt hataları
-- **ruun-win11-uefi-and-secureboot** — UEFI, TPM, Secure Boot
-- **ruun-win11-power-thermal** — Güç planı ve termal yönetim
-- **ruun-win11-cpu-scheduling** — CPU scheduler ve işlemci topolojisi
-- **ruun-win11-memory-pressure** — RAM, pagefile ve commit yönetimi
-- **ruun-win11-storage-performance** — SSD, NVMe, NTFS ve disk performansı
-- **ruun-win11-gpu-frame-pacing** — GPU, WDDM ve oyun frame pacing
-- **ruun-win11-display-compositor** — Ekran, DWM, HDR ve çoklu monitör
-- **ruun-win11-network-latency** — TCP/IP, Wi-Fi ve ağ gecikmesi
-- **ruun-win11-dns-connectivity** — DNS, proxy ve bağlantı tanısı
-- **ruun-win11-usb-input-latency** — USB, HID ve giriş gecikmesi
-- **ruun-win11-audio-dpc** — Ses çatlaması ve DPC/ISR analizi
-- **ruun-win11-etw-wpr-wpa** — ETW, WPR ve WPA iz analizi
-- **ruun-win11-procmon-diagnostics** — Process Monitor ve uygulama tanısı
-- **ruun-win11-eventlog-reliability** — Event Viewer ve Reliability Monitor
-- **ruun-win11-windbg-dumps** — WinDbg ve crash dump analizi
-- **ruun-win11-security-baseline** — Defender, firewall ve Windows güvenlik baseline
-- **ruun-win11-privacy-controls** — Windows gizlilik ve telemetri ayarları
-- **ruun-win11-bitlocker-recovery** — BitLocker ve WinRE kurtarma
-- **ruun-win11-filesystem-permissions** — NTFS izinleri, ACL ve sahiplik
-- **ruun-win11-hyperv-wsl-sandbox** — Hyper-V, WSL ve Windows Sandbox
-- **ruun-win11-deployment-image** — Windows deployment, unattend ve imaj
-- **ruun-win11-powershell-idempotence** — PowerShell tweak otomasyonu
-- **ruun-win11-optimizer-code-review** — Win11 optimizer kod ve script denetimi
-- **ruun-win11-benchmark-matrix** — Windows oyun ve iş yükü benchmark matrisi
-- **ruun-win11-backup-and-rollback** — Windows değişiklik yedeği ve rollback
-
-## İnsan bilimleri (8)
-- **ruun-psychology-literature** — Psikoloji araştırması
-- **ruun-sociological-analysis** — Sosyoloji
-- **ruun-philosophical-argument** — Felsefi argüman
-- **ruun-historical-source-criticism** — Tarihsel kaynak eleştirisi
-- **ruun-linguistic-analysis** — Dilbilim
-- **ruun-anthropological-context** — Antropoloji
-- **ruun-political-institutions** — Siyasi kurum analizi
-- **ruun-ethics-analysis** — Etik değerlendirme
-
-## İşletme (9)
-- **ruun-accounting-reconciliation** — Muhasebe mutabakatı
-- **ruun-financial-scenario-model** — Finansal senaryo
-- **ruun-market-sizing** — Pazar büyüklüğü
-- **ruun-pricing-research** — Fiyatlandırma araştırması
-- **ruun-customer-interviews** — Müşteri görüşmesi
-- **ruun-sales-pipeline-analysis** — Satış hattı
-- **ruun-creator-analytics** — İçerik üretici analitiği
-- **ruun-community-moderation** — Topluluk moderasyonu
-- **ruun-game-live-operations** — Oyun live ops
+# RUUN v12 — 990 skill
+
+- Codebase reconnaissance / codebase mapping — `.agents/skills/ruun-codebase-reconnaissance-codebase-mapping/SKILL.md` (v4)
+- Requirements → specification → plan — `.agents/skills/ruun-requirements-specification-plan/SKILL.md` (v4)
+- Spec-driven development — `.agents/skills/ruun-spec-driven-development/SKILL.md` (v4)
+- Test-driven development (TDD) — `.agents/skills/ruun-test-driven-development-tdd/SKILL.md` (v4)
+- Feature implementation — `.agents/skills/ruun-feature-implementation/SKILL.md` (v4)
+- Code review — `.agents/skills/ruun-code-review/SKILL.md` (v4)
+- Refactoring — `.agents/skills/ruun-refactoring/SKILL.md` (v4)
+- API and protocol design — `.agents/skills/ruun-api-and-protocol-design/SKILL.md` (v4)
+- Error handling / resilience — `.agents/skills/ruun-error-handling-resilience/SKILL.md` (v4)
+- Dependency and package management — `.agents/skills/ruun-dependency-and-package-management/SKILL.md` (v4)
+- Git and collaboration — `.agents/skills/ruun-git-and-collaboration/SKILL.md` (v4)
+- Compiler, language tooling and build systems — `.agents/skills/ruun-compiler-language-tooling-and-build-systems/SKILL.md` (v4)
+- Diller ve paradigmalara göre kapsam — `.agents/skills/ruun-diller-ve-paradigmalara-gore-kapsam/SKILL.md` (v4)
+- Systematic debugging — `.agents/skills/ruun-systematic-debugging/SKILL.md` (v4)
+- Root-cause analysis — `.agents/skills/ruun-root-cause-analysis/SKILL.md` (v4)
+- Crash, dump and memory forensics — `.agents/skills/ruun-crash-dump-and-memory-forensics/SKILL.md` (v4)
+- OS and kernel internals — `.agents/skills/ruun-os-and-kernel-internals/SKILL.md` (v4)
+- Performance engineering — `.agents/skills/ruun-performance-engineering/SKILL.md` (v4)
+- Reliability and incident response — `.agents/skills/ruun-reliability-and-incident-response/SKILL.md` (v4)
+- Windows/Linux tuning discipline — `.agents/skills/ruun-windows-linux-tuning-discipline/SKILL.md` (v4)
+- Threat modeling — `.agents/skills/ruun-threat-modeling/SKILL.md` (v4)
+- Web/API security — `.agents/skills/ruun-web-api-security/SKILL.md` (v4)
+- Network security — `.agents/skills/ruun-network-security/SKILL.md` (v4)
+- Reverse engineering (izinli) — `.agents/skills/ruun-reverse-engineering-izinli/SKILL.md` (v4)
+- Malware analysis and forensics — `.agents/skills/ruun-malware-analysis-and-forensics/SKILL.md` (v4)
+- Vulnerability management — `.agents/skills/ruun-vulnerability-management/SKILL.md` (v4)
+- Secure coding — `.agents/skills/ruun-secure-coding/SKILL.md` (v4)
+- ML foundations — `.agents/skills/ruun-ml-foundations/SKILL.md` (v4)
+- Model families — `.agents/skills/ruun-model-families/SKILL.md` (v4)
+- LLM application engineering — `.agents/skills/ruun-llm-application-engineering/SKILL.md` (v4)
+- RAG and knowledge systems — `.agents/skills/ruun-rag-and-knowledge-systems/SKILL.md` (v4)
+- Fine-tuning and model adaptation — `.agents/skills/ruun-fine-tuning-and-model-adaptation/SKILL.md` (v4)
+- Inference and serving — `.agents/skills/ruun-inference-and-serving/SKILL.md` (v4)
+- Evaluation science — `.agents/skills/ruun-evaluation-science/SKILL.md` (v4)
+- Agent lifecycle — `.agents/skills/ruun-agent-lifecycle/SKILL.md` (v4)
+- Agent patterns — `.agents/skills/ruun-agent-patterns/SKILL.md` (v4)
+- Context engineering — `.agents/skills/ruun-context-engineering/SKILL.md` (v4)
+- Product discovery — `.agents/skills/ruun-product-discovery/SKILL.md` (v4)
+- Product planning — `.agents/skills/ruun-product-planning/SKILL.md` (v4)
+- Project management — `.agents/skills/ruun-project-management/SKILL.md` (v4)
+- UX/design systems — `.agents/skills/ruun-ux-design-systems/SKILL.md` (v4)
+- Technical writing — `.agents/skills/ruun-technical-writing/SKILL.md` (v4)
+- Communication — `.agents/skills/ruun-communication/SKILL.md` (v4)
+- Business and operations — `.agents/skills/ruun-business-and-operations/SKILL.md` (v4)
+- Tasarım probleminden gereksinime — `.agents/skills/ruun-tasarim-probleminden-gereksinime/SKILL.md` (v4)
+- CAD ve parametrik modelleme — `.agents/skills/ruun-cad-ve-parametrik-modelleme/SKILL.md` (v4)
+- Makine elemanları ve mukavemet — `.agents/skills/ruun-makine-elemanlari-ve-mukavemet/SKILL.md` (v4)
+- FEA / FEM — sonlu eleman analizi — `.agents/skills/ruun-fea-fem-sonlu-eleman-analizi/SKILL.md` (v4)
+- CFD — hesaplamalı akışkanlar dinamiği — `.agents/skills/ruun-cfd-hesaplamali-akiskanlar-dinamigi/SKILL.md` (v4)
+- Tolerans, GD&T ve ölçüm sistemi — `.agents/skills/ruun-tolerans-gd-t-ve-olcum-sistemi/SKILL.md` (v4)
+- Üretim ve imalat mühendisliği — `.agents/skills/ruun-uretim-ve-imalat-muhendisligi/SKILL.md` (v4)
+- Mekanik tasarım çıktıları — `.agents/skills/ruun-mekanik-tasarim-ciktilari/SKILL.md` (v4)
+- Proses sistemini anlama — `.agents/skills/ruun-proses-sistemini-anlama/SKILL.md` (v4)
+- Termodinamik model ve property seçimi — `.agents/skills/ruun-termodinamik-model-ve-property-secimi/SKILL.md` (v4)
+- Akış ve ekipman hesabı — `.agents/skills/ruun-akis-ve-ekipman-hesabi/SKILL.md` (v4)
+- Reaktör ve ayırma işlemleri — `.agents/skills/ruun-reaktor-ve-ayirma-islemleri/SKILL.md` (v4)
+- Relief, safety instrumented systems ve proses emniyeti — `.agents/skills/ruun-relief-safety-instrumented-systems-ve-proses-emniyeti/SKILL.md` (v4)
+- Önce mevzuat ve tasarım esası — `.agents/skills/ruun-once-mevzuat-ve-tasarim-esasi/SKILL.md` (v4)
+- Yük yolu ve yapı analizi — `.agents/skills/ruun-yuk-yolu-ve-yapi-analizi/SKILL.md` (v4)
+- Betonarme ve donatı detaylandırma — `.agents/skills/ruun-betonarme-ve-donati-detaylandirma/SKILL.md` (v4)
+- Çelik, geoteknik ve altyapı — `.agents/skills/ruun-celik-geoteknik-ve-altyapi/SKILL.md` (v4)
+- BIM ve çizim incelemesi — `.agents/skills/ruun-bim-ve-cizim-incelemesi/SKILL.md` (v4)
+- Datasheet ve komponent seçimi — `.agents/skills/ruun-datasheet-ve-komponent-secimi/SKILL.md` (v4)
+- Devre analizi ve worst-case — `.agents/skills/ruun-devre-analizi-ve-worst-case/SKILL.md` (v4)
+- PCB layout, SI/PI ve EMC — `.agents/skills/ruun-pcb-layout-si-pi-ve-emc/SKILL.md` (v4)
+- Ölçüm ve donanım hata ayıklama — `.agents/skills/ruun-olcum-ve-donanim-hata-ayiklama/SKILL.md` (v4)
+- Güç elektroniği ve enerji depolama — `.agents/skills/ruun-guc-elektronigi-ve-enerji-depolama/SKILL.md` (v4)
+- Havacılık sistemleri için çalışma modu — `.agents/skills/ruun-havacilik-sistemleri-icin-calisma-modu/SKILL.md` (v4)
+- Aerodinamik ve uçuş mekaniği — `.agents/skills/ruun-aerodinamik-ve-ucus-mekanigi/SKILL.md` (v4)
+- Structures, propulsion, GNC ve avionics — `.agents/skills/ruun-structures-propulsion-gnc-ve-avionics/SKILL.md` (v4)
+- Sertifikasyon ve standart kullanımı — `.agents/skills/ruun-sertifikasyon-ve-standart-kullanimi/SKILL.md` (v4)
+- Araç sistemi ve dinamikleri — `.agents/skills/ruun-arac-sistemi-ve-dinamikleri/SKILL.md` (v4)
+- Elektrikli araç ve batarya sistemi — `.agents/skills/ruun-elektrikli-arac-ve-batarya-sistemi/SKILL.md` (v4)
+- ECU, ağlar ve functional safety — `.agents/skills/ruun-ecu-aglar-ve-functional-safety/SKILL.md` (v4)
+- Kontrol sistemi modelleme — `.agents/skills/ruun-kontrol-sistemi-modelleme/SKILL.md` (v4)
+- PLC, SCADA ve endüstriyel kontrol — `.agents/skills/ruun-plc-scada-ve-endustriyel-kontrol/SKILL.md` (v4)
+- Robotik ve mekatronik — `.agents/skills/ruun-robotik-ve-mekatronik/SKILL.md` (v4)
+- Requirements ve architecture — `.agents/skills/ruun-requirements-ve-architecture/SKILL.md` (v4)
+- Verification & Validation (V&V) — `.agents/skills/ruun-verification-validation-v-v/SKILL.md` (v4)
+- FMEA / FMECA / FTA / HAZOP — `.agents/skills/ruun-fmea-fmeca-fta-hazop/SKILL.md` (v4)
+- Reliability, maintainability ve quality — `.agents/skills/ruun-reliability-maintainability-ve-quality/SKILL.md` (v4)
+- Sayısal doğruluk önceliği — `.agents/skills/ruun-sayisal-dogruluk-onceligi/SKILL.md` (v4)
+- Numerical methods ve stability — `.agents/skills/ruun-numerical-methods-ve-stability/SKILL.md` (v4)
+- Research software engineering — `.agents/skills/ruun-research-software-engineering/SKILL.md` (v4)
+- Systematic literature review — `.agents/skills/ruun-systematic-literature-review/SKILL.md` (v5-original)
+- Fact checking and claim verification — `.agents/skills/ruun-fact-checking-and-claim-verification/SKILL.md` (v5-original)
+- Historical and archival research — `.agents/skills/ruun-historical-and-archival-research/SKILL.md` (v5-original)
+- Competitive intelligence — `.agents/skills/ruun-competitive-intelligence/SKILL.md` (v5-original)
+- Forecasting and scenario analysis — `.agents/skills/ruun-forecasting-and-scenario-analysis/SKILL.md` (v5-original)
+- Geospatial analysis — `.agents/skills/ruun-geospatial-analysis/SKILL.md` (v5-original)
+- Exploratory data analysis — `.agents/skills/ruun-exploratory-data-analysis/SKILL.md` (v5-original)
+- Causal inference and experiments — `.agents/skills/ruun-causal-inference-and-experiments/SKILL.md` (v5-original)
+- Spreadsheet modeling — `.agents/skills/ruun-spreadsheet-modeling/SKILL.md` (v5-original)
+- Data visualization and dashboards — `.agents/skills/ruun-data-visualization-and-dashboards/SKILL.md` (v5-original)
+- Time series analysis — `.agents/skills/ruun-time-series-analysis/SKILL.md` (v5-original)
+- Scientific critical thinking — `.agents/skills/ruun-scientific-critical-thinking/SKILL.md` (v5-original)
+- Bioinformatics analysis — `.agents/skills/ruun-bioinformatics-analysis/SKILL.md` (v5-original)
+- Chemistry and materials research — `.agents/skills/ruun-chemistry-and-materials-research/SKILL.md` (v5-original)
+- Ecology and environmental assessment — `.agents/skills/ruun-ecology-and-environmental-assessment/SKILL.md` (v5-original)
+- Medical evidence literacy — `.agents/skills/ruun-medical-evidence-literacy/SKILL.md` (v5-original)
+- Mathematical proof and modeling — `.agents/skills/ruun-mathematical-proof-and-modeling/SKILL.md` (v5-original)
+- Creative ideation — `.agents/skills/ruun-creative-ideation/SKILL.md` (v5-original)
+- Brand identity and art direction — `.agents/skills/ruun-brand-identity-and-art-direction/SKILL.md` (v5-original)
+- Illustration and concept art — `.agents/skills/ruun-illustration-and-concept-art/SKILL.md` (v5-original)
+- 3D modeling and texturing — `.agents/skills/ruun-3d-modeling-and-texturing/SKILL.md` (v5-original)
+- Animation and motion design — `.agents/skills/ruun-animation-and-motion-design/SKILL.md` (v5-original)
+- Video editing and storytelling — `.agents/skills/ruun-video-editing-and-storytelling/SKILL.md` (v5-original)
+- Audio production — `.agents/skills/ruun-audio-production/SKILL.md` (v5-original)
+- Game design and balancing — `.agents/skills/ruun-game-design-and-balancing/SKILL.md` (v5-original)
+- Narrative and worldbuilding — `.agents/skills/ruun-narrative-and-worldbuilding/SKILL.md` (v5-original)
+- Product positioning — `.agents/skills/ruun-product-positioning/SKILL.md` (v5-original)
+- SEO strategy and audit — `.agents/skills/ruun-seo-strategy-and-audit/SKILL.md` (v5-original)
+- Conversion rate optimization — `.agents/skills/ruun-conversion-rate-optimization/SKILL.md` (v5-original)
+- Paid media planning — `.agents/skills/ruun-paid-media-planning/SKILL.md` (v5-original)
+- Social media and content strategy — `.agents/skills/ruun-social-media-and-content-strategy/SKILL.md` (v5-original)
+- Partnerships and sponsorships — `.agents/skills/ruun-partnerships-and-sponsorships/SKILL.md` (v5-original)
+- Community management — `.agents/skills/ruun-community-management/SKILL.md` (v5-original)
+- Lifecycle and retention — `.agents/skills/ruun-lifecycle-and-retention/SKILL.md` (v5-original)
+- Public relations and crisis communication — `.agents/skills/ruun-public-relations-and-crisis-communication/SKILL.md` (v5-original)
+- Marketing copywriting — `.agents/skills/ruun-marketing-copywriting/SKILL.md` (v5-original)
+- Business model and unit economics — `.agents/skills/ruun-business-model-and-unit-economics/SKILL.md` (v5-original)
+- Financial planning and budgeting — `.agents/skills/ruun-financial-planning-and-budgeting/SKILL.md` (v5-original)
+- Operations and process improvement — `.agents/skills/ruun-operations-and-process-improvement/SKILL.md` (v5-original)
+- Negotiation and stakeholder management — `.agents/skills/ruun-negotiation-and-stakeholder-management/SKILL.md` (v5-original)
+- Hiring and career development — `.agents/skills/ruun-hiring-and-career-development/SKILL.md` (v5-original)
+- Legal and regulatory research — `.agents/skills/ruun-legal-and-regulatory-research/SKILL.md` (v5-original)
+- Supply chain and procurement — `.agents/skills/ruun-supply-chain-and-procurement/SKILL.md` (v5-original)
+- Translation and localization — `.agents/skills/ruun-translation-and-localization/SKILL.md` (v5-original)
+- Professional editing — `.agents/skills/ruun-professional-editing/SKILL.md` (v5-original)
+- Presentation storytelling — `.agents/skills/ruun-presentation-storytelling/SKILL.md` (v5-original)
+- Technical documentation and tutorials — `.agents/skills/ruun-technical-documentation-and-tutorials/SKILL.md` (v5-original)
+- Curriculum and lesson design — `.agents/skills/ruun-curriculum-and-lesson-design/SKILL.md` (v5-original)
+- Tutoring and assessment — `.agents/skills/ruun-tutoring-and-assessment/SKILL.md` (v5-original)
+- Accessibility and inclusive design — `.agents/skills/ruun-accessibility-and-inclusive-design/SKILL.md` (v5-original)
+- Web performance and Core Web Vitals — `.agents/skills/ruun-web-performance-and-core-web-vitals/SKILL.md` (v5-original)
+- Observability instrumentation — `.agents/skills/ruun-observability-instrumentation/SKILL.md` (v5-original)
+- Database query optimization — `.agents/skills/ruun-database-query-optimization/SKILL.md` (v5-original)
+- Cloud cost and capacity — `.agents/skills/ruun-cloud-cost-and-capacity/SKILL.md` (v5-original)
+- Game performance profiling — `.agents/skills/ruun-game-performance-profiling/SKILL.md` (v5-original)
+- Software supply chain audit — `.agents/skills/ruun-software-supply-chain-audit/SKILL.md` (v5-original)
+- Skill discovery and evaluation — `.agents/skills/ruun-skill-discovery-and-evaluation/SKILL.md` (v5-original)
+- Agent prompt and context security — `.agents/skills/ruun-agent-prompt-and-context-security/SKILL.md` (v5-original)
+- Browser and UI quality assurance — `.agents/skills/ruun-browser-and-ui-quality-assurance/SKILL.md` (v5-original)
+- İstek ve hedef çözümleme — `.agents/skills/ruun-intent-extraction/SKILL.md` (v6-original)
+- Kısıt ve varsayım analizi — `.agents/skills/ruun-constraint-analysis/SKILL.md` (v6-original)
+- Problem ayrıştırma — `.agents/skills/ruun-problem-decomposition/SKILL.md` (v6-original)
+- Kavram ve mekanizma haritalama — `.agents/skills/ruun-concept-mapping/SKILL.md` (v6-original)
+- Belirsizlik çözümü — `.agents/skills/ruun-ambiguity-resolution/SKILL.md` (v6-original)
+- Karşı örnek ve yanlışlama — `.agents/skills/ruun-counterexample-analysis/SKILL.md` (v6-original)
+- Çok ölçütlü karar — `.agents/skills/ruun-decision-matrix/SKILL.md` (v6-original)
+- Zihinsel model doğrulama — `.agents/skills/ruun-mental-model-check/SKILL.md` (v6-original)
+- Bağlam uzlaştırma — `.agents/skills/ruun-context-reconciliation/SKILL.md` (v6-original)
+- Belirsizlik kalibrasyonu — `.agents/skills/ruun-uncertainty-calibration/SKILL.md` (v6-original)
+- Araştırma sorgusu tasarımı — `.agents/skills/ruun-search-query-design/SKILL.md` (v6-original)
+- Birincil kaynağa ulaşma — `.agents/skills/ruun-primary-source-tracing/SKILL.md` (v6-original)
+- Atıf denetimi — `.agents/skills/ruun-citation-audit/SKILL.md` (v6-original)
+- Çelişkili kaynak çözümü — `.agents/skills/ruun-contradiction-resolution/SKILL.md` (v6-original)
+- Araştırma boşluğu — `.agents/skills/ruun-research-gap-analysis/SKILL.md` (v6-original)
+- Kanıt sentezi — `.agents/skills/ruun-evidence-synthesis/SKILL.md` (v6-original)
+- Kaynak yeniden üretilebilirliği — `.agents/skills/ruun-source-reproducibility/SKILL.md` (v6-original)
+- Standart ve sürüm denetimi — `.agents/skills/ruun-standards-version-audit/SKILL.md` (v6-original)
+- Benchmark araştırması — `.agents/skills/ruun-technical-benchmark-research/SKILL.md` (v6-original)
+- Patent literatürü araştırması — `.agents/skills/ruun-patent-literature-search/SKILL.md` (v6-original)
+- Bilimsel hipotez — `.agents/skills/ruun-hypothesis-design/SKILL.md` (v6-original)
+- Deney tasarımı — `.agents/skills/ruun-experimental-design/SKILL.md` (v6-original)
+- İstatistiksel çıkarım — `.agents/skills/ruun-statistical-inference/SKILL.md` (v6-original)
+- İstatistiksel güç — `.agents/skills/ruun-power-analysis/SKILL.md` (v6-original)
+- Bayesçi modelleme — `.agents/skills/ruun-bayesian-modeling/SKILL.md` (v6-original)
+- Meta analiz — `.agents/skills/ruun-meta-analysis/SKILL.md` (v6-original)
+- Ölçüm belirsizliği — `.agents/skills/ruun-measurement-uncertainty/SKILL.md` (v6-original)
+- Boyut analizi — `.agents/skills/ruun-dimensional-analysis/SKILL.md` (v6-original)
+- Lineer cebir — `.agents/skills/ruun-linear-algebra/SKILL.md` (v6-original)
+- Optimizasyon — `.agents/skills/ruun-optimization-methods/SKILL.md` (v6-original)
+- Sembolik matematik — `.agents/skills/ruun-symbolic-mathematics/SKILL.md` (v6-original)
+- Monte Carlo simülasyonu — `.agents/skills/ruun-monte-carlo/SKILL.md` (v6-original)
+- Diferansiyel denklem çözümü — `.agents/skills/ruun-ode-pde-solvers/SKILL.md` (v6-original)
+- Fiziksel modelleme — `.agents/skills/ruun-physics-modeling/SKILL.md` (v6-original)
+- Hesaplamalı kimya — `.agents/skills/ruun-chemistry-computation/SKILL.md` (v6-original)
+- Omics veri kalitesi — `.agents/skills/ruun-omics-data-quality/SKILL.md` (v6-original)
+- Yeniden üretilebilir notebook — `.agents/skills/ruun-reproducible-notebooks/SKILL.md` (v6-original)
+- Bilimsel hakemlik — `.agents/skills/ruun-scientific-peer-review/SKILL.md` (v6-original)
+- C programlama — `.agents/skills/ruun-c-memory-safety/SKILL.md` (v6-original)
+- Modern C++ — `.agents/skills/ruun-cpp-modern-engineering/SKILL.md` (v6-original)
+- Rust — `.agents/skills/ruun-rust-ownership/SKILL.md` (v6-original)
+- Python — `.agents/skills/ruun-python-engineering/SKILL.md` (v6-original)
+- JavaScript — `.agents/skills/ruun-javascript-runtime/SKILL.md` (v6-original)
+- TypeScript — `.agents/skills/ruun-typescript-contracts/SKILL.md` (v6-original)
+- C# ve .NET — `.agents/skills/ruun-csharp-dotnet/SKILL.md` (v6-original)
+- Java JVM — `.agents/skills/ruun-java-jvm/SKILL.md` (v6-original)
+- Kotlin — `.agents/skills/ruun-kotlin-coroutines/SKILL.md` (v6-original)
+- Go — `.agents/skills/ruun-go-concurrency/SKILL.md` (v6-original)
+- Swift — `.agents/skills/ruun-swift-engineering/SKILL.md` (v6-original)
+- Zig — `.agents/skills/ruun-zig-systems/SKILL.md` (v6-original)
+- Shell otomasyonu — `.agents/skills/ruun-shell-automation/SKILL.md` (v6-original)
+- PowerShell — `.agents/skills/ruun-powershell-automation/SKILL.md` (v6-original)
+- SQL — `.agents/skills/ruun-sql-correctness/SKILL.md` (v6-original)
+- Assembly okuma — `.agents/skills/ruun-assembly-reading/SKILL.md` (v6-original)
+- Fonksiyonel programlama — `.agents/skills/ruun-functional-programming/SKILL.md` (v6-original)
+- Algoritma seçimi — `.agents/skills/ruun-algorithm-selection/SKILL.md` (v6-original)
+- Veri yapısı tasarımı — `.agents/skills/ruun-data-structure-design/SKILL.md` (v6-original)
+- Durum makinesi — `.agents/skills/ruun-state-machine-design/SKILL.md` (v6-original)
+- Eşzamanlılık tasarımı — `.agents/skills/ruun-concurrency-design/SKILL.md` (v6-original)
+- Transaction tasarımı — `.agents/skills/ruun-transaction-design/SKILL.md` (v6-original)
+- Idempotency — `.agents/skills/ruun-idempotency-design/SKILL.md` (v6-original)
+- Dağıtık tutarlılık — `.agents/skills/ruun-distributed-consistency/SKILL.md` (v6-original)
+- Şema evrimi — `.agents/skills/ruun-schema-evolution/SKILL.md` (v6-original)
+- API sözleşmesi — `.agents/skills/ruun-api-contract-testing/SKILL.md` (v6-original)
+- Frontend state — `.agents/skills/ruun-frontend-state-management/SKILL.md` (v6-original)
+- Backend servis — `.agents/skills/ruun-backend-service-design/SKILL.md` (v6-original)
+- Mobil yaşam döngüsü — `.agents/skills/ruun-mobile-lifecycle/SKILL.md` (v6-original)
+- Masaüstü paketleme — `.agents/skills/ruun-desktop-app-packaging/SKILL.md` (v6-original)
+- Migration — `.agents/skills/ruun-migration-planning/SKILL.md` (v6-original)
+- Legacy kod karakterizasyonu — `.agents/skills/ruun-legacy-characterization/SKILL.md` (v6-original)
+- Kabul testi — `.agents/skills/ruun-acceptance-test-design/SKILL.md` (v6-original)
+- Sınır değer testi — `.agents/skills/ruun-boundary-value-testing/SKILL.md` (v6-original)
+- Property based test — `.agents/skills/ruun-property-based-testing/SKILL.md` (v6-original)
+- Metamorfik test — `.agents/skills/ruun-metamorphic-testing/SKILL.md` (v6-original)
+- Diferansiyel test — `.agents/skills/ruun-differential-testing/SKILL.md` (v6-original)
+- Mutation testi — `.agents/skills/ruun-mutation-testing/SKILL.md` (v6-original)
+- Parser fuzz testi — `.agents/skills/ruun-fuzz-testing/SKILL.md` (v6-original)
+- Entegrasyon testi — `.agents/skills/ruun-integration-testing/SKILL.md` (v6-original)
+- Uçtan uca test — `.agents/skills/ruun-end-to-end-testing/SKILL.md` (v6-original)
+- Regresyon testi — `.agents/skills/ruun-regression-test-design/SKILL.md` (v6-original)
+- Flaky test teşhisi — `.agents/skills/ruun-flaky-test-triage/SKILL.md` (v6-original)
+- Test kapsama boşluğu — `.agents/skills/ruun-coverage-gap-analysis/SKILL.md` (v6-original)
+- Hata enjeksiyonu — `.agents/skills/ruun-fault-injection/SKILL.md` (v6-original)
+- Teslim öncesi doğrulama — `.agents/skills/ruun-release-verification/SKILL.md` (v6-original)
+- Eleştirel kod inceleme — `.agents/skills/ruun-review-adversarial/SKILL.md` (v6-original)
+- Biçimsel invariant — `.agents/skills/ruun-formal-invariants/SKILL.md` (v6-original)
+- Statik analiz triage — `.agents/skills/ruun-static-analysis-triage/SKILL.md` (v6-original)
+- Log zaman çizelgesi — `.agents/skills/ruun-log-timeline-analysis/SKILL.md` (v6-original)
+- Stack trace analizi — `.agents/skills/ruun-stacktrace-analysis/SKILL.md` (v6-original)
+- Minimal reproducer — `.agents/skills/ruun-minimal-reproducer/SKILL.md` (v6-original)
+- Bisect teşhisi — `.agents/skills/ruun-binary-search-debug/SKILL.md` (v6-original)
+- Bellek sızıntısı — `.agents/skills/ruun-memory-leak-diagnosis/SKILL.md` (v6-original)
+- Race condition teşhisi — `.agents/skills/ruun-race-condition-diagnosis/SKILL.md` (v6-original)
+- Deadlock teşhisi — `.agents/skills/ruun-deadlock-diagnosis/SKILL.md` (v6-original)
+- CPU profiling — `.agents/skills/ruun-cpu-profiling/SKILL.md` (v6-original)
+- GPU profiling — `.agents/skills/ruun-gpu-profiling/SKILL.md` (v6-original)
+- I/O profiling — `.agents/skills/ruun-io-profiling/SKILL.md` (v6-original)
+- Ağ gecikmesi teşhisi — `.agents/skills/ruun-network-latency-debug/SKILL.md` (v6-original)
+- Benchmark tasarımı — `.agents/skills/ruun-benchmark-design/SKILL.md` (v6-original)
+- RE kapsam ve köken — `.agents/skills/ruun-re-scope-and-provenance/SKILL.md` (v6-original)
+- Binary format analizi — `.agents/skills/ruun-re-binary-format/SKILL.md` (v6-original)
+- Statik RE — `.agents/skills/ruun-re-static-analysis/SKILL.md` (v6-original)
+- Kontrol akışı analizi — `.agents/skills/ruun-re-control-flow/SKILL.md` (v6-original)
+- Veri akışı analizi — `.agents/skills/ruun-re-data-flow/SKILL.md` (v6-original)
+- Dinamik RE gözlemi — `.agents/skills/ruun-re-debugger-observation/SKILL.md` (v6-original)
+- ABI ve veri tipi çıkarımı — `.agents/skills/ruun-re-abi-reconstruction/SKILL.md` (v6-original)
+- Dosya formatı çıkarımı — `.agents/skills/ruun-re-file-format/SKILL.md` (v6-original)
+- Protokol dokümantasyonu — `.agents/skills/ruun-re-protocol-documentation/SKILL.md` (v6-original)
+- Binary diff — `.agents/skills/ruun-re-binary-diff/SKILL.md` (v6-original)
+- Firmware envanteri — `.agents/skills/ruun-re-firmware-inventory/SKILL.md` (v6-original)
+- Decompiler doğrulama — `.agents/skills/ruun-re-decompiler-validation/SKILL.md` (v6-original)
+- Savunma amaçlı malware triage — `.agents/skills/ruun-re-malware-defensive-triage/SKILL.md` (v6-original)
+- Clean room uyumluluk — `.agents/skills/ruun-re-clean-room-spec/SKILL.md` (v6-original)
+- Derleyici teşhisi — `.agents/skills/ruun-compiler-diagnostics/SKILL.md` (v6-original)
+- Linker teşhisi — `.agents/skills/ruun-linker-diagnostics/SKILL.md` (v6-original)
+- Tekrarlanabilir build — `.agents/skills/ruun-build-reproducibility/SKILL.md` (v6-original)
+- Parser geliştirme — `.agents/skills/ruun-parser-implementation/SKILL.md` (v6-original)
+- Compiler IR — `.agents/skills/ruun-compiler-ir-analysis/SKILL.md` (v6-original)
+- OS process analizi — `.agents/skills/ruun-os-process-diagnostics/SKILL.md` (v6-original)
+- Kernel ve driver teşhisi — `.agents/skills/ruun-kernel-driver-diagnostics/SKILL.md` (v6-original)
+- Dosya sistemi teşhisi — `.agents/skills/ruun-filesystem-diagnostics/SKILL.md` (v6-original)
+- Embedded firmware — `.agents/skills/ruun-embedded-firmware-design/SKILL.md` (v6-original)
+- Gerçek zamanlı scheduling — `.agents/skills/ruun-real-time-scheduling/SKILL.md` (v6-original)
+- Veri seti doğrulama — `.agents/skills/ruun-dataset-validation/SKILL.md` (v6-original)
+- ML baseline — `.agents/skills/ruun-ml-baseline-design/SKILL.md` (v6-original)
+- Model kalibrasyonu — `.agents/skills/ruun-model-calibration/SKILL.md` (v6-original)
+- LLM eval — `.agents/skills/ruun-llm-eval-design/SKILL.md` (v6-original)
+- RAG retrieval eval — `.agents/skills/ruun-retrieval-evaluation/SKILL.md` (v6-original)
+- Agent tool sözleşmesi — `.agents/skills/ruun-agent-tool-contracts/SKILL.md` (v6-original)
+- Prompt injection savunması — `.agents/skills/ruun-prompt-injection-defense/SKILL.md` (v6-original)
+- Veri lineage — `.agents/skills/ruun-pipeline-data-lineage/SKILL.md` (v6-original)
+- CI kalite kapıları — `.agents/skills/ruun-ci-quality-gates/SKILL.md` (v6-original)
+- Container güvenliği — `.agents/skills/ruun-container-hardening/SKILL.md` (v6-original)
+- Backup ve restore — `.agents/skills/ruun-backup-restore-validation/SKILL.md` (v6-original)
+- Güvenlik düzeltme — `.agents/skills/ruun-security-remediation/SKILL.md` (v6-original)
+- Graf kuramı — `.agents/skills/ruun-graph-theory/SKILL.md` (v7)
+- Sayı teorisi — `.agents/skills/ruun-number-theory/SKILL.md` (v7)
+- Kombinatorik — `.agents/skills/ruun-combinatorics/SKILL.md` (v7)
+- Konveks analiz — `.agents/skills/ruun-convex-analysis/SKILL.md` (v7)
+- Bilgi teorisi — `.agents/skills/ruun-information-theory/SKILL.md` (v7)
+- Biçimsel mantık — `.agents/skills/ruun-formal-logic/SKILL.md` (v7)
+- Sayısal doğrusal çözücüler — `.agents/skills/ruun-numerical-linear-solvers/SKILL.md` (v7)
+- Sinyal işleme — `.agents/skills/ruun-signal-processing/SKILL.md` (v7)
+- Astronomi verisi — `.agents/skills/ruun-astronomy-data/SKILL.md` (v7)
+- Jeoloji — `.agents/skills/ruun-geology/SKILL.md` (v7)
+- İklim modeli değerlendirme — `.agents/skills/ruun-climate-models/SKILL.md` (v7)
+- Mikrobiyoloji literatürü — `.agents/skills/ruun-microbiology-literature/SKILL.md` (v7)
+- Sinirbilim kanıtı — `.agents/skills/ruun-neuroscience-evidence/SKILL.md` (v7)
+- Genom anotasyonu — `.agents/skills/ruun-genomic-annotation/SKILL.md` (v7)
+- Malzeme karakterizasyonu — `.agents/skills/ruun-materials-characterization/SKILL.md` (v7)
+- Spektroskopi — `.agents/skills/ruun-spectroscopy/SKILL.md` (v7)
+- Akış deneyleri — `.agents/skills/ruun-fluid-experiment/SKILL.md` (v7)
+- Bilimsel veri kürasyonu — `.agents/skills/ruun-scientific-data-curation/SKILL.md` (v7)
+- Haskell — `.agents/skills/ruun-haskell-engineering/SKILL.md` (v7)
+- OCaml — `.agents/skills/ruun-ocaml-engineering/SKILL.md` (v7)
+- Elixir OTP — `.agents/skills/ruun-elixir-engineering/SKILL.md` (v7)
+- Scala — `.agents/skills/ruun-scala-engineering/SKILL.md` (v7)
+- Ruby — `.agents/skills/ruun-ruby-engineering/SKILL.md` (v7)
+- PHP — `.agents/skills/ruun-php-engineering/SKILL.md` (v7)
+- Lua — `.agents/skills/ruun-lua-engineering/SKILL.md` (v7)
+- Julia — `.agents/skills/ruun-julia-engineering/SKILL.md` (v7)
+- R — `.agents/skills/ruun-r-engineering/SKILL.md` (v7)
+- WebAssembly — `.agents/skills/ruun-wasm-engineering/SKILL.md` (v7)
+- Fortran — `.agents/skills/ruun-fortran-engineering/SKILL.md` (v7)
+- Dart ve Flutter — `.agents/skills/ruun-dart-flutter/SKILL.md` (v7)
+- React — `.agents/skills/ruun-react-architecture/SKILL.md` (v7)
+- Vue — `.agents/skills/ruun-vue-architecture/SKILL.md` (v7)
+- Angular — `.agents/skills/ruun-angular-architecture/SKILL.md` (v7)
+- Svelte — `.agents/skills/ruun-svelte-architecture/SKILL.md` (v7)
+- Veritabanı indeks tasarımı — `.agents/skills/ruun-database-index-design/SKILL.md` (v7)
+- Event streaming — `.agents/skills/ruun-event-stream-design/SKILL.md` (v7)
+- Dağıtık tracing — `.agents/skills/ruun-distributed-tracing/SKILL.md` (v7)
+- Kubernetes operasyonları — `.agents/skills/ruun-kubernetes-operations/SKILL.md` (v7)
+- IaC inceleme — `.agents/skills/ruun-terraform-review/SKILL.md` (v7)
+- API sürümleme — `.agents/skills/ruun-api-versioning/SKILL.md` (v7)
+- Serileştirme uyumluluğu — `.agents/skills/ruun-serialization-compatibility/SKILL.md` (v7)
+- Dağıtık cache — `.agents/skills/ruun-distributed-cache/SKILL.md` (v7)
+- Erişilebilirlik testi — `.agents/skills/ruun-accessibility-testing/SKILL.md` (v7)
+- Yerelleştirme testi — `.agents/skills/ruun-localization-testing/SKILL.md` (v7)
+- Sembol kurtarma — `.agents/skills/ruun-re-symbol-recovery/SKILL.md` (v7)
+- Debug sembol eşleştirme — `.agents/skills/ruun-re-debug-symbols/SKILL.md` (v7)
+- Format parser doğrulama — `.agents/skills/ruun-re-parser-validation/SKILL.md` (v7)
+- Derleyici izi analizi — `.agents/skills/ruun-re-compiler-artifacts/SKILL.md` (v7)
+- RE lisans ve kapsam — `.agents/skills/ruun-re-license-review/SKILL.md` (v7)
+- Bellek yerleşimi analizi — `.agents/skills/ruun-re-memory-layout/SKILL.md` (v7)
+- Emülasyon doğrulama — `.agents/skills/ruun-re-emulation-validation/SKILL.md` (v7)
+- RE kanıt raporu — `.agents/skills/ruun-re-evidence-report/SKILL.md` (v7)
+- Optik sistemler — `.agents/skills/ruun-optical-system-design/SKILL.md` (v7)
+- Akustik — `.agents/skills/ruun-acoustics-analysis/SKILL.md` (v7)
+- Yenilenebilir enerji — `.agents/skills/ruun-renewable-energy-model/SKILL.md` (v7)
+- Batarya yaşlanması — `.agents/skills/ruun-battery-degradation/SKILL.md` (v7)
+- Sensör füzyonu — `.agents/skills/ruun-sensor-fusion/SKILL.md` (v7)
+- Dijital ikiz — `.agents/skills/ruun-digital-twin-validation/SKILL.md` (v7)
+- İstatistiksel proses kontrolü — `.agents/skills/ruun-manufacturing-spc/SKILL.md` (v7)
+- Endüstriyel bakım — `.agents/skills/ruun-industrial-maintenance/SKILL.md` (v7)
+- Haritacılık — `.agents/skills/ruun-surveying-gis/SKILL.md` (v7)
+- Su kaynakları — `.agents/skills/ruun-water-resource-model/SKILL.md` (v7)
+- Psikoloji araştırması — `.agents/skills/ruun-psychology-literature/SKILL.md` (v7)
+- Sosyoloji — `.agents/skills/ruun-sociological-analysis/SKILL.md` (v7)
+- Felsefi argüman — `.agents/skills/ruun-philosophical-argument/SKILL.md` (v7)
+- Tarihsel kaynak eleştirisi — `.agents/skills/ruun-historical-source-criticism/SKILL.md` (v7)
+- Dilbilim — `.agents/skills/ruun-linguistic-analysis/SKILL.md` (v7)
+- Antropoloji — `.agents/skills/ruun-anthropological-context/SKILL.md` (v7)
+- Siyasi kurum analizi — `.agents/skills/ruun-political-institutions/SKILL.md` (v7)
+- Etik değerlendirme — `.agents/skills/ruun-ethics-analysis/SKILL.md` (v7)
+- Klinik kılavuz inceleme — `.agents/skills/ruun-clinical-guideline-review/SKILL.md` (v7)
+- Tıbbi istatistik — `.agents/skills/ruun-medical-statistics/SKILL.md` (v7)
+- Beslenme kanıtı — `.agents/skills/ruun-nutrition-evidence/SKILL.md` (v7)
+- Sözleşme incelemesi — `.agents/skills/ruun-contract-issue-spotting/SKILL.md` (v7)
+- Gizlilik etki analizi — `.agents/skills/ruun-privacy-impact-review/SKILL.md` (v7)
+- Mevzuat değişikliği analizi — `.agents/skills/ruun-regulatory-change-monitor/SKILL.md` (v7)
+- Muhasebe mutabakatı — `.agents/skills/ruun-accounting-reconciliation/SKILL.md` (v7)
+- Finansal senaryo — `.agents/skills/ruun-financial-scenario-model/SKILL.md` (v7)
+- Pazar büyüklüğü — `.agents/skills/ruun-market-sizing/SKILL.md` (v7)
+- Fiyatlandırma araştırması — `.agents/skills/ruun-pricing-research/SKILL.md` (v7)
+- Müşteri görüşmesi — `.agents/skills/ruun-customer-interviews/SKILL.md` (v7)
+- Satış hattı — `.agents/skills/ruun-sales-pipeline-analysis/SKILL.md` (v7)
+- İçerik üretici analitiği — `.agents/skills/ruun-creator-analytics/SKILL.md` (v7)
+- Topluluk moderasyonu — `.agents/skills/ruun-community-moderation/SKILL.md` (v7)
+- Oyun live ops — `.agents/skills/ruun-game-live-operations/SKILL.md` (v7)
+- Tipografi — `.agents/skills/ruun-typography/SKILL.md` (v7)
+- Renk yönetimi — `.agents/skills/ruun-color-management/SKILL.md` (v7)
+- Görsel kompozisyon — `.agents/skills/ruun-visual-composition/SKILL.md` (v7)
+- Karakter tasarımı — `.agents/skills/ruun-character-design/SKILL.md` (v7)
+- Oyun seviye tasarımı — `.agents/skills/ruun-level-design/SKILL.md` (v7)
+- Shader tasarımı — `.agents/skills/ruun-shader-authoring/SKILL.md` (v7)
+- Ses tasarımı — `.agents/skills/ruun-sound-design/SKILL.md` (v7)
+- Hikâye düzenleme — `.agents/skills/ruun-story-editing/SKILL.md` (v7)
+- Fotoğraf planlama — `.agents/skills/ruun-photography-planning/SKILL.md` (v7)
+- Aralıklı tekrar — `.agents/skills/ruun-spaced-retrieval/SKILL.md` (v7)
+- Kavram yanılgısı teşhisi — `.agents/skills/ruun-misconception-diagnosis/SKILL.md` (v7)
+- Rubrik tasarımı — `.agents/skills/ruun-rubric-design/SKILL.md` (v7)
+- Teknik mülakat — `.agents/skills/ruun-technical-interview/SKILL.md` (v7)
+- Karar kaydı — `.agents/skills/ruun-decision-record/SKILL.md` (v7)
+- Bilgi taksonomisi — `.agents/skills/ruun-knowledge-taxonomy/SKILL.md` (v7)
+- Belge sürüm kontrolü — `.agents/skills/ruun-document-version-control/SKILL.md` (v7)
+- Skill kaynak denetimi — `.agents/skills/ruun-skill-provenance/SKILL.md` (v7)
+- Skill değerlendirme — `.agents/skills/ruun-skill-evaluation/SKILL.md` (v7)
+- Skill tekrar analizi — `.agents/skills/ruun-skill-deduplication/SKILL.md` (v7)
+- Temel okuryazarlık — `.agents/skills/ruun-field-literacy/SKILL.md` (v8)
+- Temel matematik ve sayısal okuryazarlık — `.agents/skills/ruun-field-numeracy/SKILL.md` (v8)
+- Kişisel gelişim ve yaşam becerileri — `.agents/skills/ruun-field-personal-development/SKILL.md` (v8)
+- Eğitim bilimleri ve pedagoji — `.agents/skills/ruun-field-pedagogy/SKILL.md` (v8)
+- Okul öncesi eğitim — `.agents/skills/ruun-field-early-childhood/SKILL.md` (v8)
+- Özel eğitim — `.agents/skills/ruun-field-special-education/SKILL.md` (v8)
+- Program geliştirme — `.agents/skills/ruun-field-curriculum/SKILL.md` (v8)
+- Eğitimde ölçme ve değerlendirme — `.agents/skills/ruun-field-educational-assessment/SKILL.md` (v8)
+- Mesleki ve teknik eğitim — `.agents/skills/ruun-field-vocational-education/SKILL.md` (v8)
+- Sanat tarihi — `.agents/skills/ruun-field-art-history/SKILL.md` (v8)
+- Güzel sanatlar — `.agents/skills/ruun-field-fine-arts/SKILL.md` (v8)
+- Müzikoloji ve müzik — `.agents/skills/ruun-field-musicology/SKILL.md` (v8)
+- Tiyatro ve sahne sanatları — `.agents/skills/ruun-field-theatre/SKILL.md` (v8)
+- Sinema ve televizyon — `.agents/skills/ruun-field-film-studies/SKILL.md` (v8)
+- Grafik tasarım — `.agents/skills/ruun-field-graphic-design/SKILL.md` (v8)
+- Endüstriyel tasarım — `.agents/skills/ruun-field-industrial-design/SKILL.md` (v8)
+- Moda ve tekstil tasarımı — `.agents/skills/ruun-field-fashion-design/SKILL.md` (v8)
+- İç mimarlık — `.agents/skills/ruun-field-interior-design/SKILL.md` (v8)
+- Tarih — `.agents/skills/ruun-field-history/SKILL.md` (v8)
+- Arkeoloji — `.agents/skills/ruun-field-archaeology/SKILL.md` (v8)
+- Felsefe — `.agents/skills/ruun-field-philosophy/SKILL.md` (v8)
+- İlahiyat ve din bilimleri — `.agents/skills/ruun-field-religious-studies/SKILL.md` (v8)
+- Dilbilim — `.agents/skills/ruun-field-linguistics/SKILL.md` (v8)
+- Edebiyat — `.agents/skills/ruun-field-literature/SKILL.md` (v8)
+- Mütercim tercümanlık — `.agents/skills/ruun-field-translation/SKILL.md` (v8)
+- Klasik filoloji — `.agents/skills/ruun-field-classics/SKILL.md` (v8)
+- Kültürel miras ve restorasyon — `.agents/skills/ruun-field-cultural-heritage/SKILL.md` (v8)
+- İktisat — `.agents/skills/ruun-field-economics/SKILL.md` (v8)
+- Siyaset bilimi — `.agents/skills/ruun-field-political-science/SKILL.md` (v8)
+- Uluslararası ilişkiler — `.agents/skills/ruun-field-international-relations/SKILL.md` (v8)
+- Sosyoloji — `.agents/skills/ruun-field-sociology/SKILL.md` (v8)
+- Psikoloji — `.agents/skills/ruun-field-psychology/SKILL.md` (v8)
+- Antropoloji — `.agents/skills/ruun-field-anthropology/SKILL.md` (v8)
+- Beşeri coğrafya — `.agents/skills/ruun-field-human-geography/SKILL.md` (v8)
+- Demografi — `.agents/skills/ruun-field-demography/SKILL.md` (v8)
+- Gazetecilik — `.agents/skills/ruun-field-journalism/SKILL.md` (v8)
+- Bilgi ve belge yönetimi — `.agents/skills/ruun-field-information-science/SKILL.md` (v8)
+- İletişim bilimleri — `.agents/skills/ruun-field-communication-studies/SKILL.md` (v8)
+- Muhasebe — `.agents/skills/ruun-field-accounting/SKILL.md` (v8)
+- Finans ve bankacılık — `.agents/skills/ruun-field-finance/SKILL.md` (v8)
+- İşletme ve yönetim — `.agents/skills/ruun-field-business-management/SKILL.md` (v8)
+- Pazarlama ve marka — `.agents/skills/ruun-field-marketing/SKILL.md` (v8)
+- İnsan kaynakları — `.agents/skills/ruun-field-human-resources/SKILL.md` (v8)
+- Kamu yönetimi — `.agents/skills/ruun-field-public-administration/SKILL.md` (v8)
+- Hukuk — `.agents/skills/ruun-field-law/SKILL.md` (v8)
+- Lojistik ve tedarik zinciri — `.agents/skills/ruun-field-logistics/SKILL.md` (v8)
+- Girişimcilik — `.agents/skills/ruun-field-entrepreneurship/SKILL.md` (v8)
+- Sigortacılık — `.agents/skills/ruun-field-insurance/SKILL.md` (v8)
+- Biyoloji — `.agents/skills/ruun-field-biology/SKILL.md` (v8)
+- Genetik ve moleküler biyoloji — `.agents/skills/ruun-field-genetics/SKILL.md` (v8)
+- Biyokimya — `.agents/skills/ruun-field-biochemistry/SKILL.md` (v8)
+- Mikrobiyoloji — `.agents/skills/ruun-field-microbiology/SKILL.md` (v8)
+- Ekoloji — `.agents/skills/ruun-field-ecology/SKILL.md` (v8)
+- Çevre bilimleri — `.agents/skills/ruun-field-environmental-science/SKILL.md` (v8)
+- Fizik — `.agents/skills/ruun-field-physics/SKILL.md` (v8)
+- Kimya — `.agents/skills/ruun-field-chemistry/SKILL.md` (v8)
+- Astronomi ve astrofizik — `.agents/skills/ruun-field-astronomy/SKILL.md` (v8)
+- Jeoloji — `.agents/skills/ruun-field-geology/SKILL.md` (v8)
+- Jeofizik — `.agents/skills/ruun-field-geophysics/SKILL.md` (v8)
+- Meteoroloji — `.agents/skills/ruun-field-meteorology/SKILL.md` (v8)
+- Oşinografi — `.agents/skills/ruun-field-oceanography/SKILL.md` (v8)
+- Matematik — `.agents/skills/ruun-field-mathematics/SKILL.md` (v8)
+- İstatistik — `.agents/skills/ruun-field-statistics/SKILL.md` (v8)
+- Aktüerya — `.agents/skills/ruun-field-actuarial-science/SKILL.md` (v8)
+- Bilgisayar bilimi — `.agents/skills/ruun-field-computer-science/SKILL.md` (v8)
+- Yazılım mühendisliği — `.agents/skills/ruun-field-software-engineering/SKILL.md` (v8)
+- Yönetim bilişim sistemleri — `.agents/skills/ruun-field-information-systems/SKILL.md` (v8)
+- Veri bilimi — `.agents/skills/ruun-field-data-science/SKILL.md` (v8)
+- Siber güvenlik — `.agents/skills/ruun-field-cybersecurity/SKILL.md` (v8)
+- Ağ ve iletişim teknolojileri — `.agents/skills/ruun-field-network-engineering/SKILL.md` (v8)
+- İnsan bilgisayar etkileşimi — `.agents/skills/ruun-field-hci/SKILL.md` (v8)
+- Makine mühendisliği — `.agents/skills/ruun-field-mechanical-engineering/SKILL.md` (v8)
+- Elektrik mühendisliği — `.agents/skills/ruun-field-electrical-engineering/SKILL.md` (v8)
+- Elektronik mühendisliği — `.agents/skills/ruun-field-electronics-engineering/SKILL.md` (v8)
+- Kimya mühendisliği — `.agents/skills/ruun-field-chemical-engineering/SKILL.md` (v8)
+- İnşaat mühendisliği — `.agents/skills/ruun-field-civil-engineering/SKILL.md` (v8)
+- Mimarlık — `.agents/skills/ruun-field-architecture/SKILL.md` (v8)
+- Şehir ve bölge planlama — `.agents/skills/ruun-field-urban-planning/SKILL.md` (v8)
+- Endüstri mühendisliği — `.agents/skills/ruun-field-industrial-engineering/SKILL.md` (v8)
+- Metalurji ve malzeme mühendisliği — `.agents/skills/ruun-field-materials-engineering/SKILL.md` (v8)
+- Havacılık ve uzay mühendisliği — `.agents/skills/ruun-field-aerospace-engineering/SKILL.md` (v8)
+- Otomotiv mühendisliği — `.agents/skills/ruun-field-automotive-engineering/SKILL.md` (v8)
+- Mekatronik ve robotik — `.agents/skills/ruun-field-mechatronics/SKILL.md` (v8)
+- Biyomedikal mühendisliği — `.agents/skills/ruun-field-biomedical-engineering/SKILL.md` (v8)
+- Enerji sistemleri — `.agents/skills/ruun-field-energy-engineering/SKILL.md` (v8)
+- Maden mühendisliği — `.agents/skills/ruun-field-mining-engineering/SKILL.md` (v8)
+- Gıda mühendisliği — `.agents/skills/ruun-field-food-engineering/SKILL.md` (v8)
+- Tekstil mühendisliği — `.agents/skills/ruun-field-textile-engineering/SKILL.md` (v8)
+- Üretim teknolojileri — `.agents/skills/ruun-field-manufacturing/SKILL.md` (v8)
+- Harita ve geomatik mühendisliği — `.agents/skills/ruun-field-surveying/SKILL.md` (v8)
+- Gemi inşaatı ve deniz mühendisliği — `.agents/skills/ruun-field-naval-architecture/SKILL.md` (v8)
+- Tarla bitkileri ve agronomi — `.agents/skills/ruun-field-agronomy/SKILL.md` (v8)
+- Bahçe bitkileri — `.agents/skills/ruun-field-horticulture/SKILL.md` (v8)
+- Toprak bilimi — `.agents/skills/ruun-field-soil-science/SKILL.md` (v8)
+- Zootekni — `.agents/skills/ruun-field-animal-science/SKILL.md` (v8)
+- Orman mühendisliği — `.agents/skills/ruun-field-forestry/SKILL.md` (v8)
+- Su ürünleri ve balıkçılık — `.agents/skills/ruun-field-fisheries/SKILL.md` (v8)
+- Veterinerlik — `.agents/skills/ruun-field-veterinary/SKILL.md` (v8)
+- Tıp — `.agents/skills/ruun-field-medicine/SKILL.md` (v8)
+- Diş hekimliği — `.agents/skills/ruun-field-dentistry/SKILL.md` (v8)
+- Eczacılık — `.agents/skills/ruun-field-pharmacy/SKILL.md` (v8)
+- Hemşirelik — `.agents/skills/ruun-field-nursing/SKILL.md` (v8)
+- Ebelik — `.agents/skills/ruun-field-midwifery/SKILL.md` (v8)
+- Fizyoterapi ve rehabilitasyon — `.agents/skills/ruun-field-physiotherapy/SKILL.md` (v8)
+- Beslenme ve diyetetik — `.agents/skills/ruun-field-nutrition/SKILL.md` (v8)
+- Halk sağlığı ve epidemiyoloji — `.agents/skills/ruun-field-public-health/SKILL.md` (v8)
+- Tıbbi laboratuvar bilimleri — `.agents/skills/ruun-field-medical-laboratory/SKILL.md` (v8)
+- Tıbbi görüntüleme — `.agents/skills/ruun-field-radiology/SKILL.md` (v8)
+- Ergoterapi — `.agents/skills/ruun-field-occupational-therapy/SKILL.md` (v8)
+- Dil ve konuşma terapisi — `.agents/skills/ruun-field-speech-therapy/SKILL.md` (v8)
+- Sosyal hizmet — `.agents/skills/ruun-field-social-work/SKILL.md` (v8)
+- Sağlık yönetimi — `.agents/skills/ruun-field-health-administration/SKILL.md` (v8)
+- Turizm ve otelcilik — `.agents/skills/ruun-field-tourism/SKILL.md` (v8)
+- Gastronomi ve mutfak sanatları — `.agents/skills/ruun-field-culinary-arts/SKILL.md` (v8)
+- Spor bilimleri — `.agents/skills/ruun-field-sports-science/SKILL.md` (v8)
+- İş sağlığı ve güvenliği — `.agents/skills/ruun-field-occupational-safety/SKILL.md` (v8)
+- Afet ve acil durum yönetimi — `.agents/skills/ruun-field-disaster-management/SKILL.md` (v8)
+- Havacılık yönetimi — `.agents/skills/ruun-field-aviation-management/SKILL.md` (v8)
+- Denizcilik ve ulaştırma — `.agents/skills/ruun-field-maritime-transport/SKILL.md` (v8)
+- Kara ve demir yolu ulaştırması — `.agents/skills/ruun-field-land-transport/SKILL.md` (v8)
+- Kişisel bakım ve hizmetler — `.agents/skills/ruun-field-personal-services/SKILL.md` (v8)
+- Koruyucu hizmetler — `.agents/skills/ruun-field-protective-services/SKILL.md` (v8)
+- Eğitim alanı 00 — Genel eğitim ve yaşam becerileri — `.agents/skills/ruun-education-route-00/SKILL.md` (v8)
+- Eğitim alanı 01 — Eğitim — `.agents/skills/ruun-education-route-01/SKILL.md` (v8)
+- Eğitim alanı 02 — Sanat ve beşeri bilimler — `.agents/skills/ruun-education-route-02/SKILL.md` (v8)
+- Eğitim alanı 03 — Sosyal bilimler, gazetecilik ve bilgi — `.agents/skills/ruun-education-route-03/SKILL.md` (v8)
+- Eğitim alanı 04 — İşletme, yönetim ve hukuk — `.agents/skills/ruun-education-route-04/SKILL.md` (v8)
+- Eğitim alanı 05 — Doğa bilimleri, matematik ve istatistik — `.agents/skills/ruun-education-route-05/SKILL.md` (v8)
+- Eğitim alanı 06 — Bilgi ve iletişim teknolojileri — `.agents/skills/ruun-education-route-06/SKILL.md` (v8)
+- Eğitim alanı 07 — Mühendislik, imalat ve inşaat — `.agents/skills/ruun-education-route-07/SKILL.md` (v8)
+- Eğitim alanı 08 — Tarım, ormancılık, balıkçılık ve veterinerlik — `.agents/skills/ruun-education-route-08/SKILL.md` (v8)
+- Eğitim alanı 09 — Sağlık ve sosyal refah — `.agents/skills/ruun-education-route-09/SKILL.md` (v8)
+- Eğitim alanı 10 — Hizmetler — `.agents/skills/ruun-education-route-10/SKILL.md` (v8)
+- Meslek grubu 11 — Üst yönetim ve yasama — `.agents/skills/ruun-occupation-route-11/SKILL.md` (v8)
+- Meslek grubu 12 — İdari ve ticari yönetim — `.agents/skills/ruun-occupation-route-12/SKILL.md` (v8)
+- Meslek grubu 13 — Üretim ve uzman hizmet yönetimi — `.agents/skills/ruun-occupation-route-13/SKILL.md` (v8)
+- Meslek grubu 14 — Ağırlama, perakende ve hizmet yönetimi — `.agents/skills/ruun-occupation-route-14/SKILL.md` (v8)
+- Meslek grubu 21 — Bilim ve mühendislik uzmanları — `.agents/skills/ruun-occupation-route-21/SKILL.md` (v8)
+- Meslek grubu 22 — Sağlık uzmanları — `.agents/skills/ruun-occupation-route-22/SKILL.md` (v8)
+- Meslek grubu 23 — Öğretim uzmanları — `.agents/skills/ruun-occupation-route-23/SKILL.md` (v8)
+- Meslek grubu 24 — İşletme ve idare uzmanları — `.agents/skills/ruun-occupation-route-24/SKILL.md` (v8)
+- Meslek grubu 25 — Bilişim uzmanları — `.agents/skills/ruun-occupation-route-25/SKILL.md` (v8)
+- Meslek grubu 26 — Hukuk, sosyal ve kültürel uzmanlar — `.agents/skills/ruun-occupation-route-26/SKILL.md` (v8)
+- Meslek grubu 31 — Bilim ve mühendislik teknikerleri — `.agents/skills/ruun-occupation-route-31/SKILL.md` (v8)
+- Meslek grubu 32 — Yardımcı sağlık uzmanları — `.agents/skills/ruun-occupation-route-32/SKILL.md` (v8)
+- Meslek grubu 33 — İş ve idare yardımcı uzmanları — `.agents/skills/ruun-occupation-route-33/SKILL.md` (v8)
+- Meslek grubu 34 — Sosyal, kültürel ve hukuk yardımcı uzmanları — `.agents/skills/ruun-occupation-route-34/SKILL.md` (v8)
+- Meslek grubu 35 — Bilgi ve iletişim teknisyenleri — `.agents/skills/ruun-occupation-route-35/SKILL.md` (v8)
+- Meslek grubu 41 — Genel büro ve veri giriş çalışanları — `.agents/skills/ruun-occupation-route-41/SKILL.md` (v8)
+- Meslek grubu 42 — Müşteri hizmetleri büro çalışanları — `.agents/skills/ruun-occupation-route-42/SKILL.md` (v8)
+- Meslek grubu 43 — Sayısal ve malzeme kayıt çalışanları — `.agents/skills/ruun-occupation-route-43/SKILL.md` (v8)
+- Meslek grubu 44 — Diğer büro destek çalışanları — `.agents/skills/ruun-occupation-route-44/SKILL.md` (v8)
+- Meslek grubu 51 — Kişisel hizmet çalışanları — `.agents/skills/ruun-occupation-route-51/SKILL.md` (v8)
+- Meslek grubu 52 — Satış çalışanları — `.agents/skills/ruun-occupation-route-52/SKILL.md` (v8)
+- Meslek grubu 53 — Kişisel bakım çalışanları — `.agents/skills/ruun-occupation-route-53/SKILL.md` (v8)
+- Meslek grubu 54 — Koruma hizmeti çalışanları — `.agents/skills/ruun-occupation-route-54/SKILL.md` (v8)
+- Meslek grubu 61 — Ticari tarım çalışanları — `.agents/skills/ruun-occupation-route-61/SKILL.md` (v8)
+- Meslek grubu 62 — Orman ve balıkçılık çalışanları — `.agents/skills/ruun-occupation-route-62/SKILL.md` (v8)
+- Meslek grubu 63 — Geçimlik tarım ve toplama — `.agents/skills/ruun-occupation-route-63/SKILL.md` (v8)
+- Meslek grubu 71 — Yapı ustaları ve inşaat meslekleri — `.agents/skills/ruun-occupation-route-71/SKILL.md` (v8)
+- Meslek grubu 72 — Metal ve makine ustaları — `.agents/skills/ruun-occupation-route-72/SKILL.md` (v8)
+- Meslek grubu 73 — El sanatları ve baskı çalışanları — `.agents/skills/ruun-occupation-route-73/SKILL.md` (v8)
+- Meslek grubu 74 — Elektrik ve elektronik ustaları — `.agents/skills/ruun-occupation-route-74/SKILL.md` (v8)
+- Meslek grubu 75 — Gıda, ahşap ve giysi ustaları — `.agents/skills/ruun-occupation-route-75/SKILL.md` (v8)
+- Meslek grubu 81 — Sabit tesis ve makine operatörleri — `.agents/skills/ruun-occupation-route-81/SKILL.md` (v8)
+- Meslek grubu 82 — Montaj çalışanları — `.agents/skills/ruun-occupation-route-82/SKILL.md` (v8)
+- Meslek grubu 83 — Sürücü ve mobil makine operatörleri — `.agents/skills/ruun-occupation-route-83/SKILL.md` (v8)
+- Meslek grubu 91 — Temizlik ve yardımcı hizmetler — `.agents/skills/ruun-occupation-route-91/SKILL.md` (v8)
+- Meslek grubu 92 — Tarım, orman ve balıkçılık işçileri — `.agents/skills/ruun-occupation-route-92/SKILL.md` (v8)
+- Meslek grubu 93 — Maden, inşaat, imalat ve taşıma işçileri — `.agents/skills/ruun-occupation-route-93/SKILL.md` (v8)
+- Meslek grubu 94 — Yemek hazırlama yardımcıları — `.agents/skills/ruun-occupation-route-94/SKILL.md` (v8)
+- Meslek grubu 95 — Sokak satış ve hizmet çalışanları — `.agents/skills/ruun-occupation-route-95/SKILL.md` (v8)
+- Meslek grubu 96 — Atık ve diğer temel işlerde çalışanlar — `.agents/skills/ruun-occupation-route-96/SKILL.md` (v8)
+- Meslek grubu 01 — Silahlı kuvvetler subayları — `.agents/skills/ruun-occupation-route-01/SKILL.md` (v8)
+- Meslek grubu 02 — Silahlı kuvvetler astsubayları — `.agents/skills/ruun-occupation-route-02/SKILL.md` (v8)
+- Meslek grubu 03 — Diğer silahlı kuvvetler meslekleri — `.agents/skills/ruun-occupation-route-03/SKILL.md` (v8)
+- Sektör A — Tarım, ormancılık ve balıkçılık — `.agents/skills/ruun-sector-route-a/SKILL.md` (v8)
+- Sektör B — Madencilik ve taş ocakları — `.agents/skills/ruun-sector-route-b/SKILL.md` (v8)
+- Sektör C — İmalat — `.agents/skills/ruun-sector-route-c/SKILL.md` (v8)
+- Sektör D — Elektrik, gaz ve ısı tedariki — `.agents/skills/ruun-sector-route-d/SKILL.md` (v8)
+- Sektör E — Su, kanalizasyon ve atık — `.agents/skills/ruun-sector-route-e/SKILL.md` (v8)
+- Sektör F — İnşaat — `.agents/skills/ruun-sector-route-f/SKILL.md` (v8)
+- Sektör G — Toptan ve perakende ticaret — `.agents/skills/ruun-sector-route-g/SKILL.md` (v8)
+- Sektör H — Ulaştırma ve depolama — `.agents/skills/ruun-sector-route-h/SKILL.md` (v8)
+- Sektör I — Konaklama ve yiyecek hizmeti — `.agents/skills/ruun-sector-route-i/SKILL.md` (v8)
+- Sektör J — Yayıncılık, yayın ve içerik sektörü — `.agents/skills/ruun-sector-route-j/SKILL.md` (v8)
+- Sektör K — Telekomünikasyon, bilişim ve bilgi hizmeti — `.agents/skills/ruun-sector-route-k/SKILL.md` (v8)
+- Sektör L — Finans ve sigorta — `.agents/skills/ruun-sector-route-l/SKILL.md` (v8)
+- Sektör M — Gayrimenkul — `.agents/skills/ruun-sector-route-m/SKILL.md` (v8)
+- Sektör N — Profesyonel, bilimsel ve teknik hizmetler — `.agents/skills/ruun-sector-route-n/SKILL.md` (v8)
+- Sektör O — İdari ve destek hizmetleri — `.agents/skills/ruun-sector-route-o/SKILL.md` (v8)
+- Sektör P — Kamu yönetimi, savunma ve sosyal güvenlik — `.agents/skills/ruun-sector-route-p/SKILL.md` (v8)
+- Sektör Q — Eğitim — `.agents/skills/ruun-sector-route-q/SKILL.md` (v8)
+- Sektör R — İnsan sağlığı ve sosyal hizmet — `.agents/skills/ruun-sector-route-r/SKILL.md` (v8)
+- Sektör S — Sanat, spor ve rekreasyon — `.agents/skills/ruun-sector-route-s/SKILL.md` (v8)
+- Sektör T — Diğer hizmetler — `.agents/skills/ruun-sector-route-t/SKILL.md` (v8)
+- Sektör U — Hanelerin işveren ve kendi kullanım faaliyetleri — `.agents/skills/ruun-sector-route-u/SKILL.md` (v8)
+- Sektör V — Uluslararası kuruluşlar — `.agents/skills/ruun-sector-route-v/SKILL.md` (v8)
+- Yeni uzmanlık ve meslek profili üretimi — `.agents/skills/ruun-specialty-profile-builder/SKILL.md` (v8)
+- Küresel eğitim, meslek ve sektör yönlendiricisi — `.agents/skills/ruun-global-taxonomy-router/SKILL.md` (v8)
+- Mesleki ve akademik yetkinlik değerlendirmesi — `.agents/skills/ruun-competency-evaluation/SKILL.md` (v8)
+- Windows 11 sürüm ve destek denetimi — `.agents/skills/ruun-win11-release-compatibility/SKILL.md` (v9)
+- Windows 11 ayar envanteri — `.agents/skills/ruun-win11-settings-inventory/SKILL.md` (v9)
+- Registry tweak inceleme — `.agents/skills/ruun-win11-registry-change-review/SKILL.md` (v9)
+- GPO, CSP ve Intune policy — `.agents/skills/ruun-win11-policy-precedence/SKILL.md` (v9)
+- Tweak iddialarının deneysel doğrulanması — `.agents/skills/ruun-win11-tweak-evidence/SKILL.md` (v9)
+- Başlangıç ve Autoruns inceleme — `.agents/skills/ruun-win11-startup-audit/SKILL.md` (v9)
+- Servis ve bağımlılık yönetimi — `.agents/skills/ruun-win11-services-dependencies/SKILL.md` (v9)
+- Task Scheduler denetimi — `.agents/skills/ruun-win11-scheduled-tasks/SKILL.md` (v9)
+- Appx ve bloatware yönetimi — `.agents/skills/ruun-win11-appx-debloat/SKILL.md` (v9)
+- Optional Features, DISM ve FoD — `.agents/skills/ruun-win11-optional-features/SKILL.md` (v9)
+- Windows Update ve servicing tanısı — `.agents/skills/ruun-win11-update-repair/SKILL.md` (v9)
+- DISM, SFC ve bileşen deposu — `.agents/skills/ruun-win11-component-health/SKILL.md` (v9)
+- Sürücü, PnP ve aygıt hataları — `.agents/skills/ruun-win11-driver-triage/SKILL.md` (v9)
+- UEFI, TPM, Secure Boot — `.agents/skills/ruun-win11-uefi-and-secureboot/SKILL.md` (v9)
+- Güç planı ve termal yönetim — `.agents/skills/ruun-win11-power-thermal/SKILL.md` (v9)
+- CPU scheduler ve işlemci topolojisi — `.agents/skills/ruun-win11-cpu-scheduling/SKILL.md` (v9)
+- RAM, pagefile ve commit yönetimi — `.agents/skills/ruun-win11-memory-pressure/SKILL.md` (v9)
+- SSD, NVMe, NTFS ve disk performansı — `.agents/skills/ruun-win11-storage-performance/SKILL.md` (v9)
+- GPU, WDDM ve oyun frame pacing — `.agents/skills/ruun-win11-gpu-frame-pacing/SKILL.md` (v9)
+- Ekran, DWM, HDR ve çoklu monitör — `.agents/skills/ruun-win11-display-compositor/SKILL.md` (v9)
+- TCP/IP, Wi-Fi ve ağ gecikmesi — `.agents/skills/ruun-win11-network-latency/SKILL.md` (v9)
+- DNS, proxy ve bağlantı tanısı — `.agents/skills/ruun-win11-dns-connectivity/SKILL.md` (v9)
+- USB, HID ve giriş gecikmesi — `.agents/skills/ruun-win11-usb-input-latency/SKILL.md` (v9)
+- Ses çatlaması ve DPC/ISR analizi — `.agents/skills/ruun-win11-audio-dpc/SKILL.md` (v9)
+- ETW, WPR ve WPA iz analizi — `.agents/skills/ruun-win11-etw-wpr-wpa/SKILL.md` (v9)
+- Process Monitor ve uygulama tanısı — `.agents/skills/ruun-win11-procmon-diagnostics/SKILL.md` (v9)
+- Event Viewer ve Reliability Monitor — `.agents/skills/ruun-win11-eventlog-reliability/SKILL.md` (v9)
+- WinDbg ve crash dump analizi — `.agents/skills/ruun-win11-windbg-dumps/SKILL.md` (v9)
+- Defender, firewall ve Windows güvenlik baseline — `.agents/skills/ruun-win11-security-baseline/SKILL.md` (v9)
+- Windows gizlilik ve telemetri ayarları — `.agents/skills/ruun-win11-privacy-controls/SKILL.md` (v9)
+- BitLocker ve WinRE kurtarma — `.agents/skills/ruun-win11-bitlocker-recovery/SKILL.md` (v9)
+- NTFS izinleri, ACL ve sahiplik — `.agents/skills/ruun-win11-filesystem-permissions/SKILL.md` (v9)
+- Hyper-V, WSL ve Windows Sandbox — `.agents/skills/ruun-win11-hyperv-wsl-sandbox/SKILL.md` (v9)
+- Windows deployment, unattend ve imaj — `.agents/skills/ruun-win11-deployment-image/SKILL.md` (v9)
+- PowerShell tweak otomasyonu — `.agents/skills/ruun-win11-powershell-idempotence/SKILL.md` (v9)
+- Win11 optimizer kod ve script denetimi — `.agents/skills/ruun-win11-optimizer-code-review/SKILL.md` (v9)
+- Windows oyun ve iş yükü benchmark matrisi — `.agents/skills/ruun-win11-benchmark-matrix/SKILL.md` (v9)
+- Windows değişiklik yedeği ve rollback — `.agents/skills/ruun-win11-backup-and-rollback/SKILL.md` (v9)
+- Pazar boyutu ve segmentasyon — `.agents/skills/ruun-marketing-market-sizing-and-segmentation/SKILL.md` (v9)
+- Marka konumlandırma — `.agents/skills/ruun-marketing-brand-positioning/SKILL.md` (v9)
+- Teknik SEO denetimi — `.agents/skills/ruun-marketing-technical-seo-audit/SKILL.md` (v9)
+- İçerik SEO ve arama niyeti — `.agents/skills/ruun-marketing-content-search-intent/SKILL.md` (v9)
+- Google Ads ve PPC — `.agents/skills/ruun-marketing-paid-search/SKILL.md` (v9)
+- Meta ve sosyal reklamlar — `.agents/skills/ruun-marketing-paid-social/SKILL.md` (v9)
+- GA4 ve ölçüm mimarisi — `.agents/skills/ruun-marketing-analytics-measurement/SKILL.md` (v9)
+- Attribution ve incrementality — `.agents/skills/ruun-marketing-attribution-incrementality/SKILL.md` (v9)
+- CRO ve A/B test — `.agents/skills/ruun-marketing-cro-experiment/SKILL.md` (v9)
+- CRM ve lifecycle marketing — `.agents/skills/ruun-marketing-lifecycle-crm/SKILL.md` (v9)
+- Affiliate ve sponsorluk — `.agents/skills/ruun-marketing-affiliate-partnerships/SKILL.md` (v9)
+- E-ticaret funnel ve merchandising — `.agents/skills/ruun-marketing-ecommerce-funnel/SKILL.md` (v9)
+- Pazarlama bütçesi ve birim ekonomi — `.agents/skills/ruun-marketing-marketing-budget/SKILL.md` (v9)
+- Reklam kreatifi ve copy testi — `.agents/skills/ruun-marketing-creative-performance/SKILL.md` (v9)
+- Ürün keşfi ve kullanıcı araştırması — `.agents/skills/ruun-product-customer-discovery/SKILL.md` (v9)
+- Jobs to be Done ve değer önerisi — `.agents/skills/ruun-product-jtbd-and-value/SKILL.md` (v9)
+- PRD ve kabul kriterleri — `.agents/skills/ruun-product-prd-and-acceptance/SKILL.md` (v9)
+- Roadmap ve önceliklendirme — `.agents/skills/ruun-product-roadmap-prioritization/SKILL.md` (v9)
+- Ürün analitiği ve retention — `.agents/skills/ruun-product-product-analytics/SKILL.md` (v9)
+- Fiyatlandırma ve paketleme — `.agents/skills/ruun-product-pricing-packaging/SKILL.md` (v9)
+- UX prototip ve usability test — `.agents/skills/ruun-product-ux-prototype-testing/SKILL.md` (v9)
+- Ürün lansmanı ve GTM — `.agents/skills/ruun-product-product-launch-gtm/SKILL.md` (v9)
+- Product Ops ve karar kayıtları — `.agents/skills/ruun-product-product-operations/SKILL.md` (v9)
+- Sosyal medya platform stratejisi — `.agents/skills/ruun-smm-platform-strategy/SKILL.md` (v9)
+- İçerik takvimi ve yayın planlama — `.agents/skills/ruun-smm-editorial-calendar/SKILL.md` (v9)
+- Short-form video ve retention — `.agents/skills/ruun-smm-short-video-production/SKILL.md` (v9)
+- Social listening ve sentiment — `.agents/skills/ruun-smm-social-listening/SKILL.md` (v9)
+- Creator ve influencer kampanyası — `.agents/skills/ruun-smm-creator-campaigns/SKILL.md` (v9)
+- Sosyal platform API yayın otomasyonu — `.agents/skills/ruun-smm-platform-api-publishing/SKILL.md` (v9)
+- İtibar ve kriz iletişimi — `.agents/skills/ruun-smm-reputation-response/SKILL.md` (v9)
+- Topluluk sağlığı ve community KPI — `.agents/skills/ruun-cm-community-health/SKILL.md` (v9)
+- Discord topluluk mimarisi — `.agents/skills/ruun-cm-discord-architecture/SKILL.md` (v9)
+- Moderasyon operasyonu ve escalation — `.agents/skills/ruun-cm-moderation-operations/SKILL.md` (v9)
+- Oyuncu geri bildirimi ve oyun operasyonu — `.agents/skills/ruun-cm-player-feedback-loop/SKILL.md` (v9)
+- Topluluk etkinliği ve esports operasyonu — `.agents/skills/ruun-cm-community-events/SKILL.md` (v9)
+- Müşteri desteği ve ticket triage — `.agents/skills/ruun-cm-support-triage/SKILL.md` (v9)
+- Community partnership ve müzakere — `.agents/skills/ruun-cm-partnership-negotiation/SKILL.md` (v9)
+- LiveOps ve patch iletişimi — `.agents/skills/ruun-cm-liveops-communication/SKILL.md` (v9)
+- AI agent workflow tasarımı — `.agents/skills/ruun-aiops-agent-workflow-design/SKILL.md` (v9)
+- MCP ve araç entegrasyonu — `.agents/skills/ruun-aiops-tool-integration-mcp/SKILL.md` (v9)
+- RAG ve bilgi getirme kalitesi — `.agents/skills/ruun-aiops-rag-quality/SKILL.md` (v9)
+- Structured output ve parser doğrulama — `.agents/skills/ruun-aiops-structured-outputs/SKILL.md` (v9)
+- Agent eval ve iz kayıtları — `.agents/skills/ruun-aiops-agent-evaluation/SKILL.md` (v9)
+- Prompt injection ve agent güvenliği — `.agents/skills/ruun-aiops-prompt-injection-defense/SKILL.md` (v9)
+- Workflow orchestration ve job güvenilirliği — `.agents/skills/ruun-aiops-workflow-orchestration/SKILL.md` (v9)
+- RPA ve iş süreci otomasyonu — `.agents/skills/ruun-aiops-business-rpa/SKILL.md` (v9)
+- LLM maliyet ve gecikme optimizasyonu — `.agents/skills/ruun-aiops-cost-latency/SKILL.md` (v9)
+- Human-in-the-loop ve action governance — `.agents/skills/ruun-aiops-human-approval/SKILL.md` (v9)
+- AI veri yönetişimi ve privacy — `.agents/skills/ruun-aiops-ai-data-governance/SKILL.md` (v9)
+- Otomasyon gözlemlenebilirliği — `.agents/skills/ruun-aiops-automation-observability/SKILL.md` (v9)
+- Dolandırıcılık risk haritası — `.agents/skills/ruun-trust-fraud-risk-assessment/SKILL.md` (v9)
+- Ödeme sahtekârlığı tespiti — `.agents/skills/ruun-trust-payment-fraud-detection/SKILL.md` (v9)
+- Sahte fatura ve BEC önleme — `.agents/skills/ruun-trust-invoice-verification/SKILL.md` (v9)
+- Phishing ve sosyal mühendislik farkındalığı — `.agents/skills/ruun-trust-phishing-awareness/SKILL.md` (v9)
+- Hesap ele geçirme tespiti ve müdahale — `.agents/skills/ruun-trust-account-takeover-defense/SKILL.md` (v9)
+- Reklam sahtekârlığı ve sahte trafik tespiti — `.agents/skills/ruun-trust-ad-fraud-monitoring/SKILL.md` (v9)
+- Dolandırıcılık adli inceleme ve kanıt — `.agents/skills/ruun-trust-scam-investigation/SKILL.md` (v9)
+- Deepfake ve kimlik taklidi doğrulama — `.agents/skills/ruun-trust-deepfake-verification/SKILL.md` (v9)
+- Spam, bot ve community abuse önleme — `.agents/skills/ruun-trust-platform-integrity/SKILL.md` (v9)
+- Güncellik ve sürüm kaynak denetimi — `.agents/skills/ruun-meta9-source-freshness/SKILL.md` (v9)
+- Windows, ürün, pazarlama ve AI uzmanlık yönlendirme — `.agents/skills/ruun-meta9-cross-domain-orchestration/SKILL.md` (v9)
+- Harici skill tedarik zinciri ve eval — `.agents/skills/ruun-meta9-skill-supply-chain/SKILL.md` (v9)
+- Risk based QA strategy — `.agents/skills/ruun-v10-risk-based-test-strategy/SKILL.md` (v10)
+- Requirements traceability — `.agents/skills/ruun-v10-requirements-traceability/SKILL.md` (v10)
+- Equivalence classes and boundary analysis — `.agents/skills/ruun-v10-equivalence-boundary/SKILL.md` (v10)
+- Decision table testing — `.agents/skills/ruun-v10-decision-table/SKILL.md` (v10)
+- State transition testing — `.agents/skills/ruun-v10-state-transition/SKILL.md` (v10)
+- Combinatorial testing — `.agents/skills/ruun-v10-pairwise-combinatorial/SKILL.md` (v10)
+- Exploratory QA — `.agents/skills/ruun-v10-exploratory-session/SKILL.md` (v10)
+- Unit test oracles — `.agents/skills/ruun-v10-unit-oracles/SKILL.md` (v10)
+- Integration testing — `.agents/skills/ruun-v10-integration-isolation/SKILL.md` (v10)
+- Consumer contract tests — `.agents/skills/ruun-v10-consumer-contract/SKILL.md` (v10)
+- End to end testing — `.agents/skills/ruun-v10-end-to-end-journeys/SKILL.md` (v10)
+- User acceptance QA — `.agents/skills/ruun-v10-acceptance-gate/SKILL.md` (v10)
+- Regression test selection — `.agents/skills/ruun-v10-regression-selection/SKILL.md` (v10)
+- Mutation test analysis — `.agents/skills/ruun-v10-mutation-analysis/SKILL.md` (v10)
+- Property based test engineering — `.agents/skills/ruun-v10-property-based/SKILL.md` (v10)
+- Metamorphic testing — `.agents/skills/ruun-v10-metamorphic/SKILL.md` (v10)
+- Authorized fuzz testing — `.agents/skills/ruun-v10-fuzz-harness/SKILL.md` (v10)
+- Flaky test diagnosis — `.agents/skills/ruun-v10-flaky-test-triage/SKILL.md` (v10)
+- Test data governance — `.agents/skills/ruun-v10-test-data-privacy/SKILL.md` (v10)
+- Test environment parity — `.agents/skills/ruun-v10-test-environment/SKILL.md` (v10)
+- Accessibility QA — `.agents/skills/ruun-v10-accessibility-audit/SKILL.md` (v10)
+- Localization QA — `.agents/skills/ruun-v10-localization-audit/SKILL.md` (v10)
+- Visual regression testing — `.agents/skills/ruun-v10-visual-regression/SKILL.md` (v10)
+- Load stress and soak testing — `.agents/skills/ruun-v10-load-stress-soak/SKILL.md` (v10)
+- Recovery and fault injection — `.agents/skills/ruun-v10-recovery-chaos/SKILL.md` (v10)
+- Release readiness gate — `.agents/skills/ruun-v10-release-go-no-go/SKILL.md` (v10)
+- Defect severity and priority — `.agents/skills/ruun-v10-defect-triage/SKILL.md` (v10)
+- Corrective and preventive action — `.agents/skills/ruun-v10-root-cause-capa/SKILL.md` (v10)
+- CI quality gates — `.agents/skills/ruun-v10-ci-quality-gates/SKILL.md` (v10)
+- Data QA — `.agents/skills/ruun-v10-data-quality/SKILL.md` (v10)
+- Migration testing — `.agents/skills/ruun-v10-database-migration/SKILL.md` (v10)
+- Defensive security QA — `.agents/skills/ruun-v10-security-verification/SKILL.md` (v10)
+- Windows tweak QA — `.agents/skills/ruun-v10-windows-tweak-regression/SKILL.md` (v10)
+- PowerShell Pester QA — `.agents/skills/ruun-v10-powershell-pester/SKILL.md` (v10)
+- Marketing measurement QA — `.agents/skills/ruun-v10-marketing-measurement/SKILL.md` (v10)
+- Product experiment QA — `.agents/skills/ruun-v10-product-experiment/SKILL.md` (v10)
+- Community management QA — `.agents/skills/ruun-v10-community-operations/SKILL.md` (v10)
+- Creative production QA — `.agents/skills/ruun-v10-creative-deliverable/SKILL.md` (v10)
+- Scientific reproducibility QA — `.agents/skills/ruun-v10-scientific-reproducibility/SKILL.md` (v10)
+- Regulated domain review — `.agents/skills/ruun-v10-regulated-domain-review/SKILL.md` (v10)
+- Hypothesis ranking — `.agents/skills/ruun-v10-hypothesis-ranking/SKILL.md` (v10)
+- Argument mapping — `.agents/skills/ruun-v10-argument-mapping/SKILL.md` (v10)
+- Uncertainty calibration — `.agents/skills/ruun-v10-uncertainty-calibration/SKILL.md` (v10)
+- Robust decision analysis — `.agents/skills/ruun-v10-decision-robustness/SKILL.md` (v10)
+- Systematic evidence review — `.agents/skills/ruun-v10-systematic-evidence/SKILL.md` (v10)
+- Claim evidence verification — `.agents/skills/ruun-v10-claim-evidence-audit/SKILL.md` (v10)
+- Source version freshness — `.agents/skills/ruun-v10-source-freshness/SKILL.md` (v10)
+- Citation entailment — `.agents/skills/ruun-v10-citation-entailment/SKILL.md` (v10)
+- Independent crosscheck — `.agents/skills/ruun-v10-independent-crosscheck/SKILL.md` (v10)
+- Formal specification — `.agents/skills/ruun-v10-formal-specification/SKILL.md` (v10)
+- Numerical stability — `.agents/skills/ruun-v10-numerical-stability/SKILL.md` (v10)
+- Failure mode analysis — `.agents/skills/ruun-v10-reliability-fmea/SKILL.md` (v10)
+- Safety case review — `.agents/skills/ruun-v10-safety-case/SKILL.md` (v10)
+- Architecture decision quality — `.agents/skills/ruun-v10-architecture-tradeoffs/SKILL.md` (v10)
+- Skill benchmark engine — `.agents/skills/ruun-v10-skill-benchmark-engine/SKILL.md` (v10)
+- Knowledge graph engineering — `.agents/skills/ruun-v10-knowledge-graph/SKILL.md` (v10)
+- Skill supply chain review — `.agents/skills/ruun-v10-skill-security/SKILL.md` (v10)
+- Adaptive skill routing — `.agents/skills/ruun-v10-adaptive-routing/SKILL.md` (v10)
+- Skill version regression — `.agents/skills/ruun-v10-skill-regression/SKILL.md` (v10)
+- Context continuity — `.agents/skills/ruun-v10-context-continuity/SKILL.md` (v10)
+- Skill lifecycle management — `.agents/skills/ruun-v10-skill-lifecycle/SKILL.md` (v10)
+- Agent tool contract QA — `.agents/skills/ruun-v10-tool-contract-eval/SKILL.md` (v10)
+- Agent trace evaluation — `.agents/skills/ruun-v10-agent-trace-eval/SKILL.md` (v10)
+- Prompt injection defense QA — `.agents/skills/ruun-v10-prompt-injection-test/SKILL.md` (v10)
+- Continuous improvement — `.agents/skills/ruun-v10-continuous-improvement/SKILL.md` (v10)
+- Hilbert uzayı ve durum vektörleri — `.agents/skills/ruun-v11-state-space/SKILL.md` (v11)
+- Born kuralı ve ölçüm — `.agents/skills/ruun-v11-born-rule/SKILL.md` (v11)
+- Operatörler ve gözlenebilirler — `.agents/skills/ruun-v11-operators/SKILL.md` (v11)
+- Schrödinger denklemi — `.agents/skills/ruun-v11-schrodinger/SKILL.md` (v11)
+- Sonsuz potansiyel kuyusu — `.agents/skills/ruun-v11-infinite-well/SKILL.md` (v11)
+- Kuantum harmonik osilatör — `.agents/skills/ruun-v11-harmonic-oscillator/SKILL.md` (v11)
+- Belirsizlik ilkesi — `.agents/skills/ruun-v11-uncertainty/SKILL.md` (v11)
+- Spin ve açısal momentum — `.agents/skills/ruun-v11-spin/SKILL.md` (v11)
+- Hidrojen atomu — `.agents/skills/ruun-v11-hydrogen/SKILL.md` (v11)
+- Pertürbasyon teorisi — `.agents/skills/ruun-v11-perturbation/SKILL.md` (v11)
+- Varyasyon yöntemi — `.agents/skills/ruun-v11-variational/SKILL.md` (v11)
+- Kuantum saçılması — `.agents/skills/ruun-v11-scattering/SKILL.md` (v11)
+- WKB ve tünelleme — `.agents/skills/ruun-v11-wkb/SKILL.md` (v11)
+- Özdeş parçacıklar — `.agents/skills/ruun-v11-identical/SKILL.md` (v11)
+- Genelleştirilmiş ölçümler — `.agents/skills/ruun-v11-measurement/SKILL.md` (v11)
+- Kuantum yorumları ve bilim felsefesi — `.agents/skills/ruun-v11-interpretations/SKILL.md` (v11)
+- Qubit ve kuantum kapıları — `.agents/skills/ruun-v11-qubit-gates/SKILL.md` (v11)
+- Dolanıklık ve Bell eşitsizlikleri — `.agents/skills/ruun-v11-bell/SKILL.md` (v11)
+- Kuantum devre simülasyonu — `.agents/skills/ruun-v11-circuits/SKILL.md` (v11)
+- Yoğunluk matrisi ve kuantum kanalları — `.agents/skills/ruun-v11-channels/SKILL.md` (v11)
+- Dekoherens ve gürültü — `.agents/skills/ruun-v11-decoherence/SKILL.md` (v11)
+- Kuantum durum tomografisi — `.agents/skills/ruun-v11-tomography/SKILL.md` (v11)
+- Kuantum entropisi ve bilgi — `.agents/skills/ruun-v11-entropy/SKILL.md` (v11)
+- Kuantum teleportasyonu — `.agents/skills/ruun-v11-teleportation/SKILL.md` (v11)
+- Kuantum Fourier dönüşümü — `.agents/skills/ruun-v11-qft-circuit/SKILL.md` (v11)
+- Kuantum faz kestirimi — `.agents/skills/ruun-v11-phase-estimation/SKILL.md` (v11)
+- Grover arama algoritması — `.agents/skills/ruun-v11-grover/SKILL.md` (v11)
+- Shor algoritmasının matematiği — `.agents/skills/ruun-v11-shor/SKILL.md` (v11)
+- VQE ve varyasyonel kuantum algoritmaları — `.agents/skills/ruun-v11-vqe/SKILL.md` (v11)
+- QAOA ve kombinatoryal optimizasyon — `.agents/skills/ruun-v11-qaoa/SKILL.md` (v11)
+- Kuantum hata düzeltme — `.agents/skills/ruun-v11-qec/SKILL.md` (v11)
+- Hata toleranslı kuantum hesaplama — `.agents/skills/ruun-v11-fault-tolerance/SKILL.md` (v11)
+- Surface code analizi — `.agents/skills/ruun-v11-surface-code/SKILL.md` (v11)
+- Kuantum avantajı benchmark — `.agents/skills/ruun-v11-quantum-advantage/SKILL.md` (v11)
+- Kuantum anahtar dağıtımı güvenlik kavramları — `.agents/skills/ruun-v11-qkd/SKILL.md` (v11)
+- Kuantum SDK ve donanım entegrasyonu — `.agents/skills/ruun-v11-sdk/SKILL.md` (v11)
+- Kuantum alan teorisi — `.agents/skills/ruun-v11-field-theory/SKILL.md` (v11)
+- Kuantum elektrodinamiği — `.agents/skills/ruun-v11-qed/SKILL.md` (v11)
+- Kuantum renk dinamiği — `.agents/skills/ruun-v11-qcd/SKILL.md` (v11)
+- Standart Model — `.agents/skills/ruun-v11-standard-model/SKILL.md` (v11)
+- Renormalizasyon ve efektif teoriler — `.agents/skills/ruun-v11-renormalization/SKILL.md` (v11)
+- Çok cisim kuantum fiziği — `.agents/skills/ruun-v11-many-body/SKILL.md` (v11)
+- Katıhal bant yapısı — `.agents/skills/ruun-v11-bands/SKILL.md` (v11)
+- Süperiletkenlik — `.agents/skills/ruun-v11-superconductivity/SKILL.md` (v11)
+- Kuantum manyetizma — `.agents/skills/ruun-v11-magnetism/SKILL.md` (v11)
+- Topolojik madde — `.agents/skills/ruun-v11-topological/SKILL.md` (v11)
+- Kuantum optiği — `.agents/skills/ruun-v11-quantum-optics/SKILL.md` (v11)
+- Atom saatleri ve kuantum metroloji — `.agents/skills/ruun-v11-atomic-clocks/SKILL.md` (v11)
+- Kuantum kimyası — `.agents/skills/ruun-v11-quantum-chemistry/SKILL.md` (v11)
+- Açık kuantum sistemleri — `.agents/skills/ruun-v11-open-systems/SKILL.md` (v11)
+- Kuantum kütleçekimi araştırmaları — `.agents/skills/ruun-v11-quantum-gravity/SKILL.md` (v11)
+- Özel görelilik — `.agents/skills/ruun-v11-special-relativity/SKILL.md` (v11)
+- Genel görelilik — `.agents/skills/ruun-v11-general-relativity/SKILL.md` (v11)
+- Kozmolojik model ve genişleme — `.agents/skills/ruun-v11-cosmology/SKILL.md` (v11)
+- Kozmik mikrodalga arka planı — `.agents/skills/ruun-v11-cmb/SKILL.md` (v11)
+- Karanlık madde — `.agents/skills/ruun-v11-dark-matter/SKILL.md` (v11)
+- Karanlık enerji — `.agents/skills/ruun-v11-dark-energy/SKILL.md` (v11)
+- Kara delik fiziği — `.agents/skills/ruun-v11-black-holes/SKILL.md` (v11)
+- Yıldız evrimi — `.agents/skills/ruun-v11-stellar/SKILL.md` (v11)
+- Kozmik nükleosentez — `.agents/skills/ruun-v11-nucleosynthesis/SKILL.md` (v11)
+- Kütleçekim dalgası analizi — `.agents/skills/ruun-v11-gravitational-waves/SKILL.md` (v11)
+- Ötegezegen veri analizi — `.agents/skills/ruun-v11-exoplanets/SKILL.md` (v11)
+- Galaksi morfolojisi ve evrim — `.agents/skills/ruun-v11-galaxies/SKILL.md` (v11)
+- Astronomik spektroskopi — `.agents/skills/ruun-v11-astro-spectra/SKILL.md` (v11)
+- Gezegen bilimi — `.agents/skills/ruun-v11-planetary/SKILL.md` (v11)
+- Astrobiyoloji — `.agents/skills/ruun-v11-astrobiology/SKILL.md` (v11)
+- Uzay havası — `.agents/skills/ruun-v11-space-weather/SKILL.md` (v11)
+- Lagrange ve Hamilton mekaniği — `.agents/skills/ruun-v11-lagrangian/SKILL.md` (v11)
+- Akışkanlar ve türbülans — `.agents/skills/ruun-v11-fluid/SKILL.md` (v11)
+- Termodinamik ve istatistiksel fizik — `.agents/skills/ruun-v11-thermo/SKILL.md` (v11)
+- Elektromanyetizma ve dalgalar — `.agents/skills/ruun-v11-em/SKILL.md` (v11)
+- Plazma fiziği — `.agents/skills/ruun-v11-plasma/SKILL.md` (v11)
+- Ölçüm bilimi — `.agents/skills/ruun-v11-metrology/SKILL.md` (v11)
+- Jeoloji ve stratigrafi — `.agents/skills/ruun-v11-geology/SKILL.md` (v11)
+- Sismoloji — `.agents/skills/ruun-v11-seismology/SKILL.md` (v11)
+- İklim modelleme — `.agents/skills/ruun-v11-climate/SKILL.md` (v11)
+- Oşinografi — `.agents/skills/ruun-v11-ocean/SKILL.md` (v11)
+- Hidroloji ve su kaynakları — `.agents/skills/ruun-v11-hydrology/SKILL.md` (v11)
+- Uydu ve uzaktan algılama — `.agents/skills/ruun-v11-remote-sensing/SKILL.md` (v11)
+- Genomik ve biyoinformatik — `.agents/skills/ruun-v11-genomics/SKILL.md` (v11)
+- Proteomik — `.agents/skills/ruun-v11-proteomics/SKILL.md` (v11)
+- Sistem biyolojisi — `.agents/skills/ruun-v11-systems-biology/SKILL.md` (v11)
+- Evrim ve popülasyon genetiği — `.agents/skills/ruun-v11-evolution/SKILL.md` (v11)
+- Sinirbilim — `.agents/skills/ruun-v11-neuroscience/SKILL.md` (v11)
+- Farmakoloji kanıt analizi — `.agents/skills/ruun-v11-pharmacology/SKILL.md` (v11)
+- Klinik kanıt değerlendirmesi — `.agents/skills/ruun-v11-clinical-evidence/SKILL.md` (v11)
+- Epidemiyoloji — `.agents/skills/ruun-v11-epidemiology/SKILL.md` (v11)
+- Halk sağlığı programları — `.agents/skills/ruun-v11-public-health/SKILL.md` (v11)
+- Ekoloji ve koruma biyolojisi — `.agents/skills/ruun-v11-conservation/SKILL.md` (v11)
+- Mesleki yeterlilik haritalama — `.agents/skills/ruun-v11-qualification-map/SKILL.md` (v11)
+- Üniversite müfredatı ve bölüm eşleme — `.agents/skills/ruun-v11-curriculum-map/SKILL.md` (v11)
+- Mesleki eğitim ve çıraklık — `.agents/skills/ruun-v11-vocational-training/SKILL.md` (v11)
+- Zanaat ve bakım teşhisi — `.agents/skills/ruun-v11-trade-diagnostics/SKILL.md` (v11)
+- Yetkinlik boşluğu analizi — `.agents/skills/ruun-v11-competency-gap/SKILL.md` (v11)
+- Düzenlemeye tabi meslek analizi — `.agents/skills/ruun-v11-regulated-profession/SKILL.md` (v11)
+- Meslek görev analizi — `.agents/skills/ruun-v11-occupational-task/SKILL.md` (v11)
+- Sektör değer zinciri — `.agents/skills/ruun-v11-sector-value-chain/SKILL.md` (v11)
+- Kariyer yolu ve geçiş becerileri — `.agents/skills/ruun-v11-career-path/SKILL.md` (v11)
+- Sınıflandırmalar arası eşleme — `.agents/skills/ruun-v11-crosswalk/SKILL.md` (v11)
+- Literatür tarama tasarımı — `.agents/skills/ruun-v11-literature-search/SKILL.md` (v11)
+- Sistematik derleme — `.agents/skills/ruun-v11-systematic-review/SKILL.md` (v11)
+- Meta analiz — `.agents/skills/ruun-v11-meta-analysis/SKILL.md` (v11)
+- DOI ve bibliyografik veri — `.agents/skills/ruun-v11-citation-metadata/SKILL.md` (v11)
+- Ontoloji ve bilgi grafiği — `.agents/skills/ruun-v11-ontology/SKILL.md` (v11)
+- Tarihsel kaynak eleştirisi — `.agents/skills/ruun-v11-historical-knowledge/SKILL.md` (v11)
+- Dil ve terminoloji haritalama — `.agents/skills/ruun-v11-language-knowledge/SKILL.md` (v11)
+- Bilgi tabanı veri alımı — `.agents/skills/ruun-v11-knowledge-intake/SKILL.md` (v11)
+- Bilgi güncellik denetimi — `.agents/skills/ruun-v11-knowledge-refresh/SKILL.md` (v11)
+- Bilimsel iddia sınıflandırma — `.agents/skills/ruun-v11-scientific-claim/SKILL.md` (v11)
+- C memory and resource ownership — `.agents/skills/ruun-v12-c-ownership/SKILL.md` (v12)
+- C cross-platform portability — `.agents/skills/ruun-v12-c-portability/SKILL.md` (v12)
+- Modern C++ — `.agents/skills/ruun-v12-cpp-modern/SKILL.md` (v12)
+- C++ concurrency — `.agents/skills/ruun-v12-cpp-concurrency/SKILL.md` (v12)
+- C++ ABI and FFI — `.agents/skills/ruun-v12-cpp-abi/SKILL.md` (v12)
+- C# and .NET — `.agents/skills/ruun-v12-csharp-dotnet/SKILL.md` (v12)
+- .NET runtime profiling — `.agents/skills/ruun-v12-csharp-performance/SKILL.md` (v12)
+- Rust systems programming — `.agents/skills/ruun-v12-rust-systems/SKILL.md` (v12)
+- Rust async — `.agents/skills/ruun-v12-rust-async/SKILL.md` (v12)
+- Java and JVM — `.agents/skills/ruun-v12-java-jvm/SKILL.md` (v12)
+- Kotlin — `.agents/skills/ruun-v12-kotlin/SKILL.md` (v12)
+- Python engineering — `.agents/skills/ruun-v12-python/SKILL.md` (v12)
+- JavaScript engineering — `.agents/skills/ruun-v12-javascript/SKILL.md` (v12)
+- TypeScript — `.agents/skills/ruun-v12-typescript/SKILL.md` (v12)
+- Go — `.agents/skills/ruun-v12-go/SKILL.md` (v12)
+- Swift — `.agents/skills/ruun-v12-swift/SKILL.md` (v12)
+- Objective-C — `.agents/skills/ruun-v12-objective-c/SKILL.md` (v12)
+- PHP — `.agents/skills/ruun-v12-php/SKILL.md` (v12)
+- Ruby — `.agents/skills/ruun-v12-ruby/SKILL.md` (v12)
+- Dart — `.agents/skills/ruun-v12-dart/SKILL.md` (v12)
+- Lua — `.agents/skills/ruun-v12-lua/SKILL.md` (v12)
+- R — `.agents/skills/ruun-v12-r/SKILL.md` (v12)
+- Julia — `.agents/skills/ruun-v12-julia/SKILL.md` (v12)
+- MATLAB and Octave — `.agents/skills/ruun-v12-matlab/SKILL.md` (v12)
+- Fortran — `.agents/skills/ruun-v12-fortran/SKILL.md` (v12)
+- COBOL — `.agents/skills/ruun-v12-cobol/SKILL.md` (v12)
+- Ada and SPARK — `.agents/skills/ruun-v12-ada-spark/SKILL.md` (v12)
+- Zig — `.agents/skills/ruun-v12-zig/SKILL.md` (v12)
+- Nim — `.agents/skills/ruun-v12-nim/SKILL.md` (v12)
+- D — `.agents/skills/ruun-v12-d-language/SKILL.md` (v12)
+- Haskell — `.agents/skills/ruun-v12-haskell/SKILL.md` (v12)
+- OCaml — `.agents/skills/ruun-v12-ocaml/SKILL.md` (v12)
+- F# — `.agents/skills/ruun-v12-fsharp/SKILL.md` (v12)
+- Scala — `.agents/skills/ruun-v12-scala/SKILL.md` (v12)
+- Elixir and Erlang — `.agents/skills/ruun-v12-elixir/SKILL.md` (v12)
+- Clojure — `.agents/skills/ruun-v12-clojure/SKILL.md` (v12)
+- Common Lisp and Scheme — `.agents/skills/ruun-v12-lisp/SKILL.md` (v12)
+- Prolog — `.agents/skills/ruun-v12-prolog/SKILL.md` (v12)
+- x86-64 ARM64 RISC-V assembly — `.agents/skills/ruun-v12-assembly/SKILL.md` (v12)
+- SQL and database programming — `.agents/skills/ruun-v12-sql/SKILL.md` (v12)
+- Bash POSIX shell PowerShell — `.agents/skills/ruun-v12-shell/SKILL.md` (v12)
+- Verilog SystemVerilog VHDL — `.agents/skills/ruun-v12-hdl/SKILL.md` (v12)
+- WebAssembly — `.agents/skills/ruun-v12-wasm/SKILL.md` (v12)
+- GLSL HLSL WGSL — `.agents/skills/ruun-v12-shader/SKILL.md` (v12)
+- Unlisted language onboarding — `.agents/skills/ruun-v12-new-language/SKILL.md` (v12)
+- Windows Win32 WinUI WPF — `.agents/skills/ruun-v12-windows-native/SKILL.md` (v12)
+- Windows services and drivers — `.agents/skills/ruun-v12-windows-services/SKILL.md` (v12)
+- Linux systems administration — `.agents/skills/ruun-v12-linux-admin/SKILL.md` (v12)
+- Linux kernel and eBPF observation — `.agents/skills/ruun-v12-linux-internals/SKILL.md` (v12)
+- macOS application engineering — `.agents/skills/ruun-v12-macos/SKILL.md` (v12)
+- Android Kotlin and Jetpack Compose — `.agents/skills/ruun-v12-android-native/SKILL.md` (v12)
+- Android native NDK — `.agents/skills/ruun-v12-android-ndk/SKILL.md` (v12)
+- iOS SwiftUI and UIKit — `.agents/skills/ruun-v12-ios-native/SKILL.md` (v12)
+- iOS delivery — `.agents/skills/ruun-v12-ios-release/SKILL.md` (v12)
+- Flutter apps — `.agents/skills/ruun-v12-flutter/SKILL.md` (v12)
+- React Native — `.agents/skills/ruun-v12-react-native/SKILL.md` (v12)
+- .NET MAUI — `.agents/skills/ruun-v12-maui/SKILL.md` (v12)
+- Electron desktop — `.agents/skills/ruun-v12-electron/SKILL.md` (v12)
+- Tauri desktop — `.agents/skills/ruun-v12-tauri/SKILL.md` (v12)
+- Qt desktop and embedded — `.agents/skills/ruun-v12-qt/SKILL.md` (v12)
+- Embedded RTOS — `.agents/skills/ruun-v12-embedded/SKILL.md` (v12)
+- BSD and Unix — `.agents/skills/ruun-v12-bsd/SKILL.md` (v12)
+- Cross-platform compatibility — `.agents/skills/ruun-v12-platform-matrix/SKILL.md` (v12)
+- HTML CSS responsive UI — `.agents/skills/ruun-v12-frontend/SKILL.md` (v12)
+- React — `.agents/skills/ruun-v12-react/SKILL.md` (v12)
+- Vue — `.agents/skills/ruun-v12-vue/SKILL.md` (v12)
+- Angular — `.agents/skills/ruun-v12-angular/SKILL.md` (v12)
+- Svelte — `.agents/skills/ruun-v12-svelte/SKILL.md` (v12)
+- Next.js and SSR — `.agents/skills/ruun-v12-next/SKILL.md` (v12)
+- Backend APIs and services — `.agents/skills/ruun-v12-backend/SKILL.md` (v12)
+- GraphQL — `.agents/skills/ruun-v12-graphql/SKILL.md` (v12)
+- WebSocket and SSE — `.agents/skills/ruun-v12-realtime/SKILL.md` (v12)
+- Progressive web apps — `.agents/skills/ruun-v12-pwa/SKILL.md` (v12)
+- Web performance — `.agents/skills/ruun-v12-web-perf/SKILL.md` (v12)
+- Web accessibility — `.agents/skills/ruun-v12-web-access/SKILL.md` (v12)
+- Social network product — `.agents/skills/ruun-v12-social-app/SKILL.md` (v12)
+- Social media integrations — `.agents/skills/ruun-v12-social-api/SKILL.md` (v12)
+- Community management tooling — `.agents/skills/ruun-v12-community-tools/SKILL.md` (v12)
+- E-commerce engineering — `.agents/skills/ruun-v12-commerce/SKILL.md` (v12)
+- CMS and publishing — `.agents/skills/ruun-v12-cms/SKILL.md` (v12)
+- Networking and diagnostics — `.agents/skills/ruun-v12-network/SKILL.md` (v12)
+- Identity and access management — `.agents/skills/ruun-v12-identity/SKILL.md` (v12)
+- Cloud architecture — `.agents/skills/ruun-v12-cloud/SKILL.md` (v12)
+- Docker and OCI — `.agents/skills/ruun-v12-containers/SKILL.md` (v12)
+- Kubernetes — `.agents/skills/ruun-v12-kubernetes/SKILL.md` (v12)
+- Infrastructure as code — `.agents/skills/ruun-v12-iac/SKILL.md` (v12)
+- CI/CD — `.agents/skills/ruun-v12-ci/SKILL.md` (v12)
+- OpenTelemetry and SRE — `.agents/skills/ruun-v12-observability/SKILL.md` (v12)
+- Storage and backup — `.agents/skills/ruun-v12-storage/SKILL.md` (v12)
+- Virtualization and hypervisors — `.agents/skills/ruun-v12-virtualization/SKILL.md` (v12)
+- IT support and service desk — `.agents/skills/ruun-v12-helpdesk/SKILL.md` (v12)
+- Endpoint management — `.agents/skills/ruun-v12-endpoint/SKILL.md` (v12)
+- Database reliability — `.agents/skills/ruun-v12-database/SKILL.md` (v12)
+- Message queues and events — `.agents/skills/ruun-v12-messaging/SKILL.md` (v12)
+- PC hardware diagnostics — `.agents/skills/ruun-v12-hardware/SKILL.md` (v12)
+- Software supply chain — `.agents/skills/ruun-v12-supply-chain/SKILL.md` (v12)
+- REA authorized scope and evidence — `.agents/skills/ruun-v12-rea-scope/SKILL.md` (v12)
+- Native static analysis — `.agents/skills/ruun-v12-rea-static/SKILL.md` (v12)
+- Runtime behavior analysis — `.agents/skills/ruun-v12-rea-runtime/SKILL.md` (v12)
+- Managed .NET reconstruction — `.agents/skills/ruun-v12-rea-dotnet/SKILL.md` (v12)
+- JVM bytecode reconstruction — `.agents/skills/ruun-v12-rea-jvm/SKILL.md` (v12)
+- Mobile application analysis — `.agents/skills/ruun-v12-rea-mobile/SKILL.md` (v12)
+- Web application behavior mapping — `.agents/skills/ruun-v12-rea-web/SKILL.md` (v12)
+- Protocol reconstruction — `.agents/skills/ruun-v12-rea-protocol/SKILL.md` (v12)
+- Firmware compatibility analysis — `.agents/skills/ruun-v12-rea-firmware/SKILL.md` (v12)
+- Clean-room reimplementation — `.agents/skills/ruun-v12-rea-cleanroom/SKILL.md` (v12)
+- Differential behavior testing — `.agents/skills/ruun-v12-rea-differential/SKILL.md` (v12)
+- REA tool adoption review — `.agents/skills/ruun-v12-rea-tools/SKILL.md` (v12)
+- After Effects motion design — `.agents/skills/ruun-v12-ae-motion/SKILL.md` (v12)
+- After Effects expressions — `.agents/skills/ruun-v12-ae-expressions/SKILL.md` (v12)
+- After Effects compositing and VFX — `.agents/skills/ruun-v12-ae-compositing/SKILL.md` (v12)
+- Motion Graphics templates — `.agents/skills/ruun-v12-ae-mogrt/SKILL.md` (v12)
+- Premiere Pro editing — `.agents/skills/ruun-v12-pp-edit/SKILL.md` (v12)
+- Premiere Pro color grading — `.agents/skills/ruun-v12-pp-color/SKILL.md` (v12)
+- Premiere Pro audio editing — `.agents/skills/ruun-v12-pp-audio/SKILL.md` (v12)
+- Premiere Pro exports — `.agents/skills/ruun-v12-pp-delivery/SKILL.md` (v12)
+- Brand motion systems — `.agents/skills/ruun-v12-motion-brand/SKILL.md` (v12)
+- Graphic and visual identity design — `.agents/skills/ruun-v12-graphic-design/SKILL.md` (v12)
+- UI UX design systems — `.agents/skills/ruun-v12-uiux/SKILL.md` (v12)
+- Figma component systems — `.agents/skills/ruun-v12-figma/SKILL.md` (v12)
+- Photoshop raster compositing — `.agents/skills/ruun-v12-photoshop/SKILL.md` (v12)
+- Illustrator vector production — `.agents/skills/ruun-v12-illustrator/SKILL.md` (v12)
+- Blender 3D production — `.agents/skills/ruun-v12-blender/SKILL.md` (v12)
+- Audio and sound design — `.agents/skills/ruun-v12-sound/SKILL.md` (v12)
+- FFmpeg media pipeline — `.agents/skills/ruun-v12-ffmpeg/SKILL.md` (v12)
+- Social media video production — `.agents/skills/ruun-v12-social-video/SKILL.md` (v12)
+- Game art and realtime VFX — `.agents/skills/ruun-v12-game-graphics/SKILL.md` (v12)
+- Dependency-aware multi-skill coordination — `.agents/skills/ruun-v12-multitask-dag/SKILL.md` (v12)
+- Independent review and synthesis — `.agents/skills/ruun-v12-parallel-review/SKILL.md` (v12)
+- Tool and permission routing — `.agents/skills/ruun-v12-tool-selection/SKILL.md` (v12)
+- Context and cost management — `.agents/skills/ruun-v12-context-budget/SKILL.md` (v12)
+- Agent task handoff contract — `.agents/skills/ruun-v12-handoff/SKILL.md` (v12)
+- Cross-domain release evaluation — `.agents/skills/ruun-v12-release-evals/SKILL.md` (v12)

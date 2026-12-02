@@ -4679,6 +4679,706 @@
       "id": "ruun-v11-scientific-claim",
       "type": "skill",
       "title": "Bilimsel iddia sınıflandırma"
+    },
+    {
+      "id": "ruun-v12-c-ownership",
+      "type": "skill",
+      "title": "C memory and resource ownership"
+    },
+    {
+      "id": "ruun-v12-c-portability",
+      "type": "skill",
+      "title": "C cross-platform portability"
+    },
+    {
+      "id": "ruun-v12-cpp-modern",
+      "type": "skill",
+      "title": "Modern C++"
+    },
+    {
+      "id": "ruun-v12-cpp-concurrency",
+      "type": "skill",
+      "title": "C++ concurrency"
+    },
+    {
+      "id": "ruun-v12-cpp-abi",
+      "type": "skill",
+      "title": "C++ ABI and FFI"
+    },
+    {
+      "id": "ruun-v12-csharp-dotnet",
+      "type": "skill",
+      "title": "C# and .NET"
+    },
+    {
+      "id": "ruun-v12-csharp-performance",
+      "type": "skill",
+      "title": ".NET runtime profiling"
+    },
+    {
+      "id": "ruun-v12-rust-systems",
+      "type": "skill",
+      "title": "Rust systems programming"
+    },
+    {
+      "id": "ruun-v12-rust-async",
+      "type": "skill",
+      "title": "Rust async"
+    },
+    {
+      "id": "ruun-v12-java-jvm",
+      "type": "skill",
+      "title": "Java and JVM"
+    },
+    {
+      "id": "ruun-v12-kotlin",
+      "type": "skill",
+      "title": "Kotlin"
+    },
+    {
+      "id": "ruun-v12-python",
+      "type": "skill",
+      "title": "Python engineering"
+    },
+    {
+      "id": "ruun-v12-javascript",
+      "type": "skill",
+      "title": "JavaScript engineering"
+    },
+    {
+      "id": "ruun-v12-typescript",
+      "type": "skill",
+      "title": "TypeScript"
+    },
+    {
+      "id": "ruun-v12-go",
+      "type": "skill",
+      "title": "Go"
+    },
+    {
+      "id": "ruun-v12-swift",
+      "type": "skill",
+      "title": "Swift"
+    },
+    {
+      "id": "ruun-v12-objective-c",
+      "type": "skill",
+      "title": "Objective-C"
+    },
+    {
+      "id": "ruun-v12-php",
+      "type": "skill",
+      "title": "PHP"
+    },
+    {
+      "id": "ruun-v12-ruby",
+      "type": "skill",
+      "title": "Ruby"
+    },
+    {
+      "id": "ruun-v12-dart",
+      "type": "skill",
+      "title": "Dart"
+    },
+    {
+      "id": "ruun-v12-lua",
+      "type": "skill",
+      "title": "Lua"
+    },
+    {
+      "id": "ruun-v12-r",
+      "type": "skill",
+      "title": "R"
+    },
+    {
+      "id": "ruun-v12-julia",
+      "type": "skill",
+      "title": "Julia"
+    },
+    {
+      "id": "ruun-v12-matlab",
+      "type": "skill",
+      "title": "MATLAB and Octave"
+    },
+    {
+      "id": "ruun-v12-fortran",
+      "type": "skill",
+      "title": "Fortran"
+    },
+    {
+      "id": "ruun-v12-cobol",
+      "type": "skill",
+      "title": "COBOL"
+    },
+    {
+      "id": "ruun-v12-ada-spark",
+      "type": "skill",
+      "title": "Ada and SPARK"
+    },
+    {
+      "id": "ruun-v12-zig",
+      "type": "skill",
+      "title": "Zig"
+    },
+    {
+      "id": "ruun-v12-nim",
+      "type": "skill",
+      "title": "Nim"
+    },
+    {
+      "id": "ruun-v12-d-language",
+      "type": "skill",
+      "title": "D"
+    },
+    {
+      "id": "ruun-v12-haskell",
+      "type": "skill",
+      "title": "Haskell"
+    },
+    {
+      "id": "ruun-v12-ocaml",
+      "type": "skill",
+      "title": "OCaml"
+    },
+    {
+      "id": "ruun-v12-fsharp",
+      "type": "skill",
+      "title": "F#"
+    },
+    {
+      "id": "ruun-v12-scala",
+      "type": "skill",
+      "title": "Scala"
+    },
+    {
+      "id": "ruun-v12-elixir",
+      "type": "skill",
+      "title": "Elixir and Erlang"
+    },
+    {
+      "id": "ruun-v12-clojure",
+      "type": "skill",
+      "title": "Clojure"
+    },
+    {
+      "id": "ruun-v12-lisp",
+      "type": "skill",
+      "title": "Common Lisp and Scheme"
+    },
+    {
+      "id": "ruun-v12-prolog",
+      "type": "skill",
+      "title": "Prolog"
+    },
+    {
+      "id": "ruun-v12-assembly",
+      "type": "skill",
+      "title": "x86-64 ARM64 RISC-V assembly"
+    },
+    {
+      "id": "ruun-v12-sql",
+      "type": "skill",
+      "title": "SQL and database programming"
+    },
+    {
+      "id": "ruun-v12-shell",
+      "type": "skill",
+      "title": "Bash POSIX shell PowerShell"
+    },
+    {
+      "id": "ruun-v12-hdl",
+      "type": "skill",
+      "title": "Verilog SystemVerilog VHDL"
+    },
+    {
+      "id": "ruun-v12-wasm",
+      "type": "skill",
+      "title": "WebAssembly"
+    },
+    {
+      "id": "ruun-v12-shader",
+      "type": "skill",
+      "title": "GLSL HLSL WGSL"
+    },
+    {
+      "id": "ruun-v12-new-language",
+      "type": "skill",
+      "title": "Unlisted language onboarding"
+    },
+    {
+      "id": "ruun-v12-windows-native",
+      "type": "skill",
+      "title": "Windows Win32 WinUI WPF"
+    },
+    {
+      "id": "ruun-v12-windows-services",
+      "type": "skill",
+      "title": "Windows services and drivers"
+    },
+    {
+      "id": "ruun-v12-linux-admin",
+      "type": "skill",
+      "title": "Linux systems administration"
+    },
+    {
+      "id": "ruun-v12-linux-internals",
+      "type": "skill",
+      "title": "Linux kernel and eBPF observation"
+    },
+    {
+      "id": "ruun-v12-macos",
+      "type": "skill",
+      "title": "macOS application engineering"
+    },
+    {
+      "id": "ruun-v12-android-native",
+      "type": "skill",
+      "title": "Android Kotlin and Jetpack Compose"
+    },
+    {
+      "id": "ruun-v12-android-ndk",
+      "type": "skill",
+      "title": "Android native NDK"
+    },
+    {
+      "id": "ruun-v12-ios-native",
+      "type": "skill",
+      "title": "iOS SwiftUI and UIKit"
+    },
+    {
+      "id": "ruun-v12-ios-release",
+      "type": "skill",
+      "title": "iOS delivery"
+    },
+    {
+      "id": "ruun-v12-flutter",
+      "type": "skill",
+      "title": "Flutter apps"
+    },
+    {
+      "id": "ruun-v12-react-native",
+      "type": "skill",
+      "title": "React Native"
+    },
+    {
+      "id": "ruun-v12-maui",
+      "type": "skill",
+      "title": ".NET MAUI"
+    },
+    {
+      "id": "ruun-v12-electron",
+      "type": "skill",
+      "title": "Electron desktop"
+    },
+    {
+      "id": "ruun-v12-tauri",
+      "type": "skill",
+      "title": "Tauri desktop"
+    },
+    {
+      "id": "ruun-v12-qt",
+      "type": "skill",
+      "title": "Qt desktop and embedded"
+    },
+    {
+      "id": "ruun-v12-embedded",
+      "type": "skill",
+      "title": "Embedded RTOS"
+    },
+    {
+      "id": "ruun-v12-bsd",
+      "type": "skill",
+      "title": "BSD and Unix"
+    },
+    {
+      "id": "ruun-v12-platform-matrix",
+      "type": "skill",
+      "title": "Cross-platform compatibility"
+    },
+    {
+      "id": "ruun-v12-frontend",
+      "type": "skill",
+      "title": "HTML CSS responsive UI"
+    },
+    {
+      "id": "ruun-v12-react",
+      "type": "skill",
+      "title": "React"
+    },
+    {
+      "id": "ruun-v12-vue",
+      "type": "skill",
+      "title": "Vue"
+    },
+    {
+      "id": "ruun-v12-angular",
+      "type": "skill",
+      "title": "Angular"
+    },
+    {
+      "id": "ruun-v12-svelte",
+      "type": "skill",
+      "title": "Svelte"
+    },
+    {
+      "id": "ruun-v12-next",
+      "type": "skill",
+      "title": "Next.js and SSR"
+    },
+    {
+      "id": "ruun-v12-backend",
+      "type": "skill",
+      "title": "Backend APIs and services"
+    },
+    {
+      "id": "ruun-v12-graphql",
+      "type": "skill",
+      "title": "GraphQL"
+    },
+    {
+      "id": "ruun-v12-realtime",
+      "type": "skill",
+      "title": "WebSocket and SSE"
+    },
+    {
+      "id": "ruun-v12-pwa",
+      "type": "skill",
+      "title": "Progressive web apps"
+    },
+    {
+      "id": "ruun-v12-web-perf",
+      "type": "skill",
+      "title": "Web performance"
+    },
+    {
+      "id": "ruun-v12-web-access",
+      "type": "skill",
+      "title": "Web accessibility"
+    },
+    {
+      "id": "ruun-v12-social-app",
+      "type": "skill",
+      "title": "Social network product"
+    },
+    {
+      "id": "ruun-v12-social-api",
+      "type": "skill",
+      "title": "Social media integrations"
+    },
+    {
+      "id": "ruun-v12-community-tools",
+      "type": "skill",
+      "title": "Community management tooling"
+    },
+    {
+      "id": "ruun-v12-commerce",
+      "type": "skill",
+      "title": "E-commerce engineering"
+    },
+    {
+      "id": "ruun-v12-cms",
+      "type": "skill",
+      "title": "CMS and publishing"
+    },
+    {
+      "id": "ruun-v12-network",
+      "type": "skill",
+      "title": "Networking and diagnostics"
+    },
+    {
+      "id": "ruun-v12-identity",
+      "type": "skill",
+      "title": "Identity and access management"
+    },
+    {
+      "id": "ruun-v12-cloud",
+      "type": "skill",
+      "title": "Cloud architecture"
+    },
+    {
+      "id": "ruun-v12-containers",
+      "type": "skill",
+      "title": "Docker and OCI"
+    },
+    {
+      "id": "ruun-v12-kubernetes",
+      "type": "skill",
+      "title": "Kubernetes"
+    },
+    {
+      "id": "ruun-v12-iac",
+      "type": "skill",
+      "title": "Infrastructure as code"
+    },
+    {
+      "id": "ruun-v12-ci",
+      "type": "skill",
+      "title": "CI/CD"
+    },
+    {
+      "id": "ruun-v12-observability",
+      "type": "skill",
+      "title": "OpenTelemetry and SRE"
+    },
+    {
+      "id": "ruun-v12-storage",
+      "type": "skill",
+      "title": "Storage and backup"
+    },
+    {
+      "id": "ruun-v12-virtualization",
+      "type": "skill",
+      "title": "Virtualization and hypervisors"
+    },
+    {
+      "id": "ruun-v12-helpdesk",
+      "type": "skill",
+      "title": "IT support and service desk"
+    },
+    {
+      "id": "ruun-v12-endpoint",
+      "type": "skill",
+      "title": "Endpoint management"
+    },
+    {
+      "id": "ruun-v12-database",
+      "type": "skill",
+      "title": "Database reliability"
+    },
+    {
+      "id": "ruun-v12-messaging",
+      "type": "skill",
+      "title": "Message queues and events"
+    },
+    {
+      "id": "ruun-v12-hardware",
+      "type": "skill",
+      "title": "PC hardware diagnostics"
+    },
+    {
+      "id": "ruun-v12-supply-chain",
+      "type": "skill",
+      "title": "Software supply chain"
+    },
+    {
+      "id": "ruun-v12-rea-scope",
+      "type": "skill",
+      "title": "REA authorized scope and evidence"
+    },
+    {
+      "id": "ruun-v12-rea-static",
+      "type": "skill",
+      "title": "Native static analysis"
+    },
+    {
+      "id": "ruun-v12-rea-runtime",
+      "type": "skill",
+      "title": "Runtime behavior analysis"
+    },
+    {
+      "id": "ruun-v12-rea-dotnet",
+      "type": "skill",
+      "title": "Managed .NET reconstruction"
+    },
+    {
+      "id": "ruun-v12-rea-jvm",
+      "type": "skill",
+      "title": "JVM bytecode reconstruction"
+    },
+    {
+      "id": "ruun-v12-rea-mobile",
+      "type": "skill",
+      "title": "Mobile application analysis"
+    },
+    {
+      "id": "ruun-v12-rea-web",
+      "type": "skill",
+      "title": "Web application behavior mapping"
+    },
+    {
+      "id": "ruun-v12-rea-protocol",
+      "type": "skill",
+      "title": "Protocol reconstruction"
+    },
+    {
+      "id": "ruun-v12-rea-firmware",
+      "type": "skill",
+      "title": "Firmware compatibility analysis"
+    },
+    {
+      "id": "ruun-v12-rea-cleanroom",
+      "type": "skill",
+      "title": "Clean-room reimplementation"
+    },
+    {
+      "id": "ruun-v12-rea-differential",
+      "type": "skill",
+      "title": "Differential behavior testing"
+    },
+    {
+      "id": "ruun-v12-rea-tools",
+      "type": "skill",
+      "title": "REA tool adoption review"
+    },
+    {
+      "id": "ruun-v12-ae-motion",
+      "type": "skill",
+      "title": "After Effects motion design"
+    },
+    {
+      "id": "ruun-v12-ae-expressions",
+      "type": "skill",
+      "title": "After Effects expressions"
+    },
+    {
+      "id": "ruun-v12-ae-compositing",
+      "type": "skill",
+      "title": "After Effects compositing and VFX"
+    },
+    {
+      "id": "ruun-v12-ae-mogrt",
+      "type": "skill",
+      "title": "Motion Graphics templates"
+    },
+    {
+      "id": "ruun-v12-pp-edit",
+      "type": "skill",
+      "title": "Premiere Pro editing"
+    },
+    {
+      "id": "ruun-v12-pp-color",
+      "type": "skill",
+      "title": "Premiere Pro color grading"
+    },
+    {
+      "id": "ruun-v12-pp-audio",
+      "type": "skill",
+      "title": "Premiere Pro audio editing"
+    },
+    {
+      "id": "ruun-v12-pp-delivery",
+      "type": "skill",
+      "title": "Premiere Pro exports"
+    },
+    {
+      "id": "ruun-v12-motion-brand",
+      "type": "skill",
+      "title": "Brand motion systems"
+    },
+    {
+      "id": "ruun-v12-graphic-design",
+      "type": "skill",
+      "title": "Graphic and visual identity design"
+    },
+    {
+      "id": "ruun-v12-uiux",
+      "type": "skill",
+      "title": "UI UX design systems"
+    },
+    {
+      "id": "ruun-v12-figma",
+      "type": "skill",
+      "title": "Figma component systems"
+    },
+    {
+      "id": "ruun-v12-photoshop",
+      "type": "skill",
+      "title": "Photoshop raster compositing"
+    },
+    {
+      "id": "ruun-v12-illustrator",
+      "type": "skill",
+      "title": "Illustrator vector production"
+    },
+    {
+      "id": "ruun-v12-blender",
+      "type": "skill",
+      "title": "Blender 3D production"
+    },
+    {
+      "id": "ruun-v12-sound",
+      "type": "skill",
+      "title": "Audio and sound design"
+    },
+    {
+      "id": "ruun-v12-ffmpeg",
+      "type": "skill",
+      "title": "FFmpeg media pipeline"
+    },
+    {
+      "id": "ruun-v12-social-video",
+      "type": "skill",
+      "title": "Social media video production"
+    },
+    {
+      "id": "ruun-v12-game-graphics",
+      "type": "skill",
+      "title": "Game art and realtime VFX"
+    },
+    {
+      "id": "ruun-v12-multitask-dag",
+      "type": "skill",
+      "title": "Dependency-aware multi-skill coordination"
+    },
+    {
+      "id": "ruun-v12-parallel-review",
+      "type": "skill",
+      "title": "Independent review and synthesis"
+    },
+    {
+      "id": "ruun-v12-tool-selection",
+      "type": "skill",
+      "title": "Tool and permission routing"
+    },
+    {
+      "id": "ruun-v12-context-budget",
+      "type": "skill",
+      "title": "Context and cost management"
+    },
+    {
+      "id": "ruun-v12-handoff",
+      "type": "skill",
+      "title": "Agent task handoff contract"
+    },
+    {
+      "id": "ruun-v12-release-evals",
+      "type": "skill",
+      "title": "Cross-domain release evaluation"
+    },
+    {
+      "id": "category-v12-languages",
+      "type": "category",
+      "title": "Languages"
+    },
+    {
+      "id": "category-v12-platforms",
+      "type": "category",
+      "title": "Platforms"
+    },
+    {
+      "id": "category-v12-web-and-social",
+      "type": "category",
+      "title": "Web and Social"
+    },
+    {
+      "id": "category-v12-it-and-infrastructure",
+      "type": "category",
+      "title": "IT and infrastructure"
+    },
+    {
+      "id": "category-v12-rea",
+      "type": "category",
+      "title": "REA"
+    },
+    {
+      "id": "category-v12-creative-media",
+      "type": "category",
+      "title": "Creative media"
+    },
+    {
+      "id": "category-v12-orchestration",
+      "type": "category",
+      "title": "Orchestration"
     }
   ],
   "edges": [
@@ -9011,6 +9711,671 @@
       "from": "ruun-v11-scientific-claim",
       "to": "category:v11-knowledge-engineering",
       "type": "belongs-to"
+    },
+    {
+      "from": "ruun-v12-c-ownership",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-c-portability",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-cpp-modern",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-cpp-concurrency",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-cpp-abi",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-csharp-dotnet",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-csharp-performance",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rust-systems",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rust-async",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-java-jvm",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-kotlin",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-python",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-javascript",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-typescript",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-go",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-swift",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-objective-c",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-php",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ruby",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-dart",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-lua",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-r",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-julia",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-matlab",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-fortran",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-cobol",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ada-spark",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-zig",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-nim",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-d-language",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-haskell",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ocaml",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-fsharp",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-scala",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-elixir",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-clojure",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-lisp",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-prolog",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-assembly",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-sql",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-shell",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-hdl",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-wasm",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-shader",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-new-language",
+      "to": "category-v12-languages",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-windows-native",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-windows-services",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-linux-admin",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-linux-internals",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-macos",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-android-native",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-android-ndk",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ios-native",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ios-release",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-flutter",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-react-native",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-maui",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-electron",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-tauri",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-qt",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-embedded",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-bsd",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-platform-matrix",
+      "to": "category-v12-platforms",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-frontend",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-react",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-vue",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-angular",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-svelte",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-next",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-backend",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-graphql",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-realtime",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-pwa",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-web-perf",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-web-access",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-social-app",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-social-api",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-community-tools",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-commerce",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-cms",
+      "to": "category-v12-web-and-social",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-network",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-identity",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-cloud",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-containers",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-kubernetes",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-iac",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ci",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-observability",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-storage",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-virtualization",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-helpdesk",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-endpoint",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-database",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-messaging",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-hardware",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-supply-chain",
+      "to": "category-v12-it-and-infrastructure",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-scope",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-static",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-runtime",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-dotnet",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-jvm",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-mobile",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-web",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-protocol",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-firmware",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-cleanroom",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-differential",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-rea-tools",
+      "to": "category-v12-rea",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ae-motion",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ae-expressions",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ae-compositing",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ae-mogrt",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-pp-edit",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-pp-color",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-pp-audio",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-pp-delivery",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-motion-brand",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-graphic-design",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-uiux",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-figma",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-photoshop",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-illustrator",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-blender",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-sound",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-ffmpeg",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-social-video",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-game-graphics",
+      "to": "category-v12-creative-media",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-multitask-dag",
+      "to": "category-v12-orchestration",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-parallel-review",
+      "to": "category-v12-orchestration",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-tool-selection",
+      "to": "category-v12-orchestration",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-context-budget",
+      "to": "category-v12-orchestration",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-handoff",
+      "to": "category-v12-orchestration",
+      "type": "belongs_to"
+    },
+    {
+      "from": "ruun-v12-release-evals",
+      "to": "category-v12-orchestration",
+      "type": "belongs_to"
     }
   ]
 }

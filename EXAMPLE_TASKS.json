@@ -1,0 +1,7 @@
+[
+ {"id":"requirements","skills":["ruun-requirements-specification-plan"],"reads":["brief"]},
+ {"id":"frontend","skills":["ruun-v12-frontend"],"depends_on":["requirements"],"writes":["frontend"],"approved":true},
+ {"id":"api","skills":["ruun-v12-backend"],"depends_on":["requirements"],"writes":["api"],"approved":true},
+ {"id":"motion","skills":["ruun-v12-ae-motion"],"depends_on":["requirements"],"writes":["media"],"approved":true},
+ {"id":"qa","skills":["ruun-v10-risk-based-test-strategy"],"depends_on":["frontend","api","motion"],"reads":["frontend","api","media"]}
+]

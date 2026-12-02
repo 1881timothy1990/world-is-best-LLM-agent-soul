@@ -1,0 +1,58 @@
+{
+  "v12-d-language": [
+    "d programming language"
+  ],
+  "v12-r": [
+    "r programming",
+    "r statistics"
+  ],
+  "v12-go": [
+    "go programming",
+    "golang"
+  ],
+  "v12-csharp-dotnet": [
+    "c#",
+    ".net"
+  ],
+  "v12-rust-systems": [
+    "rust",
+    "cargo"
+  ],
+  "v12-java-jvm": [
+    "java",
+    "jvm"
+  ],
+  "v12-cpp-modern": [
+    "c++"
+  ],
+  "v12-javascript": [
+    "javascript"
+  ],
+  "v12-typescript": [
+    "typescript"
+  ],
+  "v12-android-native": [
+    "android",
+    "jetpack compose"
+  ],
+  "v12-ios-native": [
+    "ios",
+    "swiftui",
+    "uikit"
+  ],
+  "v12-ae-motion": [
+    "after effects",
+    "motion design"
+  ],
+  "v12-pp-edit": [
+    "premiere pro",
+    "video editing"
+  ],
+  "v12-rea-tools": [
+    "rea",
+    "reverse engineer anything"
+  ],
+  "v12-linux-admin": [
+    "linux"
+  ]
+}

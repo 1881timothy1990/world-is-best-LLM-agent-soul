@@ -39,5 +39,10 @@
   "ruun-v11-cosmology",
   "ruun-v11-crosswalk",
   "ruun-v11-knowledge-intake",
-  "ruun-v11-scientific-claim"
+  "ruun-v11-scientific-claim",
+  "ruun-v12-multitask-dag",
+  "ruun-v12-context-budget",
+  "ruun-v12-new-language",
+  "ruun-v12-rea-tools",
+  "ruun-v12-platform-matrix"
 ]

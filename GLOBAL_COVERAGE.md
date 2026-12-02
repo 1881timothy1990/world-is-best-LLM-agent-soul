@@ -50,3 +50,7 @@ Bu sürüm tüm ana eğitim alanlarını, ISCO-08 alt ana meslek gruplarını ve
 - v11-knowledge-engineering: 10
 
 Total: 857; 748 previous files preserved. This is not all knowledge. Occupational and academic dataset ingestion is opt-in via taxonomy_ingest.py; official full datasets not included.
+
+
+## v12 extension
+990 skills (857 preserved, 133 new). Run `python orchestrator.py plan tasks.json` to compute dependency/resource-safe waves; `python -m unittest -v test_orchestrator.py` for planner tests. Planner does not invoke LLMs, apps or external tools.
