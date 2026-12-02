@@ -165,3 +165,9 @@ Original task workflows, not a full reproduction or licensed import of the frame
 - https://docs.github.com/en/pull-requests
 - https://docs.github.com/en/repositories
 - https://modelcontextprotocol.io/specification/2025-11-25
+
+## v15 source references (checked 2026-12-02)
+- https://docs.github.com/en/rest/repos/contents
+- https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- https://help.openai.com/en/articles/8590148-memory-in-chatgpt

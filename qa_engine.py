@@ -1,10 +1,27 @@
 """Offline structural QA, deterministic routing and evidence checks. No skill execution."""
-import argparse, hashlib, json, re, sys
+import argparse, hashlib, json, re, sys, unicodedata
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent
 
 def load(name, root=ROOT):
     return json.loads((root/name).read_text(encoding='utf-8'))
+
+def category_slug(value):
+    return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',value.replace('ı','i').replace('İ','I')).encode('ascii','ignore').decode().lower()).strip('-')
+
+def expected_path(entry, core):
+    name=entry['name']
+    if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',name) or len(name)>64: raise ValueError('Invalid name')
+    return f'.agents/skills/{name}/SKILL.md' if name in core else f'library/skills/{category_slug(entry["category"])}/{name}/SKILL.md'
+
+def skill_file(entry, root=ROOT, core=None):
+    if core is None: core=set(load('CORE_SKILLS.json',root))
+    path=expected_path(entry,core)
+    if entry['path']!=path: raise ValueError('Invalid indexed path')
+    root=Path(root).resolve()
+    f=root/path
+    if any(p.is_symlink() for p in (f,*[p for p in f.parents if p==root or root in p.parents])) or not f.is_file(): raise ValueError('Unsafe skill file')
+    return f
 
 def validate(root=ROOT):
     errors=[]; index=load('SKILL_INDEX.json',root); manifest=load('HASH_MANIFEST.json',root)
@@ -12,19 +29,24 @@ def validate(root=ROOT):
     if len(names)!=len(set(names)): errors.append('Duplicate skill names')
     if len(paths)!=len(set(paths)): errors.append('Duplicate paths')
     if set(paths)!=set(manifest): errors.append('Manifest/index mismatch')
-    actual={p.relative_to(root).as_posix() for p in (root/'.agents/skills').glob('*/SKILL.md')}
+    core=set(load('CORE_SKILLS.json',root))
+    actual={p.relative_to(root).as_posix() for base in (root/'.agents/skills',root/'library/skills') for p in base.rglob('SKILL.md')}
     if set(paths)!=actual: errors.append('Index/files mismatch')
     for e in index:
         name=e['name']; path=e['path']; f=root/path
         if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',name) or len(name)>64: errors.append('Invalid name: '+name)
-        if path!=f'.agents/skills/{name}/SKILL.md' or any(x.is_symlink() for x in (f,f.parent,f.parent.parent,f.parent.parent.parent)) or not f.is_file(): errors.append('Invalid path: '+path); continue
+        try: f=skill_file(e,root,core)
+        except (ValueError,KeyError,TypeError): errors.append('Invalid path: '+path); continue
         raw=f.read_bytes()
         if hashlib.sha256(raw).hexdigest()!=manifest.get(path): errors.append('Hash mismatch: '+path)
         try: header=raw.decode('utf-8').split('---',2)[1]
         except (UnicodeError,IndexError): errors.append('Invalid front matter: '+path);continue
         if not re.search(r'^name:\s*'+re.escape(name)+r'\s*$',header,re.M): errors.append('Name mismatch: '+path)
         if not re.search(r'^description:\s*\S',header,re.M): errors.append('Missing description: '+path)
-    if not set(load('CORE_SKILLS.json',root))<=set(names): errors.append('Unknown core skill')
+    if not core<=set(names): errors.append('Unknown core skill')
+    for base in (root/'.agents/skills',root/'library/skills'):
+        for folder in [base,*[p for p in base.iterdir() if p.is_dir()]]:
+            if len(list(folder.iterdir()))>=1000: errors.append('Directory display limit: '+str(folder.relative_to(root)))
     graph=load('KNOWLEDGE_GRAPH.json',root); ids=[n['id'] for n in graph['nodes']]; idset=set(ids)
     if len(ids)!=len(idset): errors.append('Duplicate graph nodes')
     if {n['id'] for n in graph['nodes'] if n['type']=='skill'}!=set(names): errors.append('Graph/index mismatch')

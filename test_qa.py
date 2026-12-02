@@ -15,7 +15,7 @@ class TestQA(unittest.TestCase):
     def test_tamper_and_graph(self):
         with tempfile.TemporaryDirectory() as d:
             dst=Path(d)/'copy'; shutil.copytree(ROOT,dst,ignore=shutil.ignore_patterns('__pycache__'))
-            p=next((dst/'.agents/skills').glob('*/SKILL.md')); p.write_text(p.read_text()+'\nmutation')
+            p=next((dst/'.agents/skills').glob('*/SKILL.md')); p.write_text(p.read_text(encoding='utf-8')+'\nmutation',encoding='utf-8')
             self.assertTrue(any('Hash mismatch' in x for x in validate(dst)['errors']))
-            graph=dst/'KNOWLEDGE_GRAPH.json';g=json.loads(graph.read_text());g['edges'].append({'from':'unknown','to':'unknown','type':'invalid'});graph.write_text(json.dumps(g));self.assertIn('Dangling graph edge',validate(dst)['errors'])
+            graph=dst/'KNOWLEDGE_GRAPH.json';g=json.loads(graph.read_text(encoding="utf-8"));g['edges'].append({'from':'unknown','to':'unknown','type':'invalid'});graph.write_text(json.dumps(g));self.assertIn('Dangling graph edge',validate(dst)['errors'])
 if __name__=='__main__': unittest.main()

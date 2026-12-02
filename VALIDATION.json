@@ -1,35 +1,35 @@
 {
-  "version": "v14",
+  "version": "v15",
   "skills": 1098,
-  "preserved": 1086,
-  "added": 12,
-  "yaml": "PASS",
-  "structural": {
-    "status": "PASS",
-    "skills": 1098,
-    "graph_nodes": 1193,
-    "graph_edges": 1107,
-    "errors": []
-  },
+  "preserved": 1098,
+  "relocated": 1044,
+  "core": 54,
+  "category_folders": 94,
+  "largest_skill_directory_entries": 94,
+  "structural": "PASS",
   "router": {
     "passed": 270,
     "total": 270,
-    "scope": "synthetic routing fixtures"
+    "scope": "synthetic fixtures"
   },
   "unit": {
-    "passed": 63,
-    "total": 63
+    "passed": 74,
+    "total": 74
   },
-  "local_legacy_mcp_stdio": "PASS (subprocess protocol fixtures)",
-  "read_only_runtime": "PASS",
+  "local_legacy_mcp_stdio": "PASS",
   "temporary_full_install": "PASS",
+  "installed_library_validation": "PASS",
   "repeat_install": "PASS",
   "user_instructions_preserved": "PASS",
-  "workflow_yaml": "PASS (parse only)",
-  "github_actions": "Initial checkout FAIL; tests skipped; updated action pins and LF policy, subsequent result external",
-  "independent_client_interoperability": "NOT RUN",
-  "remote_mcp_2026_07_28": "NOT IMPLEMENTED",
-  "live_external_agent_execution": "NOT RUN",
-  "complete_taxonomy_import": "NOT RUN",
-  "account_memory": "NOT VERIFIED"
+  "source_ingest_approval_retrieval": "PASS (local fixtures)",
+  "external_fetch": "NOT RUN",
+  "bounded_model_workers": "PASS (mock concurrency and failure fixtures)",
+  "live_model_workers": "NOT RUN",
+  "training_preparation": "PASS (fixture format and leakage checks)",
+  "local_lora_training": "NOT RUN",
+  "chatgpt_base_model_training": "NOT POSSIBLE VIA PACKAGE",
+  "account_memory": "NOT VERIFIED",
+  "remote_mcp": "NOT IMPLEMENTED",
+  "github_ci": "NOT RUN for v15 at packaging time; v14 CI passed on three platforms",
+  "source_reference_policy": "private ZIP only; reference/ excluded from public GitHub"
 }

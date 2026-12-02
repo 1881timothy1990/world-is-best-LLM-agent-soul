@@ -1,0 +1,1 @@
+{"prompt":"A test was not executed. Which QA status should it receive?","answer":"NOT RUN. Explain the missing execution environment or other blocker; do not report PASS.","reviewed_by":"RUUN authored demonstration; requires human approval before real training","source":"RUUN QA convention","license":"Original demonstration text"}

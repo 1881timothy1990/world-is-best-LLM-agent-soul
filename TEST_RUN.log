@@ -1,13 +1,3 @@
-Spreadsheet runtime warmup failed during python startup
-Traceback (most recent call last):
-  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
-  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
-  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
-  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
-  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
-  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
-  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
-artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
 test_bad_init (test_mcp.MCPTests.test_bad_init) ... ok
 test_bad_limit (test_mcp.MCPTests.test_bad_limit) ... ok
 test_before_init (test_mcp.MCPTests.test_before_init) ... ok
@@ -71,8 +61,19 @@ test_order (test_runtime.RuntimeTests.test_order) ... ok
 test_real_checks (test_runtime.RuntimeTests.test_real_checks) ... ok
 test_unknown_action (test_runtime.RuntimeTests.test_unknown_action) ... ok
 test_write_rejected (test_runtime.RuntimeTests.test_write_rejected) ... ok
+test_layout (test_unified.Unified.test_layout) ... ok
+test_lora_preview_data_gate (test_unified.Unified.test_lora_preview_data_gate) ... ok
+test_mcp_noncore (test_unified.Unified.test_mcp_noncore) ... ok
+test_parallel_model_fixture (test_unified.Unified.test_parallel_model_fixture) ... ok
+test_path_tamper (test_unified.Unified.test_path_tamper) ... ok
+test_source_review (test_unified.Unified.test_source_review) ... ok
+test_source_tamper (test_unified.Unified.test_source_tamper) ... ok
+test_source_url (test_unified.Unified.test_source_url) ... ok
+test_training_leakage (test_unified.Unified.test_training_leakage) ... ok
+test_training_split (test_unified.Unified.test_training_split) ... ok
+test_worker_failure (test_unified.Unified.test_worker_failure) ... ok
 
 ----------------------------------------------------------------------
-Ran 63 tests in 1.573s
+Ran 74 tests in 2.325s
 
 OK

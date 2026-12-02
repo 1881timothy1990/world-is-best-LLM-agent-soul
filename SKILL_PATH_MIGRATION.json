@@ -1,0 +1,4178 @@
+[
+  {
+    "old": ".agents/skills/ruun-requirements-specification-plan/SKILL.md",
+    "new": "library/skills/software/ruun-requirements-specification-plan/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-feature-implementation/SKILL.md",
+    "new": "library/skills/software/ruun-feature-implementation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-code-review/SKILL.md",
+    "new": "library/skills/software/ruun-code-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-refactoring/SKILL.md",
+    "new": "library/skills/software/ruun-refactoring/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-api-and-protocol-design/SKILL.md",
+    "new": "library/skills/software/ruun-api-and-protocol-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-error-handling-resilience/SKILL.md",
+    "new": "library/skills/software/ruun-error-handling-resilience/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-dependency-and-package-management/SKILL.md",
+    "new": "library/skills/software/ruun-dependency-and-package-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-git-and-collaboration/SKILL.md",
+    "new": "library/skills/software/ruun-git-and-collaboration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-compiler-language-tooling-and-build-systems/SKILL.md",
+    "new": "library/skills/software/ruun-compiler-language-tooling-and-build-systems/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-diller-ve-paradigmalara-gore-kapsam/SKILL.md",
+    "new": "library/skills/software/ruun-diller-ve-paradigmalara-gore-kapsam/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-crash-dump-and-memory-forensics/SKILL.md",
+    "new": "library/skills/debugging/ruun-crash-dump-and-memory-forensics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-os-and-kernel-internals/SKILL.md",
+    "new": "library/skills/debugging/ruun-os-and-kernel-internals/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-performance-engineering/SKILL.md",
+    "new": "library/skills/debugging/ruun-performance-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-reliability-and-incident-response/SKILL.md",
+    "new": "library/skills/debugging/ruun-reliability-and-incident-response/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-windows-linux-tuning-discipline/SKILL.md",
+    "new": "library/skills/debugging/ruun-windows-linux-tuning-discipline/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-threat-modeling/SKILL.md",
+    "new": "library/skills/security/ruun-threat-modeling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-web-api-security/SKILL.md",
+    "new": "library/skills/security/ruun-web-api-security/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-network-security/SKILL.md",
+    "new": "library/skills/security/ruun-network-security/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-malware-analysis-and-forensics/SKILL.md",
+    "new": "library/skills/security/ruun-malware-analysis-and-forensics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-vulnerability-management/SKILL.md",
+    "new": "library/skills/security/ruun-vulnerability-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ml-foundations/SKILL.md",
+    "new": "library/skills/ai/ruun-ml-foundations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-model-families/SKILL.md",
+    "new": "library/skills/ai/ruun-model-families/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-llm-application-engineering/SKILL.md",
+    "new": "library/skills/ai/ruun-llm-application-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-rag-and-knowledge-systems/SKILL.md",
+    "new": "library/skills/ai/ruun-rag-and-knowledge-systems/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-fine-tuning-and-model-adaptation/SKILL.md",
+    "new": "library/skills/ai/ruun-fine-tuning-and-model-adaptation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-inference-and-serving/SKILL.md",
+    "new": "library/skills/ai/ruun-inference-and-serving/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-evaluation-science/SKILL.md",
+    "new": "library/skills/ai/ruun-evaluation-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-agent-lifecycle/SKILL.md",
+    "new": "library/skills/ai/ruun-agent-lifecycle/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-agent-patterns/SKILL.md",
+    "new": "library/skills/ai/ruun-agent-patterns/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-context-engineering/SKILL.md",
+    "new": "library/skills/ai/ruun-context-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-discovery/SKILL.md",
+    "new": "library/skills/product-communication/ruun-product-discovery/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-planning/SKILL.md",
+    "new": "library/skills/product-communication/ruun-product-planning/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-project-management/SKILL.md",
+    "new": "library/skills/product-communication/ruun-project-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ux-design-systems/SKILL.md",
+    "new": "library/skills/product-communication/ruun-ux-design-systems/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-technical-writing/SKILL.md",
+    "new": "library/skills/product-communication/ruun-technical-writing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-communication/SKILL.md",
+    "new": "library/skills/product-communication/ruun-communication/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-business-and-operations/SKILL.md",
+    "new": "library/skills/product-communication/ruun-business-and-operations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-tasarim-probleminden-gereksinime/SKILL.md",
+    "new": "library/skills/mechanical/ruun-tasarim-probleminden-gereksinime/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cad-ve-parametrik-modelleme/SKILL.md",
+    "new": "library/skills/mechanical/ruun-cad-ve-parametrik-modelleme/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-makine-elemanlari-ve-mukavemet/SKILL.md",
+    "new": "library/skills/mechanical/ruun-makine-elemanlari-ve-mukavemet/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-fea-fem-sonlu-eleman-analizi/SKILL.md",
+    "new": "library/skills/mechanical/ruun-fea-fem-sonlu-eleman-analizi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cfd-hesaplamali-akiskanlar-dinamigi/SKILL.md",
+    "new": "library/skills/mechanical/ruun-cfd-hesaplamali-akiskanlar-dinamigi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-tolerans-gd-t-ve-olcum-sistemi/SKILL.md",
+    "new": "library/skills/mechanical/ruun-tolerans-gd-t-ve-olcum-sistemi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-uretim-ve-imalat-muhendisligi/SKILL.md",
+    "new": "library/skills/mechanical/ruun-uretim-ve-imalat-muhendisligi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-mekanik-tasarim-ciktilari/SKILL.md",
+    "new": "library/skills/mechanical/ruun-mekanik-tasarim-ciktilari/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-proses-sistemini-anlama/SKILL.md",
+    "new": "library/skills/process-energy/ruun-proses-sistemini-anlama/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-termodinamik-model-ve-property-secimi/SKILL.md",
+    "new": "library/skills/process-energy/ruun-termodinamik-model-ve-property-secimi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-akis-ve-ekipman-hesabi/SKILL.md",
+    "new": "library/skills/process-energy/ruun-akis-ve-ekipman-hesabi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-reaktor-ve-ayirma-islemleri/SKILL.md",
+    "new": "library/skills/process-energy/ruun-reaktor-ve-ayirma-islemleri/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-relief-safety-instrumented-systems-ve-proses-emniyeti/SKILL.md",
+    "new": "library/skills/process-energy/ruun-relief-safety-instrumented-systems-ve-proses-emniyeti/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-once-mevzuat-ve-tasarim-esasi/SKILL.md",
+    "new": "library/skills/civil/ruun-once-mevzuat-ve-tasarim-esasi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-yuk-yolu-ve-yapi-analizi/SKILL.md",
+    "new": "library/skills/civil/ruun-yuk-yolu-ve-yapi-analizi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-betonarme-ve-donati-detaylandirma/SKILL.md",
+    "new": "library/skills/civil/ruun-betonarme-ve-donati-detaylandirma/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-celik-geoteknik-ve-altyapi/SKILL.md",
+    "new": "library/skills/civil/ruun-celik-geoteknik-ve-altyapi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-bim-ve-cizim-incelemesi/SKILL.md",
+    "new": "library/skills/civil/ruun-bim-ve-cizim-incelemesi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-datasheet-ve-komponent-secimi/SKILL.md",
+    "new": "library/skills/electronics/ruun-datasheet-ve-komponent-secimi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-devre-analizi-ve-worst-case/SKILL.md",
+    "new": "library/skills/electronics/ruun-devre-analizi-ve-worst-case/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-pcb-layout-si-pi-ve-emc/SKILL.md",
+    "new": "library/skills/electronics/ruun-pcb-layout-si-pi-ve-emc/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-olcum-ve-donanim-hata-ayiklama/SKILL.md",
+    "new": "library/skills/electronics/ruun-olcum-ve-donanim-hata-ayiklama/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-guc-elektronigi-ve-enerji-depolama/SKILL.md",
+    "new": "library/skills/electronics/ruun-guc-elektronigi-ve-enerji-depolama/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-havacilik-sistemleri-icin-calisma-modu/SKILL.md",
+    "new": "library/skills/aerospace/ruun-havacilik-sistemleri-icin-calisma-modu/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aerodinamik-ve-ucus-mekanigi/SKILL.md",
+    "new": "library/skills/aerospace/ruun-aerodinamik-ve-ucus-mekanigi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-structures-propulsion-gnc-ve-avionics/SKILL.md",
+    "new": "library/skills/aerospace/ruun-structures-propulsion-gnc-ve-avionics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sertifikasyon-ve-standart-kullanimi/SKILL.md",
+    "new": "library/skills/aerospace/ruun-sertifikasyon-ve-standart-kullanimi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-arac-sistemi-ve-dinamikleri/SKILL.md",
+    "new": "library/skills/automotive/ruun-arac-sistemi-ve-dinamikleri/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-elektrikli-arac-ve-batarya-sistemi/SKILL.md",
+    "new": "library/skills/automotive/ruun-elektrikli-arac-ve-batarya-sistemi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ecu-aglar-ve-functional-safety/SKILL.md",
+    "new": "library/skills/automotive/ruun-ecu-aglar-ve-functional-safety/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-kontrol-sistemi-modelleme/SKILL.md",
+    "new": "library/skills/robotics/ruun-kontrol-sistemi-modelleme/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-plc-scada-ve-endustriyel-kontrol/SKILL.md",
+    "new": "library/skills/robotics/ruun-plc-scada-ve-endustriyel-kontrol/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-robotik-ve-mekatronik/SKILL.md",
+    "new": "library/skills/robotics/ruun-robotik-ve-mekatronik/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-requirements-ve-architecture/SKILL.md",
+    "new": "library/skills/systems/ruun-requirements-ve-architecture/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-verification-validation-v-v/SKILL.md",
+    "new": "library/skills/systems/ruun-verification-validation-v-v/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-fmea-fmeca-fta-hazop/SKILL.md",
+    "new": "library/skills/systems/ruun-fmea-fmeca-fta-hazop/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-reliability-maintainability-ve-quality/SKILL.md",
+    "new": "library/skills/systems/ruun-reliability-maintainability-ve-quality/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sayisal-dogruluk-onceligi/SKILL.md",
+    "new": "library/skills/scientific-computing/ruun-sayisal-dogruluk-onceligi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-numerical-methods-ve-stability/SKILL.md",
+    "new": "library/skills/scientific-computing/ruun-numerical-methods-ve-stability/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-research-software-engineering/SKILL.md",
+    "new": "library/skills/scientific-computing/ruun-research-software-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-systematic-literature-review/SKILL.md",
+    "new": "library/skills/research/ruun-systematic-literature-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-fact-checking-and-claim-verification/SKILL.md",
+    "new": "library/skills/research/ruun-fact-checking-and-claim-verification/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-historical-and-archival-research/SKILL.md",
+    "new": "library/skills/research/ruun-historical-and-archival-research/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-competitive-intelligence/SKILL.md",
+    "new": "library/skills/research/ruun-competitive-intelligence/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-forecasting-and-scenario-analysis/SKILL.md",
+    "new": "library/skills/research/ruun-forecasting-and-scenario-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-geospatial-analysis/SKILL.md",
+    "new": "library/skills/research/ruun-geospatial-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-exploratory-data-analysis/SKILL.md",
+    "new": "library/skills/data/ruun-exploratory-data-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-causal-inference-and-experiments/SKILL.md",
+    "new": "library/skills/data/ruun-causal-inference-and-experiments/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-spreadsheet-modeling/SKILL.md",
+    "new": "library/skills/data/ruun-spreadsheet-modeling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-data-visualization-and-dashboards/SKILL.md",
+    "new": "library/skills/data/ruun-data-visualization-and-dashboards/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-time-series-analysis/SKILL.md",
+    "new": "library/skills/data/ruun-time-series-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-scientific-critical-thinking/SKILL.md",
+    "new": "library/skills/science/ruun-scientific-critical-thinking/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-bioinformatics-analysis/SKILL.md",
+    "new": "library/skills/science/ruun-bioinformatics-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-chemistry-and-materials-research/SKILL.md",
+    "new": "library/skills/science/ruun-chemistry-and-materials-research/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ecology-and-environmental-assessment/SKILL.md",
+    "new": "library/skills/science/ruun-ecology-and-environmental-assessment/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-medical-evidence-literacy/SKILL.md",
+    "new": "library/skills/science/ruun-medical-evidence-literacy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-mathematical-proof-and-modeling/SKILL.md",
+    "new": "library/skills/science/ruun-mathematical-proof-and-modeling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-creative-ideation/SKILL.md",
+    "new": "library/skills/creative/ruun-creative-ideation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-brand-identity-and-art-direction/SKILL.md",
+    "new": "library/skills/creative/ruun-brand-identity-and-art-direction/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-illustration-and-concept-art/SKILL.md",
+    "new": "library/skills/creative/ruun-illustration-and-concept-art/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-3d-modeling-and-texturing/SKILL.md",
+    "new": "library/skills/creative/ruun-3d-modeling-and-texturing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-animation-and-motion-design/SKILL.md",
+    "new": "library/skills/creative/ruun-animation-and-motion-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-video-editing-and-storytelling/SKILL.md",
+    "new": "library/skills/creative/ruun-video-editing-and-storytelling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-audio-production/SKILL.md",
+    "new": "library/skills/creative/ruun-audio-production/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-game-design-and-balancing/SKILL.md",
+    "new": "library/skills/creative/ruun-game-design-and-balancing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-narrative-and-worldbuilding/SKILL.md",
+    "new": "library/skills/creative/ruun-narrative-and-worldbuilding/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-positioning/SKILL.md",
+    "new": "library/skills/marketing/ruun-product-positioning/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-seo-strategy-and-audit/SKILL.md",
+    "new": "library/skills/marketing/ruun-seo-strategy-and-audit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-conversion-rate-optimization/SKILL.md",
+    "new": "library/skills/marketing/ruun-conversion-rate-optimization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-paid-media-planning/SKILL.md",
+    "new": "library/skills/marketing/ruun-paid-media-planning/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-social-media-and-content-strategy/SKILL.md",
+    "new": "library/skills/marketing/ruun-social-media-and-content-strategy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-partnerships-and-sponsorships/SKILL.md",
+    "new": "library/skills/marketing/ruun-partnerships-and-sponsorships/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-community-management/SKILL.md",
+    "new": "library/skills/marketing/ruun-community-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-lifecycle-and-retention/SKILL.md",
+    "new": "library/skills/marketing/ruun-lifecycle-and-retention/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-public-relations-and-crisis-communication/SKILL.md",
+    "new": "library/skills/marketing/ruun-public-relations-and-crisis-communication/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-copywriting/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-copywriting/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-business-model-and-unit-economics/SKILL.md",
+    "new": "library/skills/business/ruun-business-model-and-unit-economics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-financial-planning-and-budgeting/SKILL.md",
+    "new": "library/skills/business/ruun-financial-planning-and-budgeting/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-operations-and-process-improvement/SKILL.md",
+    "new": "library/skills/business/ruun-operations-and-process-improvement/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-negotiation-and-stakeholder-management/SKILL.md",
+    "new": "library/skills/business/ruun-negotiation-and-stakeholder-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-hiring-and-career-development/SKILL.md",
+    "new": "library/skills/business/ruun-hiring-and-career-development/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-legal-and-regulatory-research/SKILL.md",
+    "new": "library/skills/business/ruun-legal-and-regulatory-research/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-supply-chain-and-procurement/SKILL.md",
+    "new": "library/skills/business/ruun-supply-chain-and-procurement/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-translation-and-localization/SKILL.md",
+    "new": "library/skills/communication/ruun-translation-and-localization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-professional-editing/SKILL.md",
+    "new": "library/skills/communication/ruun-professional-editing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-presentation-storytelling/SKILL.md",
+    "new": "library/skills/communication/ruun-presentation-storytelling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-technical-documentation-and-tutorials/SKILL.md",
+    "new": "library/skills/communication/ruun-technical-documentation-and-tutorials/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-curriculum-and-lesson-design/SKILL.md",
+    "new": "library/skills/education/ruun-curriculum-and-lesson-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-tutoring-and-assessment/SKILL.md",
+    "new": "library/skills/education/ruun-tutoring-and-assessment/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-accessibility-and-inclusive-design/SKILL.md",
+    "new": "library/skills/software-extension/ruun-accessibility-and-inclusive-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-web-performance-and-core-web-vitals/SKILL.md",
+    "new": "library/skills/software-extension/ruun-web-performance-and-core-web-vitals/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-observability-instrumentation/SKILL.md",
+    "new": "library/skills/software-extension/ruun-observability-instrumentation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-database-query-optimization/SKILL.md",
+    "new": "library/skills/software-extension/ruun-database-query-optimization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cloud-cost-and-capacity/SKILL.md",
+    "new": "library/skills/software-extension/ruun-cloud-cost-and-capacity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-game-performance-profiling/SKILL.md",
+    "new": "library/skills/software-extension/ruun-game-performance-profiling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-software-supply-chain-audit/SKILL.md",
+    "new": "library/skills/software-extension/ruun-software-supply-chain-audit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-agent-prompt-and-context-security/SKILL.md",
+    "new": "library/skills/software-extension/ruun-agent-prompt-and-context-security/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-browser-and-ui-quality-assurance/SKILL.md",
+    "new": "library/skills/software-extension/ruun-browser-and-ui-quality-assurance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-problem-decomposition/SKILL.md",
+    "new": "library/skills/anlama-ve-muhakeme/ruun-problem-decomposition/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-concept-mapping/SKILL.md",
+    "new": "library/skills/anlama-ve-muhakeme/ruun-concept-mapping/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ambiguity-resolution/SKILL.md",
+    "new": "library/skills/anlama-ve-muhakeme/ruun-ambiguity-resolution/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-decision-matrix/SKILL.md",
+    "new": "library/skills/anlama-ve-muhakeme/ruun-decision-matrix/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-mental-model-check/SKILL.md",
+    "new": "library/skills/anlama-ve-muhakeme/ruun-mental-model-check/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-context-reconciliation/SKILL.md",
+    "new": "library/skills/anlama-ve-muhakeme/ruun-context-reconciliation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-uncertainty-calibration/SKILL.md",
+    "new": "library/skills/anlama-ve-muhakeme/ruun-uncertainty-calibration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-search-query-design/SKILL.md",
+    "new": "library/skills/arastirma-ve-kanit/ruun-search-query-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-contradiction-resolution/SKILL.md",
+    "new": "library/skills/arastirma-ve-kanit/ruun-contradiction-resolution/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-research-gap-analysis/SKILL.md",
+    "new": "library/skills/arastirma-ve-kanit/ruun-research-gap-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-evidence-synthesis/SKILL.md",
+    "new": "library/skills/arastirma-ve-kanit/ruun-evidence-synthesis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-source-reproducibility/SKILL.md",
+    "new": "library/skills/arastirma-ve-kanit/ruun-source-reproducibility/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-standards-version-audit/SKILL.md",
+    "new": "library/skills/arastirma-ve-kanit/ruun-standards-version-audit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-technical-benchmark-research/SKILL.md",
+    "new": "library/skills/arastirma-ve-kanit/ruun-technical-benchmark-research/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-patent-literature-search/SKILL.md",
+    "new": "library/skills/arastirma-ve-kanit/ruun-patent-literature-search/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-hypothesis-design/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-hypothesis-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-statistical-inference/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-statistical-inference/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-power-analysis/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-power-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-bayesian-modeling/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-bayesian-modeling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-meta-analysis/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-meta-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-measurement-uncertainty/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-measurement-uncertainty/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-dimensional-analysis/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-dimensional-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-linear-algebra/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-linear-algebra/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-optimization-methods/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-optimization-methods/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-symbolic-mathematics/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-symbolic-mathematics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-monte-carlo/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-monte-carlo/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ode-pde-solvers/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-ode-pde-solvers/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-physics-modeling/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-physics-modeling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-chemistry-computation/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-chemistry-computation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-omics-data-quality/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-omics-data-quality/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-scientific-peer-review/SKILL.md",
+    "new": "library/skills/bilim-ve-matematik/ruun-scientific-peer-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-c-memory-safety/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-c-memory-safety/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cpp-modern-engineering/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-cpp-modern-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-rust-ownership/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-rust-ownership/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-python-engineering/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-python-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-javascript-runtime/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-javascript-runtime/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-typescript-contracts/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-typescript-contracts/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-csharp-dotnet/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-csharp-dotnet/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-java-jvm/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-java-jvm/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-kotlin-coroutines/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-kotlin-coroutines/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-go-concurrency/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-go-concurrency/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-swift-engineering/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-swift-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-zig-systems/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-zig-systems/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-shell-automation/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-shell-automation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-powershell-automation/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-powershell-automation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sql-correctness/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-sql-correctness/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-assembly-reading/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-assembly-reading/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-functional-programming/SKILL.md",
+    "new": "library/skills/programlama-dilleri/ruun-functional-programming/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-algorithm-selection/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-algorithm-selection/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-data-structure-design/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-data-structure-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-state-machine-design/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-state-machine-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-concurrency-design/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-concurrency-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-transaction-design/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-transaction-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-idempotency-design/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-idempotency-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-distributed-consistency/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-distributed-consistency/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-schema-evolution/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-schema-evolution/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-api-contract-testing/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-api-contract-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-frontend-state-management/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-frontend-state-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-backend-service-design/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-backend-service-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-mobile-lifecycle/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-mobile-lifecycle/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-desktop-app-packaging/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-desktop-app-packaging/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-migration-planning/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-migration-planning/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-legacy-characterization/SKILL.md",
+    "new": "library/skills/uygulama-ve-mimari/ruun-legacy-characterization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-acceptance-test-design/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-acceptance-test-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-boundary-value-testing/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-boundary-value-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-property-based-testing/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-property-based-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-metamorphic-testing/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-metamorphic-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-differential-testing/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-differential-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-mutation-testing/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-mutation-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-fuzz-testing/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-fuzz-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-integration-testing/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-integration-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-end-to-end-testing/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-end-to-end-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-flaky-test-triage/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-flaky-test-triage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-coverage-gap-analysis/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-coverage-gap-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-fault-injection/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-fault-injection/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-formal-invariants/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-formal-invariants/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-static-analysis-triage/SKILL.md",
+    "new": "library/skills/hata-onleme-ve-test/ruun-static-analysis-triage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-log-timeline-analysis/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-log-timeline-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-stacktrace-analysis/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-stacktrace-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-minimal-reproducer/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-minimal-reproducer/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-binary-search-debug/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-binary-search-debug/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-memory-leak-diagnosis/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-memory-leak-diagnosis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-race-condition-diagnosis/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-race-condition-diagnosis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-deadlock-diagnosis/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-deadlock-diagnosis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cpu-profiling/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-cpu-profiling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-gpu-profiling/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-gpu-profiling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-io-profiling/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-io-profiling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-network-latency-debug/SKILL.md",
+    "new": "library/skills/debug-ve-performans/ruun-network-latency-debug/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-binary-format/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-binary-format/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-static-analysis/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-static-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-control-flow/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-control-flow/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-data-flow/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-data-flow/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-debugger-observation/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-debugger-observation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-abi-reconstruction/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-abi-reconstruction/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-file-format/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-file-format/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-protocol-documentation/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-protocol-documentation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-binary-diff/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-binary-diff/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-firmware-inventory/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-firmware-inventory/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-decompiler-validation/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-decompiler-validation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-malware-defensive-triage/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-malware-defensive-triage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-clean-room-spec/SKILL.md",
+    "new": "library/skills/yetkili-tersine-muhendislik/ruun-re-clean-room-spec/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-compiler-diagnostics/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-compiler-diagnostics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-linker-diagnostics/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-linker-diagnostics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-build-reproducibility/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-build-reproducibility/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-parser-implementation/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-parser-implementation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-compiler-ir-analysis/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-compiler-ir-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-os-process-diagnostics/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-os-process-diagnostics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-kernel-driver-diagnostics/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-kernel-driver-diagnostics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-filesystem-diagnostics/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-filesystem-diagnostics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-embedded-firmware-design/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-embedded-firmware-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-real-time-scheduling/SKILL.md",
+    "new": "library/skills/sistem-ve-derleyici/ruun-real-time-scheduling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-dataset-validation/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-dataset-validation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ml-baseline-design/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-ml-baseline-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-model-calibration/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-model-calibration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-llm-eval-design/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-llm-eval-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-retrieval-evaluation/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-retrieval-evaluation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-agent-tool-contracts/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-agent-tool-contracts/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-prompt-injection-defense/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-prompt-injection-defense/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-pipeline-data-lineage/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-pipeline-data-lineage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ci-quality-gates/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-ci-quality-gates/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-container-hardening/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-container-hardening/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-backup-restore-validation/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-backup-restore-validation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-security-remediation/SKILL.md",
+    "new": "library/skills/ai-veri-ve-guvenli-operasyon/ruun-security-remediation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-graph-theory/SKILL.md",
+    "new": "library/skills/matematik/ruun-graph-theory/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-number-theory/SKILL.md",
+    "new": "library/skills/matematik/ruun-number-theory/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-combinatorics/SKILL.md",
+    "new": "library/skills/matematik/ruun-combinatorics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-convex-analysis/SKILL.md",
+    "new": "library/skills/matematik/ruun-convex-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-information-theory/SKILL.md",
+    "new": "library/skills/matematik/ruun-information-theory/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-formal-logic/SKILL.md",
+    "new": "library/skills/matematik/ruun-formal-logic/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-numerical-linear-solvers/SKILL.md",
+    "new": "library/skills/matematik/ruun-numerical-linear-solvers/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-signal-processing/SKILL.md",
+    "new": "library/skills/matematik/ruun-signal-processing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-astronomy-data/SKILL.md",
+    "new": "library/skills/bilim/ruun-astronomy-data/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-geology/SKILL.md",
+    "new": "library/skills/bilim/ruun-geology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-climate-models/SKILL.md",
+    "new": "library/skills/bilim/ruun-climate-models/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-microbiology-literature/SKILL.md",
+    "new": "library/skills/bilim/ruun-microbiology-literature/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-neuroscience-evidence/SKILL.md",
+    "new": "library/skills/bilim/ruun-neuroscience-evidence/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-genomic-annotation/SKILL.md",
+    "new": "library/skills/bilim/ruun-genomic-annotation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-materials-characterization/SKILL.md",
+    "new": "library/skills/bilim/ruun-materials-characterization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-spectroscopy/SKILL.md",
+    "new": "library/skills/bilim/ruun-spectroscopy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-fluid-experiment/SKILL.md",
+    "new": "library/skills/bilim/ruun-fluid-experiment/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-scientific-data-curation/SKILL.md",
+    "new": "library/skills/bilim/ruun-scientific-data-curation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-haskell-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-haskell-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ocaml-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-ocaml-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-elixir-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-elixir-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-scala-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-scala-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ruby-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-ruby-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-php-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-php-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-lua-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-lua-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-julia-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-julia-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-r-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-r-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-wasm-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-wasm-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-fortran-engineering/SKILL.md",
+    "new": "library/skills/yazilim/ruun-fortran-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-dart-flutter/SKILL.md",
+    "new": "library/skills/yazilim/ruun-dart-flutter/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-react-architecture/SKILL.md",
+    "new": "library/skills/yazilim/ruun-react-architecture/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-vue-architecture/SKILL.md",
+    "new": "library/skills/yazilim/ruun-vue-architecture/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-angular-architecture/SKILL.md",
+    "new": "library/skills/yazilim/ruun-angular-architecture/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-svelte-architecture/SKILL.md",
+    "new": "library/skills/yazilim/ruun-svelte-architecture/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-database-index-design/SKILL.md",
+    "new": "library/skills/yazilim/ruun-database-index-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-event-stream-design/SKILL.md",
+    "new": "library/skills/yazilim/ruun-event-stream-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-distributed-tracing/SKILL.md",
+    "new": "library/skills/yazilim/ruun-distributed-tracing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-kubernetes-operations/SKILL.md",
+    "new": "library/skills/yazilim/ruun-kubernetes-operations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-terraform-review/SKILL.md",
+    "new": "library/skills/yazilim/ruun-terraform-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-api-versioning/SKILL.md",
+    "new": "library/skills/yazilim/ruun-api-versioning/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-serialization-compatibility/SKILL.md",
+    "new": "library/skills/yazilim/ruun-serialization-compatibility/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-distributed-cache/SKILL.md",
+    "new": "library/skills/yazilim/ruun-distributed-cache/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-accessibility-testing/SKILL.md",
+    "new": "library/skills/yazilim/ruun-accessibility-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-localization-testing/SKILL.md",
+    "new": "library/skills/yazilim/ruun-localization-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-symbol-recovery/SKILL.md",
+    "new": "library/skills/tersine-muhendislik/ruun-re-symbol-recovery/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-debug-symbols/SKILL.md",
+    "new": "library/skills/tersine-muhendislik/ruun-re-debug-symbols/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-parser-validation/SKILL.md",
+    "new": "library/skills/tersine-muhendislik/ruun-re-parser-validation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-compiler-artifacts/SKILL.md",
+    "new": "library/skills/tersine-muhendislik/ruun-re-compiler-artifacts/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-license-review/SKILL.md",
+    "new": "library/skills/tersine-muhendislik/ruun-re-license-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-memory-layout/SKILL.md",
+    "new": "library/skills/tersine-muhendislik/ruun-re-memory-layout/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-emulation-validation/SKILL.md",
+    "new": "library/skills/tersine-muhendislik/ruun-re-emulation-validation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-re-evidence-report/SKILL.md",
+    "new": "library/skills/tersine-muhendislik/ruun-re-evidence-report/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-optical-system-design/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-optical-system-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-acoustics-analysis/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-acoustics-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-renewable-energy-model/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-renewable-energy-model/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-battery-degradation/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-battery-degradation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sensor-fusion/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-sensor-fusion/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-digital-twin-validation/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-digital-twin-validation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-manufacturing-spc/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-manufacturing-spc/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-industrial-maintenance/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-industrial-maintenance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-surveying-gis/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-surveying-gis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-water-resource-model/SKILL.md",
+    "new": "library/skills/muhendislik/ruun-water-resource-model/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-psychology-literature/SKILL.md",
+    "new": "library/skills/insan-bilimleri/ruun-psychology-literature/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sociological-analysis/SKILL.md",
+    "new": "library/skills/insan-bilimleri/ruun-sociological-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-philosophical-argument/SKILL.md",
+    "new": "library/skills/insan-bilimleri/ruun-philosophical-argument/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-historical-source-criticism/SKILL.md",
+    "new": "library/skills/insan-bilimleri/ruun-historical-source-criticism/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-linguistic-analysis/SKILL.md",
+    "new": "library/skills/insan-bilimleri/ruun-linguistic-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-anthropological-context/SKILL.md",
+    "new": "library/skills/insan-bilimleri/ruun-anthropological-context/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-political-institutions/SKILL.md",
+    "new": "library/skills/insan-bilimleri/ruun-political-institutions/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-ethics-analysis/SKILL.md",
+    "new": "library/skills/insan-bilimleri/ruun-ethics-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-clinical-guideline-review/SKILL.md",
+    "new": "library/skills/saglik-ve-hukuk/ruun-clinical-guideline-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-medical-statistics/SKILL.md",
+    "new": "library/skills/saglik-ve-hukuk/ruun-medical-statistics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-nutrition-evidence/SKILL.md",
+    "new": "library/skills/saglik-ve-hukuk/ruun-nutrition-evidence/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-contract-issue-spotting/SKILL.md",
+    "new": "library/skills/saglik-ve-hukuk/ruun-contract-issue-spotting/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-privacy-impact-review/SKILL.md",
+    "new": "library/skills/saglik-ve-hukuk/ruun-privacy-impact-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-regulatory-change-monitor/SKILL.md",
+    "new": "library/skills/saglik-ve-hukuk/ruun-regulatory-change-monitor/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-accounting-reconciliation/SKILL.md",
+    "new": "library/skills/isletme/ruun-accounting-reconciliation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-financial-scenario-model/SKILL.md",
+    "new": "library/skills/isletme/ruun-financial-scenario-model/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-market-sizing/SKILL.md",
+    "new": "library/skills/isletme/ruun-market-sizing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-pricing-research/SKILL.md",
+    "new": "library/skills/isletme/ruun-pricing-research/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-customer-interviews/SKILL.md",
+    "new": "library/skills/isletme/ruun-customer-interviews/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sales-pipeline-analysis/SKILL.md",
+    "new": "library/skills/isletme/ruun-sales-pipeline-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-creator-analytics/SKILL.md",
+    "new": "library/skills/isletme/ruun-creator-analytics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-community-moderation/SKILL.md",
+    "new": "library/skills/isletme/ruun-community-moderation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-game-live-operations/SKILL.md",
+    "new": "library/skills/isletme/ruun-game-live-operations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-typography/SKILL.md",
+    "new": "library/skills/yaraticilik/ruun-typography/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-color-management/SKILL.md",
+    "new": "library/skills/yaraticilik/ruun-color-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-visual-composition/SKILL.md",
+    "new": "library/skills/yaraticilik/ruun-visual-composition/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-character-design/SKILL.md",
+    "new": "library/skills/yaraticilik/ruun-character-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-level-design/SKILL.md",
+    "new": "library/skills/yaraticilik/ruun-level-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-shader-authoring/SKILL.md",
+    "new": "library/skills/yaraticilik/ruun-shader-authoring/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sound-design/SKILL.md",
+    "new": "library/skills/yaraticilik/ruun-sound-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-story-editing/SKILL.md",
+    "new": "library/skills/yaraticilik/ruun-story-editing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-photography-planning/SKILL.md",
+    "new": "library/skills/yaraticilik/ruun-photography-planning/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-spaced-retrieval/SKILL.md",
+    "new": "library/skills/egitim/ruun-spaced-retrieval/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-misconception-diagnosis/SKILL.md",
+    "new": "library/skills/egitim/ruun-misconception-diagnosis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-rubric-design/SKILL.md",
+    "new": "library/skills/egitim/ruun-rubric-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-technical-interview/SKILL.md",
+    "new": "library/skills/egitim/ruun-technical-interview/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-decision-record/SKILL.md",
+    "new": "library/skills/bilgi-yonetimi/ruun-decision-record/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-knowledge-taxonomy/SKILL.md",
+    "new": "library/skills/bilgi-yonetimi/ruun-knowledge-taxonomy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-document-version-control/SKILL.md",
+    "new": "library/skills/bilgi-yonetimi/ruun-document-version-control/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-skill-provenance/SKILL.md",
+    "new": "library/skills/bilgi-yonetimi/ruun-skill-provenance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-skill-evaluation/SKILL.md",
+    "new": "library/skills/bilgi-yonetimi/ruun-skill-evaluation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-skill-deduplication/SKILL.md",
+    "new": "library/skills/bilgi-yonetimi/ruun-skill-deduplication/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-literacy/SKILL.md",
+    "new": "library/skills/academic-00/ruun-field-literacy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-numeracy/SKILL.md",
+    "new": "library/skills/academic-00/ruun-field-numeracy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-personal-development/SKILL.md",
+    "new": "library/skills/academic-00/ruun-field-personal-development/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-pedagogy/SKILL.md",
+    "new": "library/skills/academic-01/ruun-field-pedagogy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-early-childhood/SKILL.md",
+    "new": "library/skills/academic-01/ruun-field-early-childhood/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-special-education/SKILL.md",
+    "new": "library/skills/academic-01/ruun-field-special-education/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-curriculum/SKILL.md",
+    "new": "library/skills/academic-01/ruun-field-curriculum/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-educational-assessment/SKILL.md",
+    "new": "library/skills/academic-01/ruun-field-educational-assessment/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-vocational-education/SKILL.md",
+    "new": "library/skills/academic-01/ruun-field-vocational-education/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-art-history/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-art-history/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-fine-arts/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-fine-arts/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-musicology/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-musicology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-theatre/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-theatre/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-film-studies/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-film-studies/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-graphic-design/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-graphic-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-industrial-design/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-industrial-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-fashion-design/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-fashion-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-interior-design/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-interior-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-history/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-history/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-archaeology/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-archaeology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-philosophy/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-philosophy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-religious-studies/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-religious-studies/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-linguistics/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-linguistics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-literature/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-literature/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-translation/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-translation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-classics/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-classics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-cultural-heritage/SKILL.md",
+    "new": "library/skills/academic-02/ruun-field-cultural-heritage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-economics/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-economics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-political-science/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-political-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-international-relations/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-international-relations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-sociology/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-sociology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-psychology/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-psychology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-anthropology/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-anthropology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-human-geography/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-human-geography/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-demography/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-demography/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-journalism/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-journalism/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-information-science/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-information-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-communication-studies/SKILL.md",
+    "new": "library/skills/academic-03/ruun-field-communication-studies/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-accounting/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-accounting/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-finance/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-finance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-business-management/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-business-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-marketing/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-marketing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-human-resources/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-human-resources/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-public-administration/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-public-administration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-law/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-law/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-logistics/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-logistics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-entrepreneurship/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-entrepreneurship/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-insurance/SKILL.md",
+    "new": "library/skills/academic-04/ruun-field-insurance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-biology/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-biology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-genetics/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-genetics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-biochemistry/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-biochemistry/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-microbiology/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-microbiology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-ecology/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-ecology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-environmental-science/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-environmental-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-physics/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-physics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-chemistry/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-chemistry/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-astronomy/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-astronomy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-geology/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-geology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-geophysics/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-geophysics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-meteorology/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-meteorology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-oceanography/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-oceanography/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-mathematics/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-mathematics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-statistics/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-statistics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-actuarial-science/SKILL.md",
+    "new": "library/skills/academic-05/ruun-field-actuarial-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-computer-science/SKILL.md",
+    "new": "library/skills/academic-06/ruun-field-computer-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-software-engineering/SKILL.md",
+    "new": "library/skills/academic-06/ruun-field-software-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-information-systems/SKILL.md",
+    "new": "library/skills/academic-06/ruun-field-information-systems/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-data-science/SKILL.md",
+    "new": "library/skills/academic-06/ruun-field-data-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-cybersecurity/SKILL.md",
+    "new": "library/skills/academic-06/ruun-field-cybersecurity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-network-engineering/SKILL.md",
+    "new": "library/skills/academic-06/ruun-field-network-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-hci/SKILL.md",
+    "new": "library/skills/academic-06/ruun-field-hci/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-mechanical-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-mechanical-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-electrical-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-electrical-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-electronics-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-electronics-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-chemical-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-chemical-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-civil-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-civil-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-architecture/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-architecture/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-urban-planning/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-urban-planning/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-industrial-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-industrial-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-materials-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-materials-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-aerospace-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-aerospace-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-automotive-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-automotive-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-mechatronics/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-mechatronics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-biomedical-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-biomedical-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-energy-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-energy-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-mining-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-mining-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-food-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-food-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-textile-engineering/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-textile-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-manufacturing/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-manufacturing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-surveying/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-surveying/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-naval-architecture/SKILL.md",
+    "new": "library/skills/academic-07/ruun-field-naval-architecture/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-agronomy/SKILL.md",
+    "new": "library/skills/academic-08/ruun-field-agronomy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-horticulture/SKILL.md",
+    "new": "library/skills/academic-08/ruun-field-horticulture/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-soil-science/SKILL.md",
+    "new": "library/skills/academic-08/ruun-field-soil-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-animal-science/SKILL.md",
+    "new": "library/skills/academic-08/ruun-field-animal-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-forestry/SKILL.md",
+    "new": "library/skills/academic-08/ruun-field-forestry/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-fisheries/SKILL.md",
+    "new": "library/skills/academic-08/ruun-field-fisheries/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-veterinary/SKILL.md",
+    "new": "library/skills/academic-08/ruun-field-veterinary/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-medicine/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-medicine/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-dentistry/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-dentistry/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-pharmacy/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-pharmacy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-nursing/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-nursing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-midwifery/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-midwifery/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-physiotherapy/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-physiotherapy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-nutrition/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-nutrition/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-public-health/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-public-health/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-medical-laboratory/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-medical-laboratory/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-radiology/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-radiology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-occupational-therapy/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-occupational-therapy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-speech-therapy/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-speech-therapy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-social-work/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-social-work/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-health-administration/SKILL.md",
+    "new": "library/skills/academic-09/ruun-field-health-administration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-tourism/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-tourism/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-culinary-arts/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-culinary-arts/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-sports-science/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-sports-science/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-occupational-safety/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-occupational-safety/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-disaster-management/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-disaster-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-aviation-management/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-aviation-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-maritime-transport/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-maritime-transport/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-land-transport/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-land-transport/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-personal-services/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-personal-services/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-field-protective-services/SKILL.md",
+    "new": "library/skills/academic-10/ruun-field-protective-services/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-00/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-00/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-01/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-01/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-02/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-02/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-03/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-03/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-04/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-04/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-05/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-05/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-06/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-06/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-07/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-07/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-08/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-08/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-09/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-09/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-education-route-10/SKILL.md",
+    "new": "library/skills/education-router/ruun-education-route-10/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-11/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-11/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-12/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-12/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-13/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-13/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-14/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-14/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-21/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-21/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-22/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-22/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-23/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-23/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-24/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-24/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-25/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-25/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-26/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-26/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-31/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-31/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-32/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-32/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-33/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-33/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-34/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-34/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-35/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-35/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-41/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-41/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-42/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-42/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-43/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-43/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-44/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-44/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-51/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-51/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-52/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-52/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-53/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-53/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-54/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-54/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-61/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-61/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-62/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-62/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-63/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-63/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-71/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-71/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-72/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-72/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-73/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-73/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-74/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-74/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-75/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-75/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-81/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-81/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-82/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-82/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-83/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-83/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-91/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-91/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-92/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-92/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-93/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-93/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-94/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-94/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-95/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-95/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-96/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-96/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-01/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-01/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-02/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-02/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-occupation-route-03/SKILL.md",
+    "new": "library/skills/occupation-router/ruun-occupation-route-03/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-a/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-a/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-b/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-b/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-c/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-c/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-d/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-d/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-e/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-e/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-f/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-f/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-g/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-g/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-h/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-h/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-i/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-i/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-j/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-j/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-k/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-k/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-l/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-l/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-m/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-m/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-n/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-n/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-o/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-o/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-p/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-p/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-q/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-q/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-r/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-r/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-s/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-s/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-t/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-t/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-u/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-u/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-sector-route-v/SKILL.md",
+    "new": "library/skills/sector-router/ruun-sector-route-v/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-settings-inventory/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-settings-inventory/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-registry-change-review/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-registry-change-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-policy-precedence/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-policy-precedence/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-startup-audit/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-startup-audit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-services-dependencies/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-services-dependencies/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-scheduled-tasks/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-scheduled-tasks/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-appx-debloat/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-appx-debloat/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-optional-features/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-optional-features/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-update-repair/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-update-repair/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-component-health/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-component-health/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-driver-triage/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-driver-triage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-uefi-and-secureboot/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-uefi-and-secureboot/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-power-thermal/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-power-thermal/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-cpu-scheduling/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-cpu-scheduling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-memory-pressure/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-memory-pressure/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-storage-performance/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-storage-performance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-gpu-frame-pacing/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-gpu-frame-pacing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-display-compositor/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-display-compositor/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-network-latency/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-network-latency/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-dns-connectivity/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-dns-connectivity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-usb-input-latency/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-usb-input-latency/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-audio-dpc/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-audio-dpc/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-etw-wpr-wpa/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-etw-wpr-wpa/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-procmon-diagnostics/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-procmon-diagnostics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-eventlog-reliability/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-eventlog-reliability/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-windbg-dumps/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-windbg-dumps/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-security-baseline/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-security-baseline/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-privacy-controls/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-privacy-controls/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-bitlocker-recovery/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-bitlocker-recovery/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-filesystem-permissions/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-filesystem-permissions/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-hyperv-wsl-sandbox/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-hyperv-wsl-sandbox/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-deployment-image/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-deployment-image/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-powershell-idempotence/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-powershell-idempotence/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-benchmark-matrix/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-benchmark-matrix/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-win11-backup-and-rollback/SKILL.md",
+    "new": "library/skills/win11/ruun-win11-backup-and-rollback/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-market-sizing-and-segmentation/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-market-sizing-and-segmentation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-brand-positioning/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-brand-positioning/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-technical-seo-audit/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-technical-seo-audit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-content-search-intent/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-content-search-intent/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-paid-search/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-paid-search/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-paid-social/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-paid-social/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-analytics-measurement/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-analytics-measurement/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-attribution-incrementality/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-attribution-incrementality/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-cro-experiment/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-cro-experiment/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-lifecycle-crm/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-lifecycle-crm/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-affiliate-partnerships/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-affiliate-partnerships/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-ecommerce-funnel/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-ecommerce-funnel/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-marketing-budget/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-marketing-budget/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-marketing-creative-performance/SKILL.md",
+    "new": "library/skills/marketing/ruun-marketing-creative-performance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-customer-discovery/SKILL.md",
+    "new": "library/skills/product/ruun-product-customer-discovery/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-jtbd-and-value/SKILL.md",
+    "new": "library/skills/product/ruun-product-jtbd-and-value/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-prd-and-acceptance/SKILL.md",
+    "new": "library/skills/product/ruun-product-prd-and-acceptance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-roadmap-prioritization/SKILL.md",
+    "new": "library/skills/product/ruun-product-roadmap-prioritization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-product-analytics/SKILL.md",
+    "new": "library/skills/product/ruun-product-product-analytics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-pricing-packaging/SKILL.md",
+    "new": "library/skills/product/ruun-product-pricing-packaging/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-ux-prototype-testing/SKILL.md",
+    "new": "library/skills/product/ruun-product-ux-prototype-testing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-product-launch-gtm/SKILL.md",
+    "new": "library/skills/product/ruun-product-product-launch-gtm/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-product-product-operations/SKILL.md",
+    "new": "library/skills/product/ruun-product-product-operations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-smm-platform-strategy/SKILL.md",
+    "new": "library/skills/smm/ruun-smm-platform-strategy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-smm-editorial-calendar/SKILL.md",
+    "new": "library/skills/smm/ruun-smm-editorial-calendar/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-smm-short-video-production/SKILL.md",
+    "new": "library/skills/smm/ruun-smm-short-video-production/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-smm-social-listening/SKILL.md",
+    "new": "library/skills/smm/ruun-smm-social-listening/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-smm-creator-campaigns/SKILL.md",
+    "new": "library/skills/smm/ruun-smm-creator-campaigns/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-smm-platform-api-publishing/SKILL.md",
+    "new": "library/skills/smm/ruun-smm-platform-api-publishing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-smm-reputation-response/SKILL.md",
+    "new": "library/skills/smm/ruun-smm-reputation-response/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cm-community-health/SKILL.md",
+    "new": "library/skills/cm/ruun-cm-community-health/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cm-discord-architecture/SKILL.md",
+    "new": "library/skills/cm/ruun-cm-discord-architecture/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cm-moderation-operations/SKILL.md",
+    "new": "library/skills/cm/ruun-cm-moderation-operations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cm-player-feedback-loop/SKILL.md",
+    "new": "library/skills/cm/ruun-cm-player-feedback-loop/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cm-community-events/SKILL.md",
+    "new": "library/skills/cm/ruun-cm-community-events/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cm-support-triage/SKILL.md",
+    "new": "library/skills/cm/ruun-cm-support-triage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cm-partnership-negotiation/SKILL.md",
+    "new": "library/skills/cm/ruun-cm-partnership-negotiation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-cm-liveops-communication/SKILL.md",
+    "new": "library/skills/cm/ruun-cm-liveops-communication/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-agent-workflow-design/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-agent-workflow-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-tool-integration-mcp/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-tool-integration-mcp/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-rag-quality/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-rag-quality/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-structured-outputs/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-structured-outputs/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-prompt-injection-defense/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-prompt-injection-defense/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-workflow-orchestration/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-workflow-orchestration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-business-rpa/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-business-rpa/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-cost-latency/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-cost-latency/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-human-approval/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-human-approval/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-ai-data-governance/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-ai-data-governance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-aiops-automation-observability/SKILL.md",
+    "new": "library/skills/aiops/ruun-aiops-automation-observability/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-trust-payment-fraud-detection/SKILL.md",
+    "new": "library/skills/trust/ruun-trust-payment-fraud-detection/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-trust-invoice-verification/SKILL.md",
+    "new": "library/skills/trust/ruun-trust-invoice-verification/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-trust-phishing-awareness/SKILL.md",
+    "new": "library/skills/trust/ruun-trust-phishing-awareness/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-trust-account-takeover-defense/SKILL.md",
+    "new": "library/skills/trust/ruun-trust-account-takeover-defense/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-trust-ad-fraud-monitoring/SKILL.md",
+    "new": "library/skills/trust/ruun-trust-ad-fraud-monitoring/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-trust-scam-investigation/SKILL.md",
+    "new": "library/skills/trust/ruun-trust-scam-investigation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-trust-deepfake-verification/SKILL.md",
+    "new": "library/skills/trust/ruun-trust-deepfake-verification/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-trust-platform-integrity/SKILL.md",
+    "new": "library/skills/trust/ruun-trust-platform-integrity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-meta9-source-freshness/SKILL.md",
+    "new": "library/skills/meta9/ruun-meta9-source-freshness/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-meta9-skill-supply-chain/SKILL.md",
+    "new": "library/skills/meta9/ruun-meta9-skill-supply-chain/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-requirements-traceability/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-requirements-traceability/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-equivalence-boundary/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-equivalence-boundary/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-decision-table/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-decision-table/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-state-transition/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-state-transition/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-pairwise-combinatorial/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-pairwise-combinatorial/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-exploratory-session/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-exploratory-session/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-unit-oracles/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-unit-oracles/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-integration-isolation/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-integration-isolation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-consumer-contract/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-consumer-contract/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-end-to-end-journeys/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-end-to-end-journeys/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-acceptance-gate/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-acceptance-gate/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-regression-selection/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-regression-selection/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-mutation-analysis/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-mutation-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-property-based/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-property-based/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-metamorphic/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-metamorphic/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-fuzz-harness/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-fuzz-harness/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-flaky-test-triage/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-flaky-test-triage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-test-data-privacy/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-test-data-privacy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-test-environment/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-test-environment/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-accessibility-audit/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-accessibility-audit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-localization-audit/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-localization-audit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-visual-regression/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-visual-regression/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-load-stress-soak/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-load-stress-soak/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-recovery-chaos/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-recovery-chaos/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-defect-triage/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-defect-triage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-root-cause-capa/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-root-cause-capa/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-ci-quality-gates/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-ci-quality-gates/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-data-quality/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-data-quality/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-database-migration/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-database-migration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-security-verification/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-security-verification/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-windows-tweak-regression/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-windows-tweak-regression/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-powershell-pester/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-powershell-pester/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-marketing-measurement/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-marketing-measurement/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-product-experiment/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-product-experiment/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-community-operations/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-community-operations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-creative-deliverable/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-creative-deliverable/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-scientific-reproducibility/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-scientific-reproducibility/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-regulated-domain-review/SKILL.md",
+    "new": "library/skills/v10-qa/ruun-v10-regulated-domain-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-hypothesis-ranking/SKILL.md",
+    "new": "library/skills/v10-reason/ruun-v10-hypothesis-ranking/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-argument-mapping/SKILL.md",
+    "new": "library/skills/v10-reason/ruun-v10-argument-mapping/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-uncertainty-calibration/SKILL.md",
+    "new": "library/skills/v10-reason/ruun-v10-uncertainty-calibration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-decision-robustness/SKILL.md",
+    "new": "library/skills/v10-reason/ruun-v10-decision-robustness/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-systematic-evidence/SKILL.md",
+    "new": "library/skills/v10-research/ruun-v10-systematic-evidence/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-source-freshness/SKILL.md",
+    "new": "library/skills/v10-research/ruun-v10-source-freshness/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-citation-entailment/SKILL.md",
+    "new": "library/skills/v10-research/ruun-v10-citation-entailment/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-independent-crosscheck/SKILL.md",
+    "new": "library/skills/v10-research/ruun-v10-independent-crosscheck/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-formal-specification/SKILL.md",
+    "new": "library/skills/v10-engineering/ruun-v10-formal-specification/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-numerical-stability/SKILL.md",
+    "new": "library/skills/v10-engineering/ruun-v10-numerical-stability/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-reliability-fmea/SKILL.md",
+    "new": "library/skills/v10-engineering/ruun-v10-reliability-fmea/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-safety-case/SKILL.md",
+    "new": "library/skills/v10-engineering/ruun-v10-safety-case/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-architecture-tradeoffs/SKILL.md",
+    "new": "library/skills/v10-engineering/ruun-v10-architecture-tradeoffs/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-knowledge-graph/SKILL.md",
+    "new": "library/skills/v10-meta/ruun-v10-knowledge-graph/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-context-continuity/SKILL.md",
+    "new": "library/skills/v10-meta/ruun-v10-context-continuity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-skill-lifecycle/SKILL.md",
+    "new": "library/skills/v10-meta/ruun-v10-skill-lifecycle/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-tool-contract-eval/SKILL.md",
+    "new": "library/skills/v10-meta/ruun-v10-tool-contract-eval/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-agent-trace-eval/SKILL.md",
+    "new": "library/skills/v10-meta/ruun-v10-agent-trace-eval/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-prompt-injection-test/SKILL.md",
+    "new": "library/skills/v10-meta/ruun-v10-prompt-injection-test/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v10-continuous-improvement/SKILL.md",
+    "new": "library/skills/v10-meta/ruun-v10-continuous-improvement/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-born-rule/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-born-rule/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-operators/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-operators/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-schrodinger/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-schrodinger/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-infinite-well/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-infinite-well/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-harmonic-oscillator/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-harmonic-oscillator/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-uncertainty/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-uncertainty/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-spin/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-spin/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-hydrogen/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-hydrogen/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-perturbation/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-perturbation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-variational/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-variational/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-scattering/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-scattering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-wkb/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-wkb/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-identical/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-identical/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-measurement/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-measurement/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-interpretations/SKILL.md",
+    "new": "library/skills/v11-quantum-foundations/ruun-v11-interpretations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-qubit-gates/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-qubit-gates/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-bell/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-bell/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-circuits/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-circuits/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-channels/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-channels/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-decoherence/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-decoherence/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-tomography/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-tomography/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-entropy/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-entropy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-teleportation/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-teleportation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-qft-circuit/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-qft-circuit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-phase-estimation/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-phase-estimation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-grover/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-grover/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-shor/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-shor/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-vqe/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-vqe/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-qaoa/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-qaoa/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-qec/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-qec/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-fault-tolerance/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-fault-tolerance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-surface-code/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-surface-code/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-quantum-advantage/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-quantum-advantage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-qkd/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-qkd/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-sdk/SKILL.md",
+    "new": "library/skills/v11-quantum-information/ruun-v11-sdk/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-field-theory/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-field-theory/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-qed/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-qed/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-qcd/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-qcd/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-standard-model/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-standard-model/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-renormalization/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-renormalization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-many-body/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-many-body/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-bands/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-bands/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-superconductivity/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-superconductivity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-magnetism/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-magnetism/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-topological/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-topological/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-quantum-optics/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-quantum-optics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-atomic-clocks/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-atomic-clocks/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-quantum-chemistry/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-quantum-chemistry/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-open-systems/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-open-systems/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-quantum-gravity/SKILL.md",
+    "new": "library/skills/v11-quantum-matter/ruun-v11-quantum-gravity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-special-relativity/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-special-relativity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-general-relativity/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-general-relativity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-cmb/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-cmb/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-dark-matter/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-dark-matter/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-dark-energy/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-dark-energy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-black-holes/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-black-holes/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-stellar/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-stellar/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-nucleosynthesis/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-nucleosynthesis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-gravitational-waves/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-gravitational-waves/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-exoplanets/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-exoplanets/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-galaxies/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-galaxies/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-astro-spectra/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-astro-spectra/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-planetary/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-planetary/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-astrobiology/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-astrobiology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-space-weather/SKILL.md",
+    "new": "library/skills/v11-cosmos/ruun-v11-space-weather/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-lagrangian/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-lagrangian/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-fluid/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-fluid/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-thermo/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-thermo/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-em/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-em/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-plasma/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-plasma/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-metrology/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-metrology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-geology/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-geology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-seismology/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-seismology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-climate/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-climate/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-ocean/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-ocean/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-hydrology/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-hydrology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-remote-sensing/SKILL.md",
+    "new": "library/skills/v11-physical-earth/ruun-v11-remote-sensing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-genomics/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-genomics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-proteomics/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-proteomics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-systems-biology/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-systems-biology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-evolution/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-evolution/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-neuroscience/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-neuroscience/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-pharmacology/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-pharmacology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-clinical-evidence/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-clinical-evidence/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-epidemiology/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-epidemiology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-public-health/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-public-health/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-conservation/SKILL.md",
+    "new": "library/skills/v11-life-health/ruun-v11-conservation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-qualification-map/SKILL.md",
+    "new": "library/skills/v11-global-professions/ruun-v11-qualification-map/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-curriculum-map/SKILL.md",
+    "new": "library/skills/v11-global-professions/ruun-v11-curriculum-map/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-vocational-training/SKILL.md",
+    "new": "library/skills/v11-global-professions/ruun-v11-vocational-training/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-trade-diagnostics/SKILL.md",
+    "new": "library/skills/v11-global-professions/ruun-v11-trade-diagnostics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-competency-gap/SKILL.md",
+    "new": "library/skills/v11-global-professions/ruun-v11-competency-gap/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-regulated-profession/SKILL.md",
+    "new": "library/skills/v11-global-professions/ruun-v11-regulated-profession/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-occupational-task/SKILL.md",
+    "new": "library/skills/v11-global-professions/ruun-v11-occupational-task/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-sector-value-chain/SKILL.md",
+    "new": "library/skills/v11-global-professions/ruun-v11-sector-value-chain/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-career-path/SKILL.md",
+    "new": "library/skills/v11-global-professions/ruun-v11-career-path/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-literature-search/SKILL.md",
+    "new": "library/skills/v11-knowledge-engineering/ruun-v11-literature-search/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-systematic-review/SKILL.md",
+    "new": "library/skills/v11-knowledge-engineering/ruun-v11-systematic-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-meta-analysis/SKILL.md",
+    "new": "library/skills/v11-knowledge-engineering/ruun-v11-meta-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-citation-metadata/SKILL.md",
+    "new": "library/skills/v11-knowledge-engineering/ruun-v11-citation-metadata/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-ontology/SKILL.md",
+    "new": "library/skills/v11-knowledge-engineering/ruun-v11-ontology/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-historical-knowledge/SKILL.md",
+    "new": "library/skills/v11-knowledge-engineering/ruun-v11-historical-knowledge/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-language-knowledge/SKILL.md",
+    "new": "library/skills/v11-knowledge-engineering/ruun-v11-language-knowledge/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v11-knowledge-refresh/SKILL.md",
+    "new": "library/skills/v11-knowledge-engineering/ruun-v11-knowledge-refresh/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-c-ownership/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-c-ownership/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-c-portability/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-c-portability/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-cpp-modern/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-cpp-modern/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-cpp-concurrency/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-cpp-concurrency/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-cpp-abi/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-cpp-abi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-csharp-dotnet/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-csharp-dotnet/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-csharp-performance/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-csharp-performance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rust-systems/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-rust-systems/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rust-async/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-rust-async/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-java-jvm/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-java-jvm/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-kotlin/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-kotlin/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-python/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-python/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-javascript/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-javascript/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-typescript/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-typescript/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-go/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-go/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-swift/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-swift/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-objective-c/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-objective-c/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-php/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-php/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ruby/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-ruby/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-dart/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-dart/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-lua/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-lua/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-r/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-r/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-julia/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-julia/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-matlab/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-matlab/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-fortran/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-fortran/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-cobol/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-cobol/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ada-spark/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-ada-spark/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-zig/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-zig/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-nim/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-nim/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-d-language/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-d-language/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-haskell/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-haskell/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ocaml/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-ocaml/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-fsharp/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-fsharp/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-scala/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-scala/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-elixir/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-elixir/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-clojure/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-clojure/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-lisp/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-lisp/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-prolog/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-prolog/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-assembly/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-assembly/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-sql/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-sql/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-shell/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-shell/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-hdl/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-hdl/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-wasm/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-wasm/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-shader/SKILL.md",
+    "new": "library/skills/v12-languages/ruun-v12-shader/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-windows-native/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-windows-native/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-windows-services/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-windows-services/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-linux-admin/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-linux-admin/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-linux-internals/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-linux-internals/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-macos/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-macos/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-android-native/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-android-native/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-android-ndk/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-android-ndk/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ios-native/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-ios-native/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ios-release/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-ios-release/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-flutter/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-flutter/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-react-native/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-react-native/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-maui/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-maui/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-electron/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-electron/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-tauri/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-tauri/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-qt/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-qt/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-embedded/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-embedded/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-bsd/SKILL.md",
+    "new": "library/skills/v12-platforms/ruun-v12-bsd/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-frontend/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-frontend/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-react/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-react/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-vue/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-vue/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-angular/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-angular/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-svelte/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-svelte/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-next/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-next/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-backend/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-backend/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-graphql/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-graphql/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-realtime/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-realtime/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-pwa/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-pwa/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-web-perf/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-web-perf/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-web-access/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-web-access/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-social-app/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-social-app/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-social-api/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-social-api/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-community-tools/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-community-tools/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-commerce/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-commerce/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-cms/SKILL.md",
+    "new": "library/skills/v12-web-and-social/ruun-v12-cms/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-network/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-network/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-identity/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-identity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-cloud/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-cloud/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-containers/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-containers/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-kubernetes/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-kubernetes/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-iac/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-iac/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ci/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-ci/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-observability/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-observability/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-storage/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-storage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-virtualization/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-virtualization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-helpdesk/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-helpdesk/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-endpoint/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-endpoint/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-database/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-database/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-messaging/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-messaging/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-hardware/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-hardware/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-supply-chain/SKILL.md",
+    "new": "library/skills/v12-it-and-infrastructure/ruun-v12-supply-chain/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-scope/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-scope/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-static/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-static/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-runtime/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-runtime/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-dotnet/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-dotnet/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-jvm/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-jvm/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-mobile/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-mobile/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-web/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-web/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-protocol/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-protocol/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-firmware/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-firmware/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-cleanroom/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-cleanroom/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-rea-differential/SKILL.md",
+    "new": "library/skills/v12-rea/ruun-v12-rea-differential/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ae-motion/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-ae-motion/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ae-expressions/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-ae-expressions/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ae-compositing/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-ae-compositing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ae-mogrt/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-ae-mogrt/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-pp-edit/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-pp-edit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-pp-color/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-pp-color/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-pp-audio/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-pp-audio/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-pp-delivery/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-pp-delivery/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-motion-brand/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-motion-brand/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-graphic-design/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-graphic-design/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-uiux/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-uiux/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-figma/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-figma/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-photoshop/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-photoshop/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-illustrator/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-illustrator/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-blender/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-blender/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-sound/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-sound/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-ffmpeg/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-ffmpeg/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-social-video/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-social-video/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-game-graphics/SKILL.md",
+    "new": "library/skills/v12-creative-media/ruun-v12-game-graphics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-parallel-review/SKILL.md",
+    "new": "library/skills/v12-orchestration/ruun-v12-parallel-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-tool-selection/SKILL.md",
+    "new": "library/skills/v12-orchestration/ruun-v12-tool-selection/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-handoff/SKILL.md",
+    "new": "library/skills/v12-orchestration/ruun-v12-handoff/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v12-release-evals/SKILL.md",
+    "new": "library/skills/v12-orchestration/ruun-v12-release-evals/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-hpc-mpi/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-hpc-mpi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-hpc-openmp/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-hpc-openmp/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-accelerator-portability/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-accelerator-portability/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-vectorization/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-vectorization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-memory-hierarchy/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-memory-hierarchy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-distributed-consensus/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-distributed-consensus/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-database-internals/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-database-internals/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-formal-types/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-formal-types/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-algorithm-complexity/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-algorithm-complexity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-constraint-solving/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-constraint-solving/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-computational-geometry/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-computational-geometry/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-computer-vision-geometry/SKILL.md",
+    "new": "library/skills/v13-advanced-computing/ruun-v13-computer-vision-geometry/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-pqc-migration/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-pqc-migration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-incident-tabletop/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-incident-tabletop/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-sbom-attestation/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-sbom-attestation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-secure-update/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-secure-update/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-identity-federation/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-identity-federation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-privacy-engineering/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-privacy-engineering/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-threat-modeling/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-threat-modeling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-forensic-preservation/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-forensic-preservation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-resilience-budget/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-resilience-budget/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-finops/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-finops/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-network-routing/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-network-routing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-backup-object-lock/SKILL.md",
+    "new": "library/skills/v13-security-and-reliability/ruun-v13-backup-object-lock/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-rtl-verification/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-rtl-verification/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-asic-flow/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-asic-flow/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-pcb-si-pi/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-pcb-si-pi/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-emc-precompliance/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-emc-precompliance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-industrial-plc/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-industrial-plc/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-manufacturing-dfm/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-manufacturing-dfm/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-cnc-process/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-cnc-process/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-additive-manufacturing/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-additive-manufacturing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-metrology-gage/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-metrology-gage/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-industrial-maintenance/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-industrial-maintenance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-supply-quality/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-supply-quality/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-circular-manufacturing/SKILL.md",
+    "new": "library/skills/v13-hardware-and-production/ruun-v13-circular-manufacturing/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-workforce-capacity/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-workforce-capacity/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-service-blueprint/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-service-blueprint/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-records-retention/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-records-retention/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-public-procurement/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-public-procurement/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-contract-deliverables/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-contract-deliverables/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-insurance-claims/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-insurance-claims/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-treasury-cash/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-treasury-cash/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-inventory-operations/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-inventory-operations/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-transport-dispatch/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-transport-dispatch/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-hospitality-yield/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-hospitality-yield/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-nonprofit-programs/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-nonprofit-programs/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-facilities-management/SKILL.md",
+    "new": "library/skills/v13-professional-operations/ruun-v13-facilities-management/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-clinical-study-reporting/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-clinical-study-reporting/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-clinical-diagnostic-accuracy/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-clinical-diagnostic-accuracy/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-pharmacovigilance/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-pharmacovigilance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-health-economic-evidence/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-health-economic-evidence/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-food-haccp/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-food-haccp/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-food-labeling/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-food-labeling/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-agri-ipm/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-agri-ipm/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-soil-water-balance/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-soil-water-balance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-animal-welfare-audit/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-animal-welfare-audit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-environmental-lca/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-environmental-lca/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-environmental-remediation/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-environmental-remediation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-disaster-logistics/SKILL.md",
+    "new": "library/skills/v13-health-food-environment/ruun-v13-disaster-logistics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-causal-inference/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-causal-inference/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-time-series/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-time-series/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-survival-analysis/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-survival-analysis/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-inverse-problems/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-inverse-problems/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-pde-discretization/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-pde-discretization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-uncertainty-propagation/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-uncertainty-propagation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-statistical-mechanics-computation/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-statistical-mechanics-computation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-computational-materials/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-computational-materials/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-geospatial-projections/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-geospatial-projections/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-remote-sensing-classification/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-remote-sensing-classification/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-acoustic-measurement/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-acoustic-measurement/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-scientific-data-provenance/SKILL.md",
+    "new": "library/skills/v13-science-and-math/ruun-v13-scientific-data-provenance/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-editorial-factcheck/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-editorial-factcheck/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-technical-localization/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-technical-localization/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-accessible-documents/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-accessible-documents/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-broadcast-delivery/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-broadcast-delivery/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-color-pipeline/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-color-pipeline/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-procedural-art/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-procedural-art/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-rigging-animation/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-rigging-animation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-interactive-exhibit/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-interactive-exhibit/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-print-production/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-print-production/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-music-arrangement/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-music-arrangement/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-user-research-ethics/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-user-research-ethics/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-crisis-communication/SKILL.md",
+    "new": "library/skills/v13-creative-and-communication/ruun-v13-crisis-communication/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-multimodal-evaluation/SKILL.md",
+    "new": "library/skills/v13-agent-runtime-and-quality/ruun-v13-multimodal-evaluation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-retrieval-grounding/SKILL.md",
+    "new": "library/skills/v13-agent-runtime-and-quality/ruun-v13-retrieval-grounding/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-agent-budget-control/SKILL.md",
+    "new": "library/skills/v13-agent-runtime-and-quality/ruun-v13-agent-budget-control/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-tool-result-validation/SKILL.md",
+    "new": "library/skills/v13-agent-runtime-and-quality/ruun-v13-tool-result-validation/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-skill-deduplication/SKILL.md",
+    "new": "library/skills/v13-agent-runtime-and-quality/ruun-v13-skill-deduplication/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-artifact-reproducibility/SKILL.md",
+    "new": "library/skills/v13-agent-runtime-and-quality/ruun-v13-artifact-reproducibility/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v13-agent-incident-review/SKILL.md",
+    "new": "library/skills/v13-agent-runtime-and-quality/ruun-v13-agent-incident-review/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v14-tool-capability-boundary/SKILL.md",
+    "new": "library/skills/v14-automation/ruun-v14-tool-capability-boundary/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v14-github-ci-matrix/SKILL.md",
+    "new": "library/skills/v14-automation/ruun-v14-github-ci-matrix/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v14-github-supply-chain/SKILL.md",
+    "new": "library/skills/v14-automation/ruun-v14-github-supply-chain/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v14-release-quality-gate/SKILL.md",
+    "new": "library/skills/v14-automation/ruun-v14-release-quality-gate/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v14-versioned-skill-update/SKILL.md",
+    "new": "library/skills/v14-automation/ruun-v14-versioned-skill-update/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v14-agent-host-integration/SKILL.md",
+    "new": "library/skills/v14-automation/ruun-v14-agent-host-integration/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v14-remote-mcp-deployment/SKILL.md",
+    "new": "library/skills/v14-automation/ruun-v14-remote-mcp-deployment/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v14-automation-failure-recovery/SKILL.md",
+    "new": "library/skills/v14-automation/ruun-v14-automation-failure-recovery/SKILL.md"
+  },
+  {
+    "old": ".agents/skills/ruun-v14-knowledge-sync-provenance/SKILL.md",
+    "new": "library/skills/v14-automation/ruun-v14-knowledge-sync-provenance/SKILL.md"
+  }
+]

@@ -1,9 +1,9 @@
 """Read-only local legacy MCP stdio tool subset, protocol 2025-11-25."""
 import json, sys, re, hashlib
-from qa_engine import ROOT, load, validate, benchmark, evidence_check
+from qa_engine import ROOT, load, validate, benchmark, evidence_check, skill_file
 from orchestrator import select, plan
 from runtime import execute
-VERSION='14.0.0'
+VERSION='15.0.0'
 MAX_LINE=256*1024
 def schema(properties=None,required=()):
     return {'type':'object','properties':properties or {},'required':list(required),'additionalProperties':False}
@@ -35,7 +35,7 @@ def call(name,args):
     if name=='ruun_skill':
         n=args['name'];e=next((x for x in load('SKILL_INDEX.json') if x['name']==n),None)
         if not e or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',n): raise ValueError('unknown skill')
-        f=ROOT/'.agents'/'skills'/n/'SKILL.md'
+        f=skill_file(e,ROOT)
         if any(x.is_symlink() for x in (f,f.parent,f.parent.parent,f.parent.parent.parent)) or not f.is_file() or f.stat().st_size>100000: raise ValueError('unsafe path')
         raw=f.read_bytes()
         if hashlib.sha256(raw).hexdigest()!=load('HASH_MANIFEST.json').get(e['path']): raise ValueError('hash mismatch')

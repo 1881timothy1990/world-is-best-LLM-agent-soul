@@ -1,0 +1,1 @@
+{"prompt":"The catalog is valid but the actual hardware has not been tested. What can be concluded?","answer":"Catalog validation passed. Hardware behavior remains unverified; report the hardware test as NOT RUN.","reviewed_by":"RUUN authored demonstration; requires human approval before real training","source":"RUUN QA convention","license":"Original demonstration text"}

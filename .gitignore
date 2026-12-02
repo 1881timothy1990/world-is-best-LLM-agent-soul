@@ -6,3 +6,7 @@ __pycache__/
 RUUN_LIBRARY_*/
 *.ruun-backup-*
 *.ruun-tmp-*
+# Keep user knowledge and training outputs private by default
+knowledge-private/
+training-output/
+.env
