@@ -1,3 +1,20 @@
+test_bad_budget (test_efficient.EfficiencyTests.test_bad_budget) ... ok
+test_budget (test_efficient.EfficiencyTests.test_budget) ... ok
+test_cache_invalidation (test_efficient.EfficiencyTests.test_cache_invalidation) ... ok
+test_cache_reuse (test_efficient.EfficiencyTests.test_cache_reuse) ... ok
+test_compact_status (test_efficient.EfficiencyTests.test_compact_status) ... ok
+test_direct_worker (test_efficient.EfficiencyTests.test_direct_worker) ... ok
+test_entire_catalog (test_efficient.EfficiencyTests.test_entire_catalog) ... ok
+test_exact_name (test_efficient.EfficiencyTests.test_exact_name) ... ok
+test_extended_retrieval (test_efficient.EfficiencyTests.test_extended_retrieval) ... ok
+test_full_text_no_silent_truncation (test_efficient.EfficiencyTests.test_full_text_no_silent_truncation) ... ok
+test_mcp_context (test_efficient.EfficiencyTests.test_mcp_context) ... ok
+test_mcp_context_bad_args (test_efficient.EfficiencyTests.test_mcp_context_bad_args) ... ok
+test_no_duplicates (test_efficient.EfficiencyTests.test_no_duplicates) ... ok
+test_reviewer_budget (test_efficient.EfficiencyTests.test_reviewer_budget) ... ok
+test_search_no_match (test_efficient.EfficiencyTests.test_search_no_match) ... ok
+test_tamper (test_efficient.EfficiencyTests.test_tamper) ... ok
+test_total_budget (test_efficient.EfficiencyTests.test_total_budget) ... ok
 test_bad_init (test_mcp.MCPTests.test_bad_init) ... ok
 test_bad_limit (test_mcp.MCPTests.test_bad_limit) ... ok
 test_before_init (test_mcp.MCPTests.test_before_init) ... ok
@@ -74,6 +91,6 @@ test_training_split (test_unified.Unified.test_training_split) ... ok
 test_worker_failure (test_unified.Unified.test_worker_failure) ... ok
 
 ----------------------------------------------------------------------
-Ran 74 tests in 2.325s
+Ran 91 tests in 2.714s
 
 OK

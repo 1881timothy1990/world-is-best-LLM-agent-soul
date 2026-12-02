@@ -1,0 +1,310 @@
+{
+  "scope": "curated development fixtures and mocked model payloads; not independent semantic evaluation, token counts, real model quality or billing",
+  "retrieval": {
+    "cases": 20,
+    "v15_pass": 7,
+    "v16_pass": 20,
+    "details": [
+      {
+        "query": "arkeoloji",
+        "required": "ruun-field-archaeology",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-field-archaeology"
+        ]
+      },
+      {
+        "query": "aktüerya",
+        "required": "ruun-field-actuarial-science",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-field-actuarial-science"
+        ]
+      },
+      {
+        "query": "hidroloji",
+        "required": "ruun-v11-hydrology",
+        "v15_pass": true,
+        "v16_pass": true,
+        "v15_top8": [
+          "ruun-v11-climate",
+          "ruun-v11-hydrology",
+          "ruun-v11-ocean"
+        ],
+        "v16_top8": [
+          "ruun-v11-climate",
+          "ruun-v11-hydrology",
+          "ruun-v11-ocean"
+        ]
+      },
+      {
+        "query": "tipografi",
+        "required": "ruun-typography",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-typography"
+        ]
+      },
+      {
+        "query": "veterinerlik",
+        "required": "ruun-field-veterinary",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-field-veterinary",
+          "ruun-education-route-08"
+        ]
+      },
+      {
+        "query": "müzikoloji",
+        "required": "ruun-field-musicology",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-field-musicology"
+        ]
+      },
+      {
+        "query": "muhasebe",
+        "required": "ruun-field-accounting",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-field-accounting",
+          "ruun-accounting-reconciliation"
+        ]
+      },
+      {
+        "query": "cultural heritage",
+        "required": "ruun-field-cultural-heritage",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-field-cultural-heritage"
+        ]
+      },
+      {
+        "query": "Fortran",
+        "required": "ruun-v12-fortran",
+        "v15_pass": true,
+        "v16_pass": true,
+        "v15_top8": [
+          "ruun-v12-fortran"
+        ],
+        "v16_top8": [
+          "ruun-v12-fortran",
+          "ruun-fortran-engineering"
+        ]
+      },
+      {
+        "query": "Process Monitor",
+        "required": "ruun-win11-procmon-diagnostics",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-win11-procmon-diagnostics",
+          "ruun-operations-and-process-improvement",
+          "ruun-os-process-diagnostics",
+          "ruun-v13-cnc-process",
+          "ruun-win11-display-compositor",
+          "ruun-win11-eventlog-reliability",
+          "ruun-v13-public-procurement",
+          "ruun-regulatory-change-monitor"
+        ]
+      },
+      {
+        "query": "HACCP",
+        "required": "ruun-v13-food-haccp",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-v13-food-haccp"
+        ]
+      },
+      {
+        "query": "quantum optics",
+        "required": "ruun-v11-quantum-optics",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-v11-quantum-optics",
+          "ruun-v13-pqc-migration",
+          "ruun-v11-quantum-advantage",
+          "ruun-v11-quantum-chemistry",
+          "ruun-v11-quantum-gravity",
+          "ruun-v11-atomic-clocks",
+          "ruun-v11-bands",
+          "ruun-v11-bell"
+        ]
+      },
+      {
+        "query": "Premiere Pro color grading",
+        "required": "ruun-v12-pp-color",
+        "v15_pass": true,
+        "v16_pass": true,
+        "v15_top8": [
+          "ruun-v12-pp-color",
+          "ruun-v12-pp-edit"
+        ],
+        "v16_top8": [
+          "ruun-v12-pp-color",
+          "ruun-v12-pp-edit",
+          "ruun-v12-pp-audio",
+          "ruun-v12-pp-delivery",
+          "ruun-v13-color-pipeline",
+          "ruun-color-management"
+        ]
+      },
+      {
+        "query": "Rust async",
+        "required": "ruun-v12-rust-async",
+        "v15_pass": true,
+        "v16_pass": true,
+        "v15_top8": [
+          "ruun-v12-rust-async",
+          "ruun-v12-rust-systems"
+        ],
+        "v16_top8": [
+          "ruun-v12-rust-async",
+          "ruun-v12-rust-systems",
+          "ruun-rust-ownership"
+        ]
+      },
+      {
+        "query": "machine learning",
+        "required": "ruun-ml-foundations",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-ml-foundations",
+          "ruun-ml-baseline-design",
+          "ruun-state-machine-design",
+          "ruun-v11-born-rule",
+          "ruun-v11-harmonic-oscillator",
+          "ruun-v11-hydrogen",
+          "ruun-v11-identical",
+          "ruun-v11-infinite-well"
+        ]
+      },
+      {
+        "query": "makine öğrenmesi",
+        "required": "ruun-ml-foundations",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": [
+          "ruun-ml-foundations",
+          "ruun-ml-baseline-design",
+          "ruun-makine-elemanlari-ve-mukavemet",
+          "ruun-field-mechanical-engineering",
+          "ruun-occupation-route-72",
+          "ruun-occupation-route-81",
+          "ruun-occupation-route-83",
+          "ruun-v11-born-rule"
+        ]
+      },
+      {
+        "query": "Windows 11 registry tweak",
+        "required": "ruun-win11-registry-change-review",
+        "v15_pass": false,
+        "v16_pass": true,
+        "v15_top8": [
+          "ruun-v10-windows-tweak-regression",
+          "ruun-v10-powershell-pester"
+        ],
+        "v16_top8": [
+          "ruun-v10-windows-tweak-regression",
+          "ruun-v10-powershell-pester",
+          "ruun-win11-registry-change-review",
+          "ruun-win11-release-compatibility",
+          "ruun-win11-settings-inventory",
+          "ruun-occupation-route-11",
+          "ruun-win11-tweak-evidence",
+          "ruun-v12-windows-native"
+        ]
+      },
+      {
+        "query": "Android Kotlin",
+        "required": "ruun-v12-android-native",
+        "v15_pass": true,
+        "v16_pass": true,
+        "v15_top8": [
+          "ruun-v12-android-native",
+          "ruun-v12-kotlin"
+        ],
+        "v16_top8": [
+          "ruun-v12-android-native",
+          "ruun-v12-kotlin",
+          "ruun-kotlin-coroutines",
+          "ruun-v12-android-ndk"
+        ]
+      },
+      {
+        "query": "unclassified hello",
+        "required": null,
+        "v15_pass": true,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": []
+      },
+      {
+        "query": "xylophonic quasarfoobar",
+        "required": null,
+        "v15_pass": true,
+        "v16_pass": true,
+        "v15_top8": [],
+        "v16_top8": []
+      }
+    ]
+  },
+  "model_payloads": [
+    {
+      "query": "Windows 11 registry tweak",
+      "v15_calls": 3,
+      "v15_payload_bytes": 5970,
+      "v16_direct_calls": 1,
+      "v16_direct_payload_bytes": 5037,
+      "v16_review_calls": 3,
+      "v16_review_payload_bytes": 15165
+    },
+    {
+      "query": "Rust async",
+      "v15_calls": 3,
+      "v15_payload_bytes": 7602,
+      "v16_direct_calls": 1,
+      "v16_direct_payload_bytes": 4363,
+      "v16_review_calls": 3,
+      "v16_review_payload_bytes": 13143
+    },
+    {
+      "query": "Premiere Pro color grading",
+      "v15_calls": 3,
+      "v15_payload_bytes": 7662,
+      "v16_direct_calls": 1,
+      "v16_direct_payload_bytes": 4980,
+      "v16_review_calls": 3,
+      "v16_review_payload_bytes": 14994
+    }
+  ],
+  "aggregate_direct_payload_reduction_percent": 32.28,
+  "agents_md_bytes": {
+    "v15": 6274,
+    "v16": 2272
+  },
+  "provider_tokens": "NOT RUN",
+  "live_model": "NOT RUN"
+}

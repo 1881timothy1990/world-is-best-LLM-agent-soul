@@ -1,12 +1,12 @@
-# RUUN v15 Unified
+# RUUN v16 Efficient
 
-1,098 preserved skill workflows. 54 core skills in `.agents/skills/`, 1,044 additional skills in categorized `library/skills/` folders. No 1,000-entry directory. [Full index](SKILL_INDEX.md).
+1,098 unchanged skill workflows: 54 core and 1,044 in 94 categorized folders. Search the complete catalogue without loading it into a model. [Skill index](SKILL_INDEX.md).
 
-- `python -S release_check.py` — local QA, routing, runtime and unit tests.
-- `python install_ruun.py --scope global` — preview; add `--profile full --apply` for all local skill folders.
-- `python -S mcp_server.py` — legacy local stdio MCP.
-- [Unified guide](UNIFIED_GUIDE.md) — reviewed knowledge ingestion, bounded local-model workers and dataset preparation.
+- `python efficient_search.py "query" --limit 6` — metadata search.
+- `python efficient_search.py "query" --limit 4 --budget-bytes 8192` — complete verified selected instructions.
+- `python -S release_check.py` — local QA and regression tests.
+- `python install_ruun.py --scope global` — dry-run, core by default; add `--apply` to install. Full profile is optional, not recommended for context-limited hosts.
+- `python -S mcp_server.py` — local legacy stdio MCP, nine tools.
+- [Efficiency guide](EFFICIENCY_GUIDE.md), [baseline comparison](EFFICIENCY_REPORT.json), [unified guide](UNIFIED_GUIDE.md), [MCP guide](MCP_GUIDE.md).
 
-The library is not model weights. No account memory changes, live model training or unlimited autonomous permissions are claimed. GitHub Actions checks source, not the correctness of every skill.
-
-`PROJECT_KNOWLEDGE.md` preserves the v14 combined text byte-for-byte because all 1,098 skill bodies are unchanged. The v15 index supplies the current paths.
+A workflow and tool library, not model weights or an autonomous global installation. Byte and fixture metrics are not proof of actual token savings or model superiority. All private references remain in the private ZIP only.

@@ -9,7 +9,7 @@ class MCPTests(unittest.TestCase):
         self.assertEqual(r['result']['protocolVersion'],'2025-11-25')
         self.assertIsNone(self.s.dispatch({'jsonrpc':'2.0','method':'notifications/initialized'}))
     def test_before_init(self):self.assertIn('error',self.send('tools/list'))
-    def test_list(self):self.ready();self.assertEqual(len(self.send('tools/list')['result']['tools']),8)
+    def test_list(self):self.ready();self.assertEqual(len(self.send('tools/list')['result']['tools']),9)
     def test_ping(self):self.assertEqual(self.send('ping')['result'],{})
     def test_unknown_method(self):self.ready();self.assertEqual(self.send('unknown')['error']['code'],-32601)
     def test_bad_init(self):self.assertIn('error',self.send('initialize'))

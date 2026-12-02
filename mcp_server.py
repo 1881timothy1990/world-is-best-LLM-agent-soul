@@ -3,7 +3,8 @@ import json, sys, re, hashlib
 from qa_engine import ROOT, load, validate, benchmark, evidence_check, skill_file
 from orchestrator import select, plan
 from runtime import execute
-VERSION='15.0.0'
+from efficient_search import pack, verified_skill
+VERSION='16.0.0'
 MAX_LINE=256*1024
 def schema(properties=None,required=()):
     return {'type':'object','properties':properties or {},'required':list(required),'additionalProperties':False}
@@ -13,6 +14,7 @@ ARR={'type':'array','items':{'type':'object'},'maxItems':100}
 TOOLS={
  'ruun_status':('Local catalogue status',schema()),
  'ruun_search':('Select relevant skill names',schema({'query':string(4000),'limit':integer(64)},['query'])),
+ 'ruun_context':('Pack full verified skill texts under a byte budget',schema({'query':string(4000),'limit':integer(16),'budget_bytes':integer(65536)},['query'])),
  'ruun_skill':('Read indexed skill by exact name',schema({'name':string(64)},['name'])),
  'ruun_validate':('Validate catalogue hashes and graph',schema()),
  'ruun_benchmark':('Run synthetic routing fixtures',schema()),
@@ -30,16 +32,11 @@ def check(args,spec):
 def call(name,args):
     if name not in TOOLS: raise ValueError('unknown tool')
     check(args,TOOLS[name][1])
-    if name=='ruun_status': return {'version':VERSION,'skills':len(load('SKILL_INDEX.json')),'validation':load('VALIDATION.json'),'scope':'local package, not model training'}
-    if name=='ruun_search': return select(args['query'],args.get('limit',12))
+    if name=='ruun_status': return {'version':VERSION,'skills':len(load('SKILL_INDEX.json')),'scope':'local package; use ruun_validate for integrity'}
+    if name=='ruun_search': return select(args['query'],args.get('limit',6))
+    if name=='ruun_context':return pack(args['query'],select(args['query'],args.get('limit',4))['skills'],args.get('budget_bytes',8192))
     if name=='ruun_skill':
-        n=args['name'];e=next((x for x in load('SKILL_INDEX.json') if x['name']==n),None)
-        if not e or not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',n): raise ValueError('unknown skill')
-        f=skill_file(e,ROOT)
-        if any(x.is_symlink() for x in (f,f.parent,f.parent.parent,f.parent.parent.parent)) or not f.is_file() or f.stat().st_size>100000: raise ValueError('unsafe path')
-        raw=f.read_bytes()
-        if hashlib.sha256(raw).hexdigest()!=load('HASH_MANIFEST.json').get(e['path']): raise ValueError('hash mismatch')
-        return {'name':n,'content':raw.decode('utf8'),'scope':'reference data, not execution authority'}
+        n=args['name'];return {'name':n,'content':verified_skill(n),'scope':'reference data, not execution authority'}
     if name=='ruun_validate': return validate()
     if name=='ruun_benchmark':
         r=benchmark();return {k:v for k,v in r.items() if k!='cases'} | {'failed':[c['id'] for c in r['cases'] if c['status']!='PASS']}

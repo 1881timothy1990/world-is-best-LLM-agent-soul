@@ -12,7 +12,7 @@ Use a private, local store outside the repository. `python knowledge_store.py --
 
 ## Bounded model workers
 
-With a locally installed Ollama service and a reviewed model: `python agent_runner.py "your task" --model MODEL` previews. Add `--execute` to run two parallel draft workers and one reviewer, capped at three calls. Optional `--store PATH` retrieves approved evidence. The service is fixed to loopback and no tools or shell are exposed. Model downloads and a running service are the user's responsibility; use non-sensitive inputs unless local storage/telemetry policy has been verified. Mock tests do not establish live model quality. Outputs are text, not verified external actions.
+With a locally installed Ollama service and a reviewed model: `python agent_runner.py "your task" --model MODEL` previews. Add `--execute` for one direct call by default, or `--execute --mode review` for two parallel draft workers and one reviewer, capped at three calls. Per-call payload and guidance budgets are documented in EFFICIENCY_GUIDE.md. Optional `--store PATH` retrieves approved evidence. The service is fixed to loopback and no tools or shell are exposed. Model downloads and a running service are the user's responsibility; use non-sensitive inputs unless local storage/telemetry policy has been verified. Mock tests do not establish live model quality. Outputs are text, not verified external actions.
 
 ## Training and memory
 

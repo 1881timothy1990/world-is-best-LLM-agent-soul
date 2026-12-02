@@ -1,0 +1,22 @@
+[
+ {"query":"arkeoloji","required":"ruun-field-archaeology"},
+ {"query":"aktüerya","required":"ruun-field-actuarial-science"},
+ {"query":"hidroloji","required":"ruun-v11-hydrology"},
+ {"query":"tipografi","required":"ruun-typography"},
+ {"query":"veterinerlik","required":"ruun-field-veterinary"},
+ {"query":"müzikoloji","required":"ruun-field-musicology"},
+ {"query":"muhasebe","required":"ruun-field-accounting"},
+ {"query":"cultural heritage","required":"ruun-field-cultural-heritage"},
+ {"query":"Fortran","required":"ruun-v12-fortran"},
+ {"query":"Process Monitor","required":"ruun-win11-procmon-diagnostics"},
+ {"query":"HACCP","required":"ruun-v13-food-haccp"},
+ {"query":"quantum optics","required":"ruun-v11-quantum-optics"},
+ {"query":"Premiere Pro color grading","required":"ruun-v12-pp-color"},
+ {"query":"Rust async","required":"ruun-v12-rust-async"},
+ {"query":"machine learning","required":"ruun-ml-foundations"},
+ {"query":"makine öğrenmesi","required":"ruun-ml-foundations"},
+ {"query":"Windows 11 registry tweak","required":"ruun-win11-registry-change-review"},
+ {"query":"Android Kotlin","required":"ruun-v12-android-native"},
+ {"query":"unclassified hello","required":null},
+ {"query":"xylophonic quasarfoobar","required":null}
+]

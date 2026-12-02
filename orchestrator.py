@@ -2,15 +2,24 @@
 import argparse, json, re, sys
 from pathlib import Path
 from qa_engine import ROOT, load, route
+from efficient_search import search
+from functools import lru_cache
+
+@lru_cache(maxsize=4)
+def _rules(stamp):
+    return load("V12_ALIASES.json"),load("ROUTER_RULES.json")
 
 def select(query, limit=12):
     if not isinstance(query,str) or not query.strip(): raise ValueError('query must be nonempty')
     if type(limit) is not int or not 1<=limit<=64: raise ValueError('limit must be 1..64')
-    aliases=load('V12_ALIASES.json'); rules=load('ROUTER_RULES.json'); q=query.casefold(); scored=[]
+    aliases,rules=_rules(tuple((ROOT/n).stat().st_mtime_ns for n in ('V12_ALIASES.json','ROUTER_RULES.json'))); q=query.casefold(); scored=[]
     for rule in rules:
         terms=set(rule['terms']+aliases.get(rule['id'],[])); hits=[t for t in terms if re.search(r'(?<!\w)'+re.escape(t.casefold())+r'(?!\w)',q)]
         if hits: scored.append((len(hits),max(map(len,hits)),rule['id'],rule['skills']))
     scored.sort(key=lambda t:(-t[0],-t[1],t[2])); skills=list(dict.fromkeys(s for _,_,_,ss in scored for s in ss))
+    # Preserve existing rule priority; discover the rest of the catalogue when capacity remains.
+    extra=search(query,limit)['matches']
+    skills=list(dict.fromkeys(skills+[e['name'] for e in extra]))
     return {'skills':skills[:limit],'omitted':skills[limit:],'status':'MATCH' if skills else 'NEEDS_REVIEW'}
 
 def plan(tasks,max_parallel=4,known=None):

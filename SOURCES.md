@@ -171,3 +171,9 @@ Original task workflows, not a full reproduction or licensed import of the frame
 - https://docs.github.com/en/repositories/creating-and-managing-repositories/repository-limits
 - https://developers.openai.com/api/docs/guides/supervised-fine-tuning
 - https://help.openai.com/en/articles/8590148-memory-in-chatgpt
+
+## v16 efficiency and integrations
+- https://learn.chatgpt.com/docs/customization/overview — progressive skill disclosure and scoped customization.
+- https://learn.chatgpt.com/docs/build-skills — metadata-first discovery and reviewed supporting resources.
+- https://developers.openai.com/api/docs/guides/latency-optimization — reduce unnecessary requests and prompt/output size, measure latency.
+- https://developers.openai.com/api/docs/guides/prompt-caching — stable prefix and provider usage metrics, model-specific caching.

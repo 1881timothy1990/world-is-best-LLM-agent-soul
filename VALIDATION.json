@@ -1,5 +1,5 @@
 {
-  "version": "v15",
+  "version": "v16",
   "skills": 1098,
   "preserved": 1098,
   "relocated": 1044,
@@ -13,23 +13,29 @@
     "scope": "synthetic fixtures"
   },
   "unit": {
-    "passed": 74,
-    "total": 74
+    "passed": 91,
+    "total": 91
   },
-  "local_legacy_mcp_stdio": "PASS",
+  "local_legacy_mcp_stdio": "PASS; 9 tools",
   "temporary_full_install": "PASS",
   "installed_library_validation": "PASS",
   "repeat_install": "PASS",
   "user_instructions_preserved": "PASS",
   "source_ingest_approval_retrieval": "PASS (local fixtures)",
   "external_fetch": "NOT RUN",
-  "bounded_model_workers": "PASS (mock concurrency and failure fixtures)",
+  "bounded_model_workers": "PASS (direct/review mock calls and byte-budget enforcement)",
   "live_model_workers": "NOT RUN",
   "training_preparation": "PASS (fixture format and leakage checks)",
   "local_lora_training": "NOT RUN",
   "chatgpt_base_model_training": "NOT POSSIBLE VIA PACKAGE",
   "account_memory": "NOT VERIFIED",
   "remote_mcp": "NOT IMPLEMENTED",
-  "github_ci": "NOT RUN for v15 at packaging time; v14 CI passed on three platforms",
-  "source_reference_policy": "private ZIP only; reference/ excluded from public GitHub"
+  "github_ci": "NOT RUN at packaging time",
+  "source_reference_policy": "private ZIP only; reference/ excluded from public GitHub",
+  "extended_retrieval": {
+    "passed": 20,
+    "total": 20,
+    "scope": "curated development fixtures"
+  },
+  "actual_model_token_savings": "NOT RUN"
 }

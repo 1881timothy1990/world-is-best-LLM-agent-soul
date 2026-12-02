@@ -1,0 +1,13 @@
+{
+  "policy":"Discover only relevant supported tools. User permission, host capabilities, provenance, license and review are required. Do not install every extension, run untrusted code, or infer a connected account.",
+  "integrations":[
+    {"name":"RUUN local MCP","state":"implemented","guide":"MCP_GUIDE.md","scope":"9 allowlisted local tools"},
+    {"name":"Codex Skills and AGENTS.md","state":"installer available; real user host not verified","guide":"https://learn.chatgpt.com/docs/customization/overview"},
+    {"name":"OpenAI Developer Docs MCP","state":"optional; not registered by package","guide":"https://developers.openai.com/mcp"},
+    {"name":"OpenAI prompt caching","state":"API-specific; measure provider usage before claims","guide":"https://developers.openai.com/api/docs/guides/prompt-caching"},
+    {"name":"GitHub Actions","state":"workflow included; check current run","guide":".github/workflows/ruun-qa.yml"},
+    {"name":"Ollama local model","state":"opt-in backend; live model NOT RUN","guide":"UNIFIED_GUIDE.md"},
+    {"name":"External agent skills and plugins","state":"discover and review on demand; not bulk installed","guide":"https://learn.chatgpt.com/docs/build-skills"},
+    {"name":"ChatGPT account memory and custom instructions","state":"user settings; no automatic write by package","guide":"MEMORY_PREFERENCE.txt"}
+  ]
+}
