@@ -1,0 +1,28 @@
+test_complete_evidence (test_qa.TestQA.test_complete_evidence) ... ok
+test_invalid_status (test_qa.TestQA.test_invalid_status) ... ok
+test_manifest (test_qa.TestQA.test_manifest) ... ok
+test_missing_evidence (test_qa.TestQA.test_missing_evidence) ... ok
+test_multidomain (test_qa.TestQA.test_multidomain) ... ok
+test_route_casefold (test_qa.TestQA.test_route_casefold) ... ok
+test_router (test_qa.TestQA.test_router) ... ok
+test_tamper_and_graph (test_qa.TestQA.test_tamper_and_graph) ... ok
+test_unknown (test_qa.TestQA.test_unknown) ... ok
+test_unknown_claim (test_qa.TestQA.test_unknown_claim) ... ok
+test_bell (test_mega.QuantumTests.test_bell) ... ok
+test_cosmo (test_mega.QuantumTests.test_cosmo) ... ok
+test_entropy (test_mega.QuantumTests.test_entropy) ... ok
+test_invalid_gate (test_mega.QuantumTests.test_invalid_gate) ... ok
+test_invalid_state (test_mega.QuantumTests.test_invalid_state) ... ok
+test_inverse (test_mega.QuantumTests.test_inverse) ... ok
+test_relativity (test_mega.QuantumTests.test_relativity) ... ok
+test_well (test_mega.QuantumTests.test_well) ... ok
+test_cycle (test_mega.TaxonomyTests.test_cycle) ... ok
+test_dangling (test_mega.TaxonomyTests.test_dangling) ... ok
+test_duplicate (test_mega.TaxonomyTests.test_duplicate) ... ok
+test_import (test_mega.TaxonomyTests.test_import) ... ok
+test_missing_columns (test_mega.TaxonomyTests.test_missing_columns) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.390s
+
+OK

@@ -1,0 +1,350 @@
+[
+  {
+    "id": "windows",
+    "terms": [
+      "windows",
+      "win11",
+      "registry",
+      "tweak",
+      "fps"
+    ],
+    "skills": [
+      "ruun-v10-windows-tweak-regression",
+      "ruun-v10-powershell-pester"
+    ]
+  },
+  {
+    "id": "qa",
+    "terms": [
+      "qa",
+      "regression",
+      "regresyon",
+      "test plan",
+      "test strategy",
+      "kalite"
+    ],
+    "skills": [
+      "ruun-v10-risk-based-test-strategy",
+      "ruun-v10-regression-selection"
+    ]
+  },
+  {
+    "id": "api",
+    "terms": [
+      "api",
+      "contract",
+      "schema"
+    ],
+    "skills": [
+      "ruun-v10-consumer-contract",
+      "ruun-v10-integration-isolation"
+    ]
+  },
+  {
+    "id": "boundary",
+    "terms": [
+      "boundary",
+      "sınır değer",
+      "eşdeğer"
+    ],
+    "skills": [
+      "ruun-v10-equivalence-boundary",
+      "ruun-v10-unit-oracles"
+    ]
+  },
+  {
+    "id": "research",
+    "terms": [
+      "research",
+      "araştırma",
+      "citation",
+      "kaynak",
+      "kanıt"
+    ],
+    "skills": [
+      "ruun-v10-claim-evidence-audit",
+      "ruun-v10-source-freshness"
+    ]
+  },
+  {
+    "id": "scientific",
+    "terms": [
+      "scientific",
+      "bilimsel",
+      "simulation",
+      "simülasyon"
+    ],
+    "skills": [
+      "ruun-v10-scientific-reproducibility",
+      "ruun-v10-numerical-stability"
+    ]
+  },
+  {
+    "id": "marketing",
+    "terms": [
+      "marketing",
+      "pazarlama",
+      "attribution",
+      "conversion",
+      "seo",
+      "smm"
+    ],
+    "skills": [
+      "ruun-v10-marketing-measurement",
+      "ruun-v10-product-experiment"
+    ]
+  },
+  {
+    "id": "community",
+    "terms": [
+      "discord",
+      "community",
+      "topluluk",
+      "moderasyon"
+    ],
+    "skills": [
+      "ruun-v10-community-operations"
+    ]
+  },
+  {
+    "id": "agent",
+    "terms": [
+      "agent",
+      "ajan",
+      "mcp",
+      "tool call",
+      "otomasyon"
+    ],
+    "skills": [
+      "ruun-v10-tool-contract-eval",
+      "ruun-v10-agent-trace-eval"
+    ]
+  },
+  {
+    "id": "security",
+    "terms": [
+      "skill security",
+      "supply chain",
+      "license",
+      "lisans",
+      "dependency"
+    ],
+    "skills": [
+      "ruun-v10-skill-security"
+    ]
+  },
+  {
+    "id": "creative",
+    "terms": [
+      "design",
+      "tasarım",
+      "video",
+      "creative"
+    ],
+    "skills": [
+      "ruun-v10-creative-deliverable",
+      "ruun-v10-visual-regression"
+    ]
+  },
+  {
+    "id": "formal",
+    "terms": [
+      "formal verification",
+      "invariant",
+      "formal proof"
+    ],
+    "skills": [
+      "ruun-v10-formal-specification"
+    ]
+  },
+  {
+    "id": "benchmark",
+    "terms": [
+      "benchmark",
+      "eval",
+      "değerlendirme"
+    ],
+    "skills": [
+      "ruun-v10-skill-benchmark-engine",
+      "ruun-v10-skill-regression"
+    ]
+  },
+  {
+    "id": "reverse",
+    "terms": [
+      "reverse engineering",
+      "tersine mühendislik",
+      "binary"
+    ],
+    "skills": [
+      "ruun-v10-security-verification"
+    ]
+  },
+  {
+    "id": "data",
+    "terms": [
+      "data quality",
+      "veri kalitesi",
+      "migration",
+      "migration test"
+    ],
+    "skills": [
+      "ruun-v10-data-quality",
+      "ruun-v10-database-migration"
+    ]
+  },
+  {
+    "id": "performance",
+    "terms": [
+      "load test",
+      "stress test",
+      "soak test",
+      "latency",
+      "yük testi"
+    ],
+    "skills": [
+      "ruun-v10-load-stress-soak",
+      "ruun-v10-recovery-chaos"
+    ]
+  },
+  {
+    "id": "v11-quantum-foundations",
+    "terms": [
+      "kuantum mekaniği",
+      "quantum mechanics",
+      "schrödinger",
+      "schrodinger",
+      "hilbert",
+      "born rule"
+    ],
+    "skills": [
+      "ruun-v11-state-space",
+      "ruun-v11-schrodinger"
+    ]
+  },
+  {
+    "id": "v11-quantum-circuits",
+    "terms": [
+      "quantum circuit",
+      "kuantum devre",
+      "qubit",
+      "bell state",
+      "dolanıklık"
+    ],
+    "skills": [
+      "ruun-v11-qubit-gates",
+      "ruun-v11-bell",
+      "ruun-v11-circuits"
+    ]
+  },
+  {
+    "id": "v11-quantum-errors",
+    "terms": [
+      "quantum error correction",
+      "kuantum hata düzeltme",
+      "surface code",
+      "fault tolerance"
+    ],
+    "skills": [
+      "ruun-v11-qec",
+      "ruun-v11-fault-tolerance",
+      "ruun-v11-surface-code"
+    ]
+  },
+  {
+    "id": "v11-quantum-matter",
+    "terms": [
+      "kuantum alan teorisi",
+      "quantum field theory",
+      "qcd",
+      "standart model"
+    ],
+    "skills": [
+      "ruun-v11-field-theory",
+      "ruun-v11-standard-model"
+    ]
+  },
+  {
+    "id": "v11-cosmos",
+    "terms": [
+      "kozmoloji",
+      "cosmology",
+      "dark matter",
+      "karanlık madde",
+      "dark energy"
+    ],
+    "skills": [
+      "ruun-v11-cosmology",
+      "ruun-v11-dark-matter",
+      "ruun-v11-dark-energy"
+    ]
+  },
+  {
+    "id": "v11-astronomy",
+    "terms": [
+      "ötegezegen",
+      "exoplanet",
+      "spectroscopy",
+      "yıldız evrimi"
+    ],
+    "skills": [
+      "ruun-v11-exoplanets",
+      "ruun-v11-astro-spectra",
+      "ruun-v11-stellar"
+    ]
+  },
+  {
+    "id": "v11-earth",
+    "terms": [
+      "iklim modelleme",
+      "climate modeling",
+      "hidroloji",
+      "oceanography"
+    ],
+    "skills": [
+      "ruun-v11-climate",
+      "ruun-v11-hydrology",
+      "ruun-v11-ocean"
+    ]
+  },
+  {
+    "id": "v11-health-research",
+    "terms": [
+      "epidemiyoloji",
+      "epidemiology",
+      "clinical evidence",
+      "klinik kanıt"
+    ],
+    "skills": [
+      "ruun-v11-epidemiology",
+      "ruun-v11-clinical-evidence"
+    ]
+  },
+  {
+    "id": "v11-global-professions",
+    "terms": [
+      "meslek sınıflandırma",
+      "occupation classification",
+      "üniversite müfredatı",
+      "curriculum map"
+    ],
+    "skills": [
+      "ruun-v11-occupational-task",
+      "ruun-v11-curriculum-map",
+      "ruun-v11-crosswalk"
+    ]
+  },
+  {
+    "id": "v11-knowledge",
+    "terms": [
+      "sistematik derleme",
+      "systematic review",
+      "meta-analysis",
+      "meta analiz"
+    ],
+    "skills": [
+      "ruun-v11-systematic-review",
+      "ruun-v11-meta-analysis"
+    ]
+  }
+]

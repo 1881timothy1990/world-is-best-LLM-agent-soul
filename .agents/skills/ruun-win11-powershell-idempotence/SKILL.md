@@ -1,0 +1,24 @@
+---
+name: ruun-win11-powershell-idempotence
+description: "PowerShell tweak otomasyonu: ilgili görevde kanıt, uygulama ve doğrulama akışı."
+---
+
+# PowerShell tweak otomasyonu
+
+## Uygulama
+Read-only inventory, ShouldProcess/WhatIf, açık parametreler, typed values, error handling, audit ve ters işlem planı yaz; admin elevation gereksinimini ayır.
+
+## Doğrulama ve teslim
+Pester testleri, dry-run, iki kez çalıştırma, kısmi hata ve rollback.
+Kanıtı, varsayımı, gerçek test sonucu (PASS/FAIL/BLOCKED/NOT RUN), açık riskleri ve gerekiyorsa geri alma yolunu raporla.
+
+## Güvenlik ve kapsam
+Gerçek Windows cihazına otomatik işlem yapma. Değişiklik öncesi build/edition/donanım, yetki, yedek ve rollback doğrula. Defender, Secure Boot, BitLocker, güncelleme ve kurtarma işlevlerini performans bahanesiyle devre dışı bırakma.
+
+## Kaynak başlangıç noktaları
+- https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information
+- https://learn.microsoft.com/windows-hardware/test/wpt/
+- https://learn.microsoft.com/sysinternals/
+- https://learn.microsoft.com/en-us/windows/security/operating-system-security/device-management/windows-security-configuration-framework/get-support-for-security-baselines
+
+Kaynaklar kategori referansıdır; her işlem ve API için ilgili güncel birincil belgeyi ayrıca kontrol et.

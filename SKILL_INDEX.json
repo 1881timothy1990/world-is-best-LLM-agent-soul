@@ -1,0 +1,6342 @@
+[
+  {
+    "name": "ruun-codebase-reconnaissance-codebase-mapping",
+    "title": "Codebase reconnaissance / codebase mapping",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.1 Codebase reconnaissance / codebase mapping",
+    "path": ".agents/skills/ruun-codebase-reconnaissance-codebase-mapping/SKILL.md"
+  },
+  {
+    "name": "ruun-requirements-specification-plan",
+    "title": "Requirements → specification → plan",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.2 Requirements → specification → plan",
+    "path": ".agents/skills/ruun-requirements-specification-plan/SKILL.md"
+  },
+  {
+    "name": "ruun-spec-driven-development",
+    "title": "Spec-driven development",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.3 Spec-driven development",
+    "path": ".agents/skills/ruun-spec-driven-development/SKILL.md"
+  },
+  {
+    "name": "ruun-test-driven-development-tdd",
+    "title": "Test-driven development (TDD)",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.4 Test-driven development (TDD)",
+    "path": ".agents/skills/ruun-test-driven-development-tdd/SKILL.md"
+  },
+  {
+    "name": "ruun-feature-implementation",
+    "title": "Feature implementation",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.5 Feature implementation",
+    "path": ".agents/skills/ruun-feature-implementation/SKILL.md"
+  },
+  {
+    "name": "ruun-code-review",
+    "title": "Code review",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.6 Code review",
+    "path": ".agents/skills/ruun-code-review/SKILL.md"
+  },
+  {
+    "name": "ruun-refactoring",
+    "title": "Refactoring",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.7 Refactoring",
+    "path": ".agents/skills/ruun-refactoring/SKILL.md"
+  },
+  {
+    "name": "ruun-api-and-protocol-design",
+    "title": "API and protocol design",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.8 API and protocol design",
+    "path": ".agents/skills/ruun-api-and-protocol-design/SKILL.md"
+  },
+  {
+    "name": "ruun-error-handling-resilience",
+    "title": "Error handling / resilience",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.9 Error handling / resilience",
+    "path": ".agents/skills/ruun-error-handling-resilience/SKILL.md"
+  },
+  {
+    "name": "ruun-dependency-and-package-management",
+    "title": "Dependency and package management",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.10 Dependency and package management",
+    "path": ".agents/skills/ruun-dependency-and-package-management/SKILL.md"
+  },
+  {
+    "name": "ruun-git-and-collaboration",
+    "title": "Git and collaboration",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.11 Git and collaboration",
+    "path": ".agents/skills/ruun-git-and-collaboration/SKILL.md"
+  },
+  {
+    "name": "ruun-compiler-language-tooling-and-build-systems",
+    "title": "Compiler, language tooling and build systems",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.12 Compiler, language tooling and build systems",
+    "path": ".agents/skills/ruun-compiler-language-tooling-and-build-systems/SKILL.md"
+  },
+  {
+    "name": "ruun-diller-ve-paradigmalara-gore-kapsam",
+    "title": "Diller ve paradigmalara göre kapsam",
+    "category": "software",
+    "origin": "v4",
+    "source_heading": "4.13 Diller ve paradigmalara göre kapsam",
+    "path": ".agents/skills/ruun-diller-ve-paradigmalara-gore-kapsam/SKILL.md"
+  },
+  {
+    "name": "ruun-systematic-debugging",
+    "title": "Systematic debugging",
+    "category": "debugging",
+    "origin": "v4",
+    "source_heading": "5.1 Systematic debugging",
+    "path": ".agents/skills/ruun-systematic-debugging/SKILL.md"
+  },
+  {
+    "name": "ruun-root-cause-analysis",
+    "title": "Root-cause analysis",
+    "category": "debugging",
+    "origin": "v4",
+    "source_heading": "5.2 Root-cause analysis",
+    "path": ".agents/skills/ruun-root-cause-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-crash-dump-and-memory-forensics",
+    "title": "Crash, dump and memory forensics",
+    "category": "debugging",
+    "origin": "v4",
+    "source_heading": "5.3 Crash, dump and memory forensics",
+    "path": ".agents/skills/ruun-crash-dump-and-memory-forensics/SKILL.md"
+  },
+  {
+    "name": "ruun-os-and-kernel-internals",
+    "title": "OS and kernel internals",
+    "category": "debugging",
+    "origin": "v4",
+    "source_heading": "5.4 OS and kernel internals",
+    "path": ".agents/skills/ruun-os-and-kernel-internals/SKILL.md"
+  },
+  {
+    "name": "ruun-performance-engineering",
+    "title": "Performance engineering",
+    "category": "debugging",
+    "origin": "v4",
+    "source_heading": "5.5 Performance engineering",
+    "path": ".agents/skills/ruun-performance-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-reliability-and-incident-response",
+    "title": "Reliability and incident response",
+    "category": "debugging",
+    "origin": "v4",
+    "source_heading": "5.6 Reliability and incident response",
+    "path": ".agents/skills/ruun-reliability-and-incident-response/SKILL.md"
+  },
+  {
+    "name": "ruun-windows-linux-tuning-discipline",
+    "title": "Windows/Linux tuning discipline",
+    "category": "debugging",
+    "origin": "v4",
+    "source_heading": "5.7 Windows/Linux tuning discipline",
+    "path": ".agents/skills/ruun-windows-linux-tuning-discipline/SKILL.md"
+  },
+  {
+    "name": "ruun-threat-modeling",
+    "title": "Threat modeling",
+    "category": "security",
+    "origin": "v4",
+    "source_heading": "6.1 Threat modeling",
+    "path": ".agents/skills/ruun-threat-modeling/SKILL.md"
+  },
+  {
+    "name": "ruun-web-api-security",
+    "title": "Web/API security",
+    "category": "security",
+    "origin": "v4",
+    "source_heading": "6.2 Web/API security",
+    "path": ".agents/skills/ruun-web-api-security/SKILL.md"
+  },
+  {
+    "name": "ruun-network-security",
+    "title": "Network security",
+    "category": "security",
+    "origin": "v4",
+    "source_heading": "6.3 Network security",
+    "path": ".agents/skills/ruun-network-security/SKILL.md"
+  },
+  {
+    "name": "ruun-reverse-engineering-izinli",
+    "title": "Reverse engineering (izinli)",
+    "category": "security",
+    "origin": "v4",
+    "source_heading": "6.4 Reverse engineering (izinli)",
+    "path": ".agents/skills/ruun-reverse-engineering-izinli/SKILL.md"
+  },
+  {
+    "name": "ruun-malware-analysis-and-forensics",
+    "title": "Malware analysis and forensics",
+    "category": "security",
+    "origin": "v4",
+    "source_heading": "6.5 Malware analysis and forensics",
+    "path": ".agents/skills/ruun-malware-analysis-and-forensics/SKILL.md"
+  },
+  {
+    "name": "ruun-vulnerability-management",
+    "title": "Vulnerability management",
+    "category": "security",
+    "origin": "v4",
+    "source_heading": "6.6 Vulnerability management",
+    "path": ".agents/skills/ruun-vulnerability-management/SKILL.md"
+  },
+  {
+    "name": "ruun-secure-coding",
+    "title": "Secure coding",
+    "category": "security",
+    "origin": "v4",
+    "source_heading": "6.7 Secure coding",
+    "path": ".agents/skills/ruun-secure-coding/SKILL.md"
+  },
+  {
+    "name": "ruun-ml-foundations",
+    "title": "ML foundations",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.1 ML foundations",
+    "path": ".agents/skills/ruun-ml-foundations/SKILL.md"
+  },
+  {
+    "name": "ruun-model-families",
+    "title": "Model families",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.2 Model families",
+    "path": ".agents/skills/ruun-model-families/SKILL.md"
+  },
+  {
+    "name": "ruun-llm-application-engineering",
+    "title": "LLM application engineering",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.3 LLM application engineering",
+    "path": ".agents/skills/ruun-llm-application-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-rag-and-knowledge-systems",
+    "title": "RAG and knowledge systems",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.4 RAG and knowledge systems",
+    "path": ".agents/skills/ruun-rag-and-knowledge-systems/SKILL.md"
+  },
+  {
+    "name": "ruun-fine-tuning-and-model-adaptation",
+    "title": "Fine-tuning and model adaptation",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.5 Fine-tuning and model adaptation",
+    "path": ".agents/skills/ruun-fine-tuning-and-model-adaptation/SKILL.md"
+  },
+  {
+    "name": "ruun-inference-and-serving",
+    "title": "Inference and serving",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.6 Inference and serving",
+    "path": ".agents/skills/ruun-inference-and-serving/SKILL.md"
+  },
+  {
+    "name": "ruun-evaluation-science",
+    "title": "Evaluation science",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.7 Evaluation science",
+    "path": ".agents/skills/ruun-evaluation-science/SKILL.md"
+  },
+  {
+    "name": "ruun-agent-lifecycle",
+    "title": "Agent lifecycle",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.8 Agent lifecycle",
+    "path": ".agents/skills/ruun-agent-lifecycle/SKILL.md"
+  },
+  {
+    "name": "ruun-agent-patterns",
+    "title": "Agent patterns",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.9 Agent patterns",
+    "path": ".agents/skills/ruun-agent-patterns/SKILL.md"
+  },
+  {
+    "name": "ruun-context-engineering",
+    "title": "Context engineering",
+    "category": "ai",
+    "origin": "v4",
+    "source_heading": "7.10 Context engineering",
+    "path": ".agents/skills/ruun-context-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-product-discovery",
+    "title": "Product discovery",
+    "category": "product-communication",
+    "origin": "v4",
+    "source_heading": "Product discovery",
+    "path": ".agents/skills/ruun-product-discovery/SKILL.md"
+  },
+  {
+    "name": "ruun-product-planning",
+    "title": "Product planning",
+    "category": "product-communication",
+    "origin": "v4",
+    "source_heading": "Product planning",
+    "path": ".agents/skills/ruun-product-planning/SKILL.md"
+  },
+  {
+    "name": "ruun-project-management",
+    "title": "Project management",
+    "category": "product-communication",
+    "origin": "v4",
+    "source_heading": "Project management",
+    "path": ".agents/skills/ruun-project-management/SKILL.md"
+  },
+  {
+    "name": "ruun-ux-design-systems",
+    "title": "UX/design systems",
+    "category": "product-communication",
+    "origin": "v4",
+    "source_heading": "UX/design systems",
+    "path": ".agents/skills/ruun-ux-design-systems/SKILL.md"
+  },
+  {
+    "name": "ruun-technical-writing",
+    "title": "Technical writing",
+    "category": "product-communication",
+    "origin": "v4",
+    "source_heading": "Technical writing",
+    "path": ".agents/skills/ruun-technical-writing/SKILL.md"
+  },
+  {
+    "name": "ruun-communication",
+    "title": "Communication",
+    "category": "product-communication",
+    "origin": "v4",
+    "source_heading": "Communication",
+    "path": ".agents/skills/ruun-communication/SKILL.md"
+  },
+  {
+    "name": "ruun-business-and-operations",
+    "title": "Business and operations",
+    "category": "product-communication",
+    "origin": "v4",
+    "source_heading": "Business and operations",
+    "path": ".agents/skills/ruun-business-and-operations/SKILL.md"
+  },
+  {
+    "name": "ruun-tasarim-probleminden-gereksinime",
+    "title": "Tasarım probleminden gereksinime",
+    "category": "mechanical",
+    "origin": "v4",
+    "source_heading": "22.1 Tasarım probleminden gereksinime",
+    "path": ".agents/skills/ruun-tasarim-probleminden-gereksinime/SKILL.md"
+  },
+  {
+    "name": "ruun-cad-ve-parametrik-modelleme",
+    "title": "CAD ve parametrik modelleme",
+    "category": "mechanical",
+    "origin": "v4",
+    "source_heading": "22.2 CAD ve parametrik modelleme",
+    "path": ".agents/skills/ruun-cad-ve-parametrik-modelleme/SKILL.md"
+  },
+  {
+    "name": "ruun-makine-elemanlari-ve-mukavemet",
+    "title": "Makine elemanları ve mukavemet",
+    "category": "mechanical",
+    "origin": "v4",
+    "source_heading": "22.3 Makine elemanları ve mukavemet",
+    "path": ".agents/skills/ruun-makine-elemanlari-ve-mukavemet/SKILL.md"
+  },
+  {
+    "name": "ruun-fea-fem-sonlu-eleman-analizi",
+    "title": "FEA / FEM — sonlu eleman analizi",
+    "category": "mechanical",
+    "origin": "v4",
+    "source_heading": "22.4 FEA / FEM — sonlu eleman analizi",
+    "path": ".agents/skills/ruun-fea-fem-sonlu-eleman-analizi/SKILL.md"
+  },
+  {
+    "name": "ruun-cfd-hesaplamali-akiskanlar-dinamigi",
+    "title": "CFD — hesaplamalı akışkanlar dinamiği",
+    "category": "mechanical",
+    "origin": "v4",
+    "source_heading": "22.5 CFD — hesaplamalı akışkanlar dinamiği",
+    "path": ".agents/skills/ruun-cfd-hesaplamali-akiskanlar-dinamigi/SKILL.md"
+  },
+  {
+    "name": "ruun-tolerans-gd-t-ve-olcum-sistemi",
+    "title": "Tolerans, GD&T ve ölçüm sistemi",
+    "category": "mechanical",
+    "origin": "v4",
+    "source_heading": "22.6 Tolerans, GD&T ve ölçüm sistemi",
+    "path": ".agents/skills/ruun-tolerans-gd-t-ve-olcum-sistemi/SKILL.md"
+  },
+  {
+    "name": "ruun-uretim-ve-imalat-muhendisligi",
+    "title": "Üretim ve imalat mühendisliği",
+    "category": "mechanical",
+    "origin": "v4",
+    "source_heading": "22.7 Üretim ve imalat mühendisliği",
+    "path": ".agents/skills/ruun-uretim-ve-imalat-muhendisligi/SKILL.md"
+  },
+  {
+    "name": "ruun-mekanik-tasarim-ciktilari",
+    "title": "Mekanik tasarım çıktıları",
+    "category": "mechanical",
+    "origin": "v4",
+    "source_heading": "22.8 Mekanik tasarım çıktıları",
+    "path": ".agents/skills/ruun-mekanik-tasarim-ciktilari/SKILL.md"
+  },
+  {
+    "name": "ruun-proses-sistemini-anlama",
+    "title": "Proses sistemini anlama",
+    "category": "process-energy",
+    "origin": "v4",
+    "source_heading": "23.1 Proses sistemini anlama",
+    "path": ".agents/skills/ruun-proses-sistemini-anlama/SKILL.md"
+  },
+  {
+    "name": "ruun-termodinamik-model-ve-property-secimi",
+    "title": "Termodinamik model ve property seçimi",
+    "category": "process-energy",
+    "origin": "v4",
+    "source_heading": "23.2 Termodinamik model ve property seçimi",
+    "path": ".agents/skills/ruun-termodinamik-model-ve-property-secimi/SKILL.md"
+  },
+  {
+    "name": "ruun-akis-ve-ekipman-hesabi",
+    "title": "Akış ve ekipman hesabı",
+    "category": "process-energy",
+    "origin": "v4",
+    "source_heading": "23.3 Akış ve ekipman hesabı",
+    "path": ".agents/skills/ruun-akis-ve-ekipman-hesabi/SKILL.md"
+  },
+  {
+    "name": "ruun-reaktor-ve-ayirma-islemleri",
+    "title": "Reaktör ve ayırma işlemleri",
+    "category": "process-energy",
+    "origin": "v4",
+    "source_heading": "23.4 Reaktör ve ayırma işlemleri",
+    "path": ".agents/skills/ruun-reaktor-ve-ayirma-islemleri/SKILL.md"
+  },
+  {
+    "name": "ruun-relief-safety-instrumented-systems-ve-proses-emniyeti",
+    "title": "Relief, safety instrumented systems ve proses emniyeti",
+    "category": "process-energy",
+    "origin": "v4",
+    "source_heading": "23.5 Relief, safety instrumented systems ve proses emniyeti",
+    "path": ".agents/skills/ruun-relief-safety-instrumented-systems-ve-proses-emniyeti/SKILL.md"
+  },
+  {
+    "name": "ruun-once-mevzuat-ve-tasarim-esasi",
+    "title": "Önce mevzuat ve tasarım esası",
+    "category": "civil",
+    "origin": "v4",
+    "source_heading": "24.1 Önce mevzuat ve tasarım esası",
+    "path": ".agents/skills/ruun-once-mevzuat-ve-tasarim-esasi/SKILL.md"
+  },
+  {
+    "name": "ruun-yuk-yolu-ve-yapi-analizi",
+    "title": "Yük yolu ve yapı analizi",
+    "category": "civil",
+    "origin": "v4",
+    "source_heading": "24.2 Yük yolu ve yapı analizi",
+    "path": ".agents/skills/ruun-yuk-yolu-ve-yapi-analizi/SKILL.md"
+  },
+  {
+    "name": "ruun-betonarme-ve-donati-detaylandirma",
+    "title": "Betonarme ve donatı detaylandırma",
+    "category": "civil",
+    "origin": "v4",
+    "source_heading": "24.3 Betonarme ve donatı detaylandırma",
+    "path": ".agents/skills/ruun-betonarme-ve-donati-detaylandirma/SKILL.md"
+  },
+  {
+    "name": "ruun-celik-geoteknik-ve-altyapi",
+    "title": "Çelik, geoteknik ve altyapı",
+    "category": "civil",
+    "origin": "v4",
+    "source_heading": "24.4 Çelik, geoteknik ve altyapı",
+    "path": ".agents/skills/ruun-celik-geoteknik-ve-altyapi/SKILL.md"
+  },
+  {
+    "name": "ruun-bim-ve-cizim-incelemesi",
+    "title": "BIM ve çizim incelemesi",
+    "category": "civil",
+    "origin": "v4",
+    "source_heading": "24.5 BIM ve çizim incelemesi",
+    "path": ".agents/skills/ruun-bim-ve-cizim-incelemesi/SKILL.md"
+  },
+  {
+    "name": "ruun-datasheet-ve-komponent-secimi",
+    "title": "Datasheet ve komponent seçimi",
+    "category": "electronics",
+    "origin": "v4",
+    "source_heading": "25.1 Datasheet ve komponent seçimi",
+    "path": ".agents/skills/ruun-datasheet-ve-komponent-secimi/SKILL.md"
+  },
+  {
+    "name": "ruun-devre-analizi-ve-worst-case",
+    "title": "Devre analizi ve worst-case",
+    "category": "electronics",
+    "origin": "v4",
+    "source_heading": "25.2 Devre analizi ve worst-case",
+    "path": ".agents/skills/ruun-devre-analizi-ve-worst-case/SKILL.md"
+  },
+  {
+    "name": "ruun-pcb-layout-si-pi-ve-emc",
+    "title": "PCB layout, SI/PI ve EMC",
+    "category": "electronics",
+    "origin": "v4",
+    "source_heading": "25.3 PCB layout, SI/PI ve EMC",
+    "path": ".agents/skills/ruun-pcb-layout-si-pi-ve-emc/SKILL.md"
+  },
+  {
+    "name": "ruun-olcum-ve-donanim-hata-ayiklama",
+    "title": "Ölçüm ve donanım hata ayıklama",
+    "category": "electronics",
+    "origin": "v4",
+    "source_heading": "25.4 Ölçüm ve donanım hata ayıklama",
+    "path": ".agents/skills/ruun-olcum-ve-donanim-hata-ayiklama/SKILL.md"
+  },
+  {
+    "name": "ruun-guc-elektronigi-ve-enerji-depolama",
+    "title": "Güç elektroniği ve enerji depolama",
+    "category": "electronics",
+    "origin": "v4",
+    "source_heading": "25.5 Güç elektroniği ve enerji depolama",
+    "path": ".agents/skills/ruun-guc-elektronigi-ve-enerji-depolama/SKILL.md"
+  },
+  {
+    "name": "ruun-havacilik-sistemleri-icin-calisma-modu",
+    "title": "Havacılık sistemleri için çalışma modu",
+    "category": "aerospace",
+    "origin": "v4",
+    "source_heading": "26.1 Havacılık sistemleri için çalışma modu",
+    "path": ".agents/skills/ruun-havacilik-sistemleri-icin-calisma-modu/SKILL.md"
+  },
+  {
+    "name": "ruun-aerodinamik-ve-ucus-mekanigi",
+    "title": "Aerodinamik ve uçuş mekaniği",
+    "category": "aerospace",
+    "origin": "v4",
+    "source_heading": "26.2 Aerodinamik ve uçuş mekaniği",
+    "path": ".agents/skills/ruun-aerodinamik-ve-ucus-mekanigi/SKILL.md"
+  },
+  {
+    "name": "ruun-structures-propulsion-gnc-ve-avionics",
+    "title": "Structures, propulsion, GNC ve avionics",
+    "category": "aerospace",
+    "origin": "v4",
+    "source_heading": "26.3 Structures, propulsion, GNC ve avionics",
+    "path": ".agents/skills/ruun-structures-propulsion-gnc-ve-avionics/SKILL.md"
+  },
+  {
+    "name": "ruun-sertifikasyon-ve-standart-kullanimi",
+    "title": "Sertifikasyon ve standart kullanımı",
+    "category": "aerospace",
+    "origin": "v4",
+    "source_heading": "26.4 Sertifikasyon ve standart kullanımı",
+    "path": ".agents/skills/ruun-sertifikasyon-ve-standart-kullanimi/SKILL.md"
+  },
+  {
+    "name": "ruun-arac-sistemi-ve-dinamikleri",
+    "title": "Araç sistemi ve dinamikleri",
+    "category": "automotive",
+    "origin": "v4",
+    "source_heading": "27.1 Araç sistemi ve dinamikleri",
+    "path": ".agents/skills/ruun-arac-sistemi-ve-dinamikleri/SKILL.md"
+  },
+  {
+    "name": "ruun-elektrikli-arac-ve-batarya-sistemi",
+    "title": "Elektrikli araç ve batarya sistemi",
+    "category": "automotive",
+    "origin": "v4",
+    "source_heading": "27.2 Elektrikli araç ve batarya sistemi",
+    "path": ".agents/skills/ruun-elektrikli-arac-ve-batarya-sistemi/SKILL.md"
+  },
+  {
+    "name": "ruun-ecu-aglar-ve-functional-safety",
+    "title": "ECU, ağlar ve functional safety",
+    "category": "automotive",
+    "origin": "v4",
+    "source_heading": "27.3 ECU, ağlar ve functional safety",
+    "path": ".agents/skills/ruun-ecu-aglar-ve-functional-safety/SKILL.md"
+  },
+  {
+    "name": "ruun-kontrol-sistemi-modelleme",
+    "title": "Kontrol sistemi modelleme",
+    "category": "robotics",
+    "origin": "v4",
+    "source_heading": "28.1 Kontrol sistemi modelleme",
+    "path": ".agents/skills/ruun-kontrol-sistemi-modelleme/SKILL.md"
+  },
+  {
+    "name": "ruun-plc-scada-ve-endustriyel-kontrol",
+    "title": "PLC, SCADA ve endüstriyel kontrol",
+    "category": "robotics",
+    "origin": "v4",
+    "source_heading": "28.2 PLC, SCADA ve endüstriyel kontrol",
+    "path": ".agents/skills/ruun-plc-scada-ve-endustriyel-kontrol/SKILL.md"
+  },
+  {
+    "name": "ruun-robotik-ve-mekatronik",
+    "title": "Robotik ve mekatronik",
+    "category": "robotics",
+    "origin": "v4",
+    "source_heading": "28.3 Robotik ve mekatronik",
+    "path": ".agents/skills/ruun-robotik-ve-mekatronik/SKILL.md"
+  },
+  {
+    "name": "ruun-requirements-ve-architecture",
+    "title": "Requirements ve architecture",
+    "category": "systems",
+    "origin": "v4",
+    "source_heading": "29.1 Requirements ve architecture",
+    "path": ".agents/skills/ruun-requirements-ve-architecture/SKILL.md"
+  },
+  {
+    "name": "ruun-verification-validation-v-v",
+    "title": "Verification & Validation (V&V)",
+    "category": "systems",
+    "origin": "v4",
+    "source_heading": "29.2 Verification & Validation (V&V)",
+    "path": ".agents/skills/ruun-verification-validation-v-v/SKILL.md"
+  },
+  {
+    "name": "ruun-fmea-fmeca-fta-hazop",
+    "title": "FMEA / FMECA / FTA / HAZOP",
+    "category": "systems",
+    "origin": "v4",
+    "source_heading": "29.3 FMEA / FMECA / FTA / HAZOP",
+    "path": ".agents/skills/ruun-fmea-fmeca-fta-hazop/SKILL.md"
+  },
+  {
+    "name": "ruun-reliability-maintainability-ve-quality",
+    "title": "Reliability, maintainability ve quality",
+    "category": "systems",
+    "origin": "v4",
+    "source_heading": "29.4 Reliability, maintainability ve quality",
+    "path": ".agents/skills/ruun-reliability-maintainability-ve-quality/SKILL.md"
+  },
+  {
+    "name": "ruun-sayisal-dogruluk-onceligi",
+    "title": "Sayısal doğruluk önceliği",
+    "category": "scientific-computing",
+    "origin": "v4",
+    "source_heading": "30.1 Sayısal doğruluk önceliği",
+    "path": ".agents/skills/ruun-sayisal-dogruluk-onceligi/SKILL.md"
+  },
+  {
+    "name": "ruun-numerical-methods-ve-stability",
+    "title": "Numerical methods ve stability",
+    "category": "scientific-computing",
+    "origin": "v4",
+    "source_heading": "30.2 Numerical methods ve stability",
+    "path": ".agents/skills/ruun-numerical-methods-ve-stability/SKILL.md"
+  },
+  {
+    "name": "ruun-research-software-engineering",
+    "title": "Research software engineering",
+    "category": "scientific-computing",
+    "origin": "v4",
+    "source_heading": "30.3 Research software engineering",
+    "path": ".agents/skills/ruun-research-software-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-systematic-literature-review",
+    "title": "Systematic literature review",
+    "category": "research",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-systematic-literature-review/SKILL.md"
+  },
+  {
+    "name": "ruun-fact-checking-and-claim-verification",
+    "title": "Fact checking and claim verification",
+    "category": "research",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-fact-checking-and-claim-verification/SKILL.md"
+  },
+  {
+    "name": "ruun-historical-and-archival-research",
+    "title": "Historical and archival research",
+    "category": "research",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-historical-and-archival-research/SKILL.md"
+  },
+  {
+    "name": "ruun-competitive-intelligence",
+    "title": "Competitive intelligence",
+    "category": "research",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-competitive-intelligence/SKILL.md"
+  },
+  {
+    "name": "ruun-forecasting-and-scenario-analysis",
+    "title": "Forecasting and scenario analysis",
+    "category": "research",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-forecasting-and-scenario-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-geospatial-analysis",
+    "title": "Geospatial analysis",
+    "category": "research",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-geospatial-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-exploratory-data-analysis",
+    "title": "Exploratory data analysis",
+    "category": "data",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-exploratory-data-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-causal-inference-and-experiments",
+    "title": "Causal inference and experiments",
+    "category": "data",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-causal-inference-and-experiments/SKILL.md"
+  },
+  {
+    "name": "ruun-spreadsheet-modeling",
+    "title": "Spreadsheet modeling",
+    "category": "data",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-spreadsheet-modeling/SKILL.md"
+  },
+  {
+    "name": "ruun-data-visualization-and-dashboards",
+    "title": "Data visualization and dashboards",
+    "category": "data",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-data-visualization-and-dashboards/SKILL.md"
+  },
+  {
+    "name": "ruun-time-series-analysis",
+    "title": "Time series analysis",
+    "category": "data",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-time-series-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-scientific-critical-thinking",
+    "title": "Scientific critical thinking",
+    "category": "science",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-scientific-critical-thinking/SKILL.md"
+  },
+  {
+    "name": "ruun-bioinformatics-analysis",
+    "title": "Bioinformatics analysis",
+    "category": "science",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-bioinformatics-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-chemistry-and-materials-research",
+    "title": "Chemistry and materials research",
+    "category": "science",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-chemistry-and-materials-research/SKILL.md"
+  },
+  {
+    "name": "ruun-ecology-and-environmental-assessment",
+    "title": "Ecology and environmental assessment",
+    "category": "science",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-ecology-and-environmental-assessment/SKILL.md"
+  },
+  {
+    "name": "ruun-medical-evidence-literacy",
+    "title": "Medical evidence literacy",
+    "category": "science",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-medical-evidence-literacy/SKILL.md"
+  },
+  {
+    "name": "ruun-mathematical-proof-and-modeling",
+    "title": "Mathematical proof and modeling",
+    "category": "science",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-mathematical-proof-and-modeling/SKILL.md"
+  },
+  {
+    "name": "ruun-creative-ideation",
+    "title": "Creative ideation",
+    "category": "creative",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-creative-ideation/SKILL.md"
+  },
+  {
+    "name": "ruun-brand-identity-and-art-direction",
+    "title": "Brand identity and art direction",
+    "category": "creative",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-brand-identity-and-art-direction/SKILL.md"
+  },
+  {
+    "name": "ruun-illustration-and-concept-art",
+    "title": "Illustration and concept art",
+    "category": "creative",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-illustration-and-concept-art/SKILL.md"
+  },
+  {
+    "name": "ruun-3d-modeling-and-texturing",
+    "title": "3D modeling and texturing",
+    "category": "creative",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-3d-modeling-and-texturing/SKILL.md"
+  },
+  {
+    "name": "ruun-animation-and-motion-design",
+    "title": "Animation and motion design",
+    "category": "creative",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-animation-and-motion-design/SKILL.md"
+  },
+  {
+    "name": "ruun-video-editing-and-storytelling",
+    "title": "Video editing and storytelling",
+    "category": "creative",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-video-editing-and-storytelling/SKILL.md"
+  },
+  {
+    "name": "ruun-audio-production",
+    "title": "Audio production",
+    "category": "creative",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-audio-production/SKILL.md"
+  },
+  {
+    "name": "ruun-game-design-and-balancing",
+    "title": "Game design and balancing",
+    "category": "creative",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-game-design-and-balancing/SKILL.md"
+  },
+  {
+    "name": "ruun-narrative-and-worldbuilding",
+    "title": "Narrative and worldbuilding",
+    "category": "creative",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-narrative-and-worldbuilding/SKILL.md"
+  },
+  {
+    "name": "ruun-product-positioning",
+    "title": "Product positioning",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-product-positioning/SKILL.md"
+  },
+  {
+    "name": "ruun-seo-strategy-and-audit",
+    "title": "SEO strategy and audit",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-seo-strategy-and-audit/SKILL.md"
+  },
+  {
+    "name": "ruun-conversion-rate-optimization",
+    "title": "Conversion rate optimization",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-conversion-rate-optimization/SKILL.md"
+  },
+  {
+    "name": "ruun-paid-media-planning",
+    "title": "Paid media planning",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-paid-media-planning/SKILL.md"
+  },
+  {
+    "name": "ruun-social-media-and-content-strategy",
+    "title": "Social media and content strategy",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-social-media-and-content-strategy/SKILL.md"
+  },
+  {
+    "name": "ruun-partnerships-and-sponsorships",
+    "title": "Partnerships and sponsorships",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-partnerships-and-sponsorships/SKILL.md"
+  },
+  {
+    "name": "ruun-community-management",
+    "title": "Community management",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-community-management/SKILL.md"
+  },
+  {
+    "name": "ruun-lifecycle-and-retention",
+    "title": "Lifecycle and retention",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-lifecycle-and-retention/SKILL.md"
+  },
+  {
+    "name": "ruun-public-relations-and-crisis-communication",
+    "title": "Public relations and crisis communication",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-public-relations-and-crisis-communication/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-copywriting",
+    "title": "Marketing copywriting",
+    "category": "marketing",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-marketing-copywriting/SKILL.md"
+  },
+  {
+    "name": "ruun-business-model-and-unit-economics",
+    "title": "Business model and unit economics",
+    "category": "business",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-business-model-and-unit-economics/SKILL.md"
+  },
+  {
+    "name": "ruun-financial-planning-and-budgeting",
+    "title": "Financial planning and budgeting",
+    "category": "business",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-financial-planning-and-budgeting/SKILL.md"
+  },
+  {
+    "name": "ruun-operations-and-process-improvement",
+    "title": "Operations and process improvement",
+    "category": "business",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-operations-and-process-improvement/SKILL.md"
+  },
+  {
+    "name": "ruun-negotiation-and-stakeholder-management",
+    "title": "Negotiation and stakeholder management",
+    "category": "business",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-negotiation-and-stakeholder-management/SKILL.md"
+  },
+  {
+    "name": "ruun-hiring-and-career-development",
+    "title": "Hiring and career development",
+    "category": "business",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-hiring-and-career-development/SKILL.md"
+  },
+  {
+    "name": "ruun-legal-and-regulatory-research",
+    "title": "Legal and regulatory research",
+    "category": "business",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-legal-and-regulatory-research/SKILL.md"
+  },
+  {
+    "name": "ruun-supply-chain-and-procurement",
+    "title": "Supply chain and procurement",
+    "category": "business",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-supply-chain-and-procurement/SKILL.md"
+  },
+  {
+    "name": "ruun-translation-and-localization",
+    "title": "Translation and localization",
+    "category": "communication",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-translation-and-localization/SKILL.md"
+  },
+  {
+    "name": "ruun-professional-editing",
+    "title": "Professional editing",
+    "category": "communication",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-professional-editing/SKILL.md"
+  },
+  {
+    "name": "ruun-presentation-storytelling",
+    "title": "Presentation storytelling",
+    "category": "communication",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-presentation-storytelling/SKILL.md"
+  },
+  {
+    "name": "ruun-technical-documentation-and-tutorials",
+    "title": "Technical documentation and tutorials",
+    "category": "communication",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-technical-documentation-and-tutorials/SKILL.md"
+  },
+  {
+    "name": "ruun-curriculum-and-lesson-design",
+    "title": "Curriculum and lesson design",
+    "category": "education",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-curriculum-and-lesson-design/SKILL.md"
+  },
+  {
+    "name": "ruun-tutoring-and-assessment",
+    "title": "Tutoring and assessment",
+    "category": "education",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-tutoring-and-assessment/SKILL.md"
+  },
+  {
+    "name": "ruun-accessibility-and-inclusive-design",
+    "title": "Accessibility and inclusive design",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-accessibility-and-inclusive-design/SKILL.md"
+  },
+  {
+    "name": "ruun-web-performance-and-core-web-vitals",
+    "title": "Web performance and Core Web Vitals",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-web-performance-and-core-web-vitals/SKILL.md"
+  },
+  {
+    "name": "ruun-observability-instrumentation",
+    "title": "Observability instrumentation",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-observability-instrumentation/SKILL.md"
+  },
+  {
+    "name": "ruun-database-query-optimization",
+    "title": "Database query optimization",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-database-query-optimization/SKILL.md"
+  },
+  {
+    "name": "ruun-cloud-cost-and-capacity",
+    "title": "Cloud cost and capacity",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-cloud-cost-and-capacity/SKILL.md"
+  },
+  {
+    "name": "ruun-game-performance-profiling",
+    "title": "Game performance profiling",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-game-performance-profiling/SKILL.md"
+  },
+  {
+    "name": "ruun-software-supply-chain-audit",
+    "title": "Software supply chain audit",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-software-supply-chain-audit/SKILL.md"
+  },
+  {
+    "name": "ruun-skill-discovery-and-evaluation",
+    "title": "Skill discovery and evaluation",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-skill-discovery-and-evaluation/SKILL.md"
+  },
+  {
+    "name": "ruun-agent-prompt-and-context-security",
+    "title": "Agent prompt and context security",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-agent-prompt-and-context-security/SKILL.md"
+  },
+  {
+    "name": "ruun-browser-and-ui-quality-assurance",
+    "title": "Browser and UI quality assurance",
+    "category": "software-extension",
+    "origin": "v5-original",
+    "source_heading": "",
+    "path": ".agents/skills/ruun-browser-and-ui-quality-assurance/SKILL.md"
+  },
+  {
+    "name": "ruun-intent-extraction",
+    "title": "İstek ve hedef çözümleme",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-intent-extraction/SKILL.md"
+  },
+  {
+    "name": "ruun-constraint-analysis",
+    "title": "Kısıt ve varsayım analizi",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-constraint-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-problem-decomposition",
+    "title": "Problem ayrıştırma",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-problem-decomposition/SKILL.md"
+  },
+  {
+    "name": "ruun-concept-mapping",
+    "title": "Kavram ve mekanizma haritalama",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-concept-mapping/SKILL.md"
+  },
+  {
+    "name": "ruun-ambiguity-resolution",
+    "title": "Belirsizlik çözümü",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-ambiguity-resolution/SKILL.md"
+  },
+  {
+    "name": "ruun-counterexample-analysis",
+    "title": "Karşı örnek ve yanlışlama",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-counterexample-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-decision-matrix",
+    "title": "Çok ölçütlü karar",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-decision-matrix/SKILL.md"
+  },
+  {
+    "name": "ruun-mental-model-check",
+    "title": "Zihinsel model doğrulama",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-mental-model-check/SKILL.md"
+  },
+  {
+    "name": "ruun-context-reconciliation",
+    "title": "Bağlam uzlaştırma",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-context-reconciliation/SKILL.md"
+  },
+  {
+    "name": "ruun-uncertainty-calibration",
+    "title": "Belirsizlik kalibrasyonu",
+    "category": "Anlama ve muhakeme",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-uncertainty-calibration/SKILL.md"
+  },
+  {
+    "name": "ruun-search-query-design",
+    "title": "Araştırma sorgusu tasarımı",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-search-query-design/SKILL.md"
+  },
+  {
+    "name": "ruun-primary-source-tracing",
+    "title": "Birincil kaynağa ulaşma",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-primary-source-tracing/SKILL.md"
+  },
+  {
+    "name": "ruun-citation-audit",
+    "title": "Atıf denetimi",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-citation-audit/SKILL.md"
+  },
+  {
+    "name": "ruun-contradiction-resolution",
+    "title": "Çelişkili kaynak çözümü",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-contradiction-resolution/SKILL.md"
+  },
+  {
+    "name": "ruun-research-gap-analysis",
+    "title": "Araştırma boşluğu",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-research-gap-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-evidence-synthesis",
+    "title": "Kanıt sentezi",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-evidence-synthesis/SKILL.md"
+  },
+  {
+    "name": "ruun-source-reproducibility",
+    "title": "Kaynak yeniden üretilebilirliği",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-source-reproducibility/SKILL.md"
+  },
+  {
+    "name": "ruun-standards-version-audit",
+    "title": "Standart ve sürüm denetimi",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-standards-version-audit/SKILL.md"
+  },
+  {
+    "name": "ruun-technical-benchmark-research",
+    "title": "Benchmark araştırması",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-technical-benchmark-research/SKILL.md"
+  },
+  {
+    "name": "ruun-patent-literature-search",
+    "title": "Patent literatürü araştırması",
+    "category": "Arastirma ve kanit",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-patent-literature-search/SKILL.md"
+  },
+  {
+    "name": "ruun-hypothesis-design",
+    "title": "Bilimsel hipotez",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-hypothesis-design/SKILL.md"
+  },
+  {
+    "name": "ruun-experimental-design",
+    "title": "Deney tasarımı",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-experimental-design/SKILL.md"
+  },
+  {
+    "name": "ruun-statistical-inference",
+    "title": "İstatistiksel çıkarım",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-statistical-inference/SKILL.md"
+  },
+  {
+    "name": "ruun-power-analysis",
+    "title": "İstatistiksel güç",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-power-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-bayesian-modeling",
+    "title": "Bayesçi modelleme",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-bayesian-modeling/SKILL.md"
+  },
+  {
+    "name": "ruun-meta-analysis",
+    "title": "Meta analiz",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-meta-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-measurement-uncertainty",
+    "title": "Ölçüm belirsizliği",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-measurement-uncertainty/SKILL.md"
+  },
+  {
+    "name": "ruun-dimensional-analysis",
+    "title": "Boyut analizi",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-dimensional-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-linear-algebra",
+    "title": "Lineer cebir",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-linear-algebra/SKILL.md"
+  },
+  {
+    "name": "ruun-optimization-methods",
+    "title": "Optimizasyon",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-optimization-methods/SKILL.md"
+  },
+  {
+    "name": "ruun-symbolic-mathematics",
+    "title": "Sembolik matematik",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-symbolic-mathematics/SKILL.md"
+  },
+  {
+    "name": "ruun-monte-carlo",
+    "title": "Monte Carlo simülasyonu",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-monte-carlo/SKILL.md"
+  },
+  {
+    "name": "ruun-ode-pde-solvers",
+    "title": "Diferansiyel denklem çözümü",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-ode-pde-solvers/SKILL.md"
+  },
+  {
+    "name": "ruun-physics-modeling",
+    "title": "Fiziksel modelleme",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-physics-modeling/SKILL.md"
+  },
+  {
+    "name": "ruun-chemistry-computation",
+    "title": "Hesaplamalı kimya",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-chemistry-computation/SKILL.md"
+  },
+  {
+    "name": "ruun-omics-data-quality",
+    "title": "Omics veri kalitesi",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-omics-data-quality/SKILL.md"
+  },
+  {
+    "name": "ruun-reproducible-notebooks",
+    "title": "Yeniden üretilebilir notebook",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-reproducible-notebooks/SKILL.md"
+  },
+  {
+    "name": "ruun-scientific-peer-review",
+    "title": "Bilimsel hakemlik",
+    "category": "Bilim ve matematik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-scientific-peer-review/SKILL.md"
+  },
+  {
+    "name": "ruun-c-memory-safety",
+    "title": "C programlama",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-c-memory-safety/SKILL.md"
+  },
+  {
+    "name": "ruun-cpp-modern-engineering",
+    "title": "Modern C++",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-cpp-modern-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-rust-ownership",
+    "title": "Rust",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-rust-ownership/SKILL.md"
+  },
+  {
+    "name": "ruun-python-engineering",
+    "title": "Python",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-python-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-javascript-runtime",
+    "title": "JavaScript",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-javascript-runtime/SKILL.md"
+  },
+  {
+    "name": "ruun-typescript-contracts",
+    "title": "TypeScript",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-typescript-contracts/SKILL.md"
+  },
+  {
+    "name": "ruun-csharp-dotnet",
+    "title": "C# ve .NET",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-csharp-dotnet/SKILL.md"
+  },
+  {
+    "name": "ruun-java-jvm",
+    "title": "Java JVM",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-java-jvm/SKILL.md"
+  },
+  {
+    "name": "ruun-kotlin-coroutines",
+    "title": "Kotlin",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-kotlin-coroutines/SKILL.md"
+  },
+  {
+    "name": "ruun-go-concurrency",
+    "title": "Go",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-go-concurrency/SKILL.md"
+  },
+  {
+    "name": "ruun-swift-engineering",
+    "title": "Swift",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-swift-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-zig-systems",
+    "title": "Zig",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-zig-systems/SKILL.md"
+  },
+  {
+    "name": "ruun-shell-automation",
+    "title": "Shell otomasyonu",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-shell-automation/SKILL.md"
+  },
+  {
+    "name": "ruun-powershell-automation",
+    "title": "PowerShell",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-powershell-automation/SKILL.md"
+  },
+  {
+    "name": "ruun-sql-correctness",
+    "title": "SQL",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-sql-correctness/SKILL.md"
+  },
+  {
+    "name": "ruun-assembly-reading",
+    "title": "Assembly okuma",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-assembly-reading/SKILL.md"
+  },
+  {
+    "name": "ruun-functional-programming",
+    "title": "Fonksiyonel programlama",
+    "category": "Programlama dilleri",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-functional-programming/SKILL.md"
+  },
+  {
+    "name": "ruun-algorithm-selection",
+    "title": "Algoritma seçimi",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-algorithm-selection/SKILL.md"
+  },
+  {
+    "name": "ruun-data-structure-design",
+    "title": "Veri yapısı tasarımı",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-data-structure-design/SKILL.md"
+  },
+  {
+    "name": "ruun-state-machine-design",
+    "title": "Durum makinesi",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-state-machine-design/SKILL.md"
+  },
+  {
+    "name": "ruun-concurrency-design",
+    "title": "Eşzamanlılık tasarımı",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-concurrency-design/SKILL.md"
+  },
+  {
+    "name": "ruun-transaction-design",
+    "title": "Transaction tasarımı",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-transaction-design/SKILL.md"
+  },
+  {
+    "name": "ruun-idempotency-design",
+    "title": "Idempotency",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-idempotency-design/SKILL.md"
+  },
+  {
+    "name": "ruun-distributed-consistency",
+    "title": "Dağıtık tutarlılık",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-distributed-consistency/SKILL.md"
+  },
+  {
+    "name": "ruun-schema-evolution",
+    "title": "Şema evrimi",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-schema-evolution/SKILL.md"
+  },
+  {
+    "name": "ruun-api-contract-testing",
+    "title": "API sözleşmesi",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-api-contract-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-frontend-state-management",
+    "title": "Frontend state",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-frontend-state-management/SKILL.md"
+  },
+  {
+    "name": "ruun-backend-service-design",
+    "title": "Backend servis",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-backend-service-design/SKILL.md"
+  },
+  {
+    "name": "ruun-mobile-lifecycle",
+    "title": "Mobil yaşam döngüsü",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-mobile-lifecycle/SKILL.md"
+  },
+  {
+    "name": "ruun-desktop-app-packaging",
+    "title": "Masaüstü paketleme",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-desktop-app-packaging/SKILL.md"
+  },
+  {
+    "name": "ruun-migration-planning",
+    "title": "Migration",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-migration-planning/SKILL.md"
+  },
+  {
+    "name": "ruun-legacy-characterization",
+    "title": "Legacy kod karakterizasyonu",
+    "category": "Uygulama ve mimari",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-legacy-characterization/SKILL.md"
+  },
+  {
+    "name": "ruun-acceptance-test-design",
+    "title": "Kabul testi",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-acceptance-test-design/SKILL.md"
+  },
+  {
+    "name": "ruun-boundary-value-testing",
+    "title": "Sınır değer testi",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-boundary-value-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-property-based-testing",
+    "title": "Property based test",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-property-based-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-metamorphic-testing",
+    "title": "Metamorfik test",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-metamorphic-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-differential-testing",
+    "title": "Diferansiyel test",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-differential-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-mutation-testing",
+    "title": "Mutation testi",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-mutation-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-fuzz-testing",
+    "title": "Parser fuzz testi",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-fuzz-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-integration-testing",
+    "title": "Entegrasyon testi",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-integration-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-end-to-end-testing",
+    "title": "Uçtan uca test",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-end-to-end-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-regression-test-design",
+    "title": "Regresyon testi",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-regression-test-design/SKILL.md"
+  },
+  {
+    "name": "ruun-flaky-test-triage",
+    "title": "Flaky test teşhisi",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-flaky-test-triage/SKILL.md"
+  },
+  {
+    "name": "ruun-coverage-gap-analysis",
+    "title": "Test kapsama boşluğu",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-coverage-gap-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-fault-injection",
+    "title": "Hata enjeksiyonu",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-fault-injection/SKILL.md"
+  },
+  {
+    "name": "ruun-release-verification",
+    "title": "Teslim öncesi doğrulama",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-release-verification/SKILL.md"
+  },
+  {
+    "name": "ruun-review-adversarial",
+    "title": "Eleştirel kod inceleme",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-review-adversarial/SKILL.md"
+  },
+  {
+    "name": "ruun-formal-invariants",
+    "title": "Biçimsel invariant",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-formal-invariants/SKILL.md"
+  },
+  {
+    "name": "ruun-static-analysis-triage",
+    "title": "Statik analiz triage",
+    "category": "Hata onleme ve test",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-static-analysis-triage/SKILL.md"
+  },
+  {
+    "name": "ruun-log-timeline-analysis",
+    "title": "Log zaman çizelgesi",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-log-timeline-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-stacktrace-analysis",
+    "title": "Stack trace analizi",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-stacktrace-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-minimal-reproducer",
+    "title": "Minimal reproducer",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-minimal-reproducer/SKILL.md"
+  },
+  {
+    "name": "ruun-binary-search-debug",
+    "title": "Bisect teşhisi",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-binary-search-debug/SKILL.md"
+  },
+  {
+    "name": "ruun-memory-leak-diagnosis",
+    "title": "Bellek sızıntısı",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-memory-leak-diagnosis/SKILL.md"
+  },
+  {
+    "name": "ruun-race-condition-diagnosis",
+    "title": "Race condition teşhisi",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-race-condition-diagnosis/SKILL.md"
+  },
+  {
+    "name": "ruun-deadlock-diagnosis",
+    "title": "Deadlock teşhisi",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-deadlock-diagnosis/SKILL.md"
+  },
+  {
+    "name": "ruun-cpu-profiling",
+    "title": "CPU profiling",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-cpu-profiling/SKILL.md"
+  },
+  {
+    "name": "ruun-gpu-profiling",
+    "title": "GPU profiling",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-gpu-profiling/SKILL.md"
+  },
+  {
+    "name": "ruun-io-profiling",
+    "title": "I/O profiling",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-io-profiling/SKILL.md"
+  },
+  {
+    "name": "ruun-network-latency-debug",
+    "title": "Ağ gecikmesi teşhisi",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-network-latency-debug/SKILL.md"
+  },
+  {
+    "name": "ruun-benchmark-design",
+    "title": "Benchmark tasarımı",
+    "category": "Debug ve performans",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-benchmark-design/SKILL.md"
+  },
+  {
+    "name": "ruun-re-scope-and-provenance",
+    "title": "RE kapsam ve köken",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-scope-and-provenance/SKILL.md"
+  },
+  {
+    "name": "ruun-re-binary-format",
+    "title": "Binary format analizi",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-binary-format/SKILL.md"
+  },
+  {
+    "name": "ruun-re-static-analysis",
+    "title": "Statik RE",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-static-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-re-control-flow",
+    "title": "Kontrol akışı analizi",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-control-flow/SKILL.md"
+  },
+  {
+    "name": "ruun-re-data-flow",
+    "title": "Veri akışı analizi",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-data-flow/SKILL.md"
+  },
+  {
+    "name": "ruun-re-debugger-observation",
+    "title": "Dinamik RE gözlemi",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-debugger-observation/SKILL.md"
+  },
+  {
+    "name": "ruun-re-abi-reconstruction",
+    "title": "ABI ve veri tipi çıkarımı",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-abi-reconstruction/SKILL.md"
+  },
+  {
+    "name": "ruun-re-file-format",
+    "title": "Dosya formatı çıkarımı",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-file-format/SKILL.md"
+  },
+  {
+    "name": "ruun-re-protocol-documentation",
+    "title": "Protokol dokümantasyonu",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-protocol-documentation/SKILL.md"
+  },
+  {
+    "name": "ruun-re-binary-diff",
+    "title": "Binary diff",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-binary-diff/SKILL.md"
+  },
+  {
+    "name": "ruun-re-firmware-inventory",
+    "title": "Firmware envanteri",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-firmware-inventory/SKILL.md"
+  },
+  {
+    "name": "ruun-re-decompiler-validation",
+    "title": "Decompiler doğrulama",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-decompiler-validation/SKILL.md"
+  },
+  {
+    "name": "ruun-re-malware-defensive-triage",
+    "title": "Savunma amaçlı malware triage",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-malware-defensive-triage/SKILL.md"
+  },
+  {
+    "name": "ruun-re-clean-room-spec",
+    "title": "Clean room uyumluluk",
+    "category": "Yetkili tersine muhendislik",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-re-clean-room-spec/SKILL.md"
+  },
+  {
+    "name": "ruun-compiler-diagnostics",
+    "title": "Derleyici teşhisi",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-compiler-diagnostics/SKILL.md"
+  },
+  {
+    "name": "ruun-linker-diagnostics",
+    "title": "Linker teşhisi",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-linker-diagnostics/SKILL.md"
+  },
+  {
+    "name": "ruun-build-reproducibility",
+    "title": "Tekrarlanabilir build",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-build-reproducibility/SKILL.md"
+  },
+  {
+    "name": "ruun-parser-implementation",
+    "title": "Parser geliştirme",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-parser-implementation/SKILL.md"
+  },
+  {
+    "name": "ruun-compiler-ir-analysis",
+    "title": "Compiler IR",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-compiler-ir-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-os-process-diagnostics",
+    "title": "OS process analizi",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-os-process-diagnostics/SKILL.md"
+  },
+  {
+    "name": "ruun-kernel-driver-diagnostics",
+    "title": "Kernel ve driver teşhisi",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-kernel-driver-diagnostics/SKILL.md"
+  },
+  {
+    "name": "ruun-filesystem-diagnostics",
+    "title": "Dosya sistemi teşhisi",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-filesystem-diagnostics/SKILL.md"
+  },
+  {
+    "name": "ruun-embedded-firmware-design",
+    "title": "Embedded firmware",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-embedded-firmware-design/SKILL.md"
+  },
+  {
+    "name": "ruun-real-time-scheduling",
+    "title": "Gerçek zamanlı scheduling",
+    "category": "Sistem ve derleyici",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-real-time-scheduling/SKILL.md"
+  },
+  {
+    "name": "ruun-dataset-validation",
+    "title": "Veri seti doğrulama",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-dataset-validation/SKILL.md"
+  },
+  {
+    "name": "ruun-ml-baseline-design",
+    "title": "ML baseline",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-ml-baseline-design/SKILL.md"
+  },
+  {
+    "name": "ruun-model-calibration",
+    "title": "Model kalibrasyonu",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-model-calibration/SKILL.md"
+  },
+  {
+    "name": "ruun-llm-eval-design",
+    "title": "LLM eval",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-llm-eval-design/SKILL.md"
+  },
+  {
+    "name": "ruun-retrieval-evaluation",
+    "title": "RAG retrieval eval",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-retrieval-evaluation/SKILL.md"
+  },
+  {
+    "name": "ruun-agent-tool-contracts",
+    "title": "Agent tool sözleşmesi",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-agent-tool-contracts/SKILL.md"
+  },
+  {
+    "name": "ruun-prompt-injection-defense",
+    "title": "Prompt injection savunması",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-prompt-injection-defense/SKILL.md"
+  },
+  {
+    "name": "ruun-pipeline-data-lineage",
+    "title": "Veri lineage",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-pipeline-data-lineage/SKILL.md"
+  },
+  {
+    "name": "ruun-ci-quality-gates",
+    "title": "CI kalite kapıları",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-ci-quality-gates/SKILL.md"
+  },
+  {
+    "name": "ruun-container-hardening",
+    "title": "Container güvenliği",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-container-hardening/SKILL.md"
+  },
+  {
+    "name": "ruun-backup-restore-validation",
+    "title": "Backup ve restore",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-backup-restore-validation/SKILL.md"
+  },
+  {
+    "name": "ruun-security-remediation",
+    "title": "Güvenlik düzeltme",
+    "category": "AI veri ve guvenli operasyon",
+    "origin": "v6-original",
+    "path": ".agents/skills/ruun-security-remediation/SKILL.md"
+  },
+  {
+    "name": "ruun-graph-theory",
+    "title": "Graf kuramı",
+    "category": "Matematik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-graph-theory/SKILL.md"
+  },
+  {
+    "name": "ruun-number-theory",
+    "title": "Sayı teorisi",
+    "category": "Matematik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-number-theory/SKILL.md"
+  },
+  {
+    "name": "ruun-combinatorics",
+    "title": "Kombinatorik",
+    "category": "Matematik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-combinatorics/SKILL.md"
+  },
+  {
+    "name": "ruun-convex-analysis",
+    "title": "Konveks analiz",
+    "category": "Matematik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-convex-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-information-theory",
+    "title": "Bilgi teorisi",
+    "category": "Matematik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-information-theory/SKILL.md"
+  },
+  {
+    "name": "ruun-formal-logic",
+    "title": "Biçimsel mantık",
+    "category": "Matematik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-formal-logic/SKILL.md"
+  },
+  {
+    "name": "ruun-numerical-linear-solvers",
+    "title": "Sayısal doğrusal çözücüler",
+    "category": "Matematik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-numerical-linear-solvers/SKILL.md"
+  },
+  {
+    "name": "ruun-signal-processing",
+    "title": "Sinyal işleme",
+    "category": "Matematik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-signal-processing/SKILL.md"
+  },
+  {
+    "name": "ruun-astronomy-data",
+    "title": "Astronomi verisi",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-astronomy-data/SKILL.md"
+  },
+  {
+    "name": "ruun-geology",
+    "title": "Jeoloji",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-geology/SKILL.md"
+  },
+  {
+    "name": "ruun-climate-models",
+    "title": "İklim modeli değerlendirme",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-climate-models/SKILL.md"
+  },
+  {
+    "name": "ruun-microbiology-literature",
+    "title": "Mikrobiyoloji literatürü",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-microbiology-literature/SKILL.md"
+  },
+  {
+    "name": "ruun-neuroscience-evidence",
+    "title": "Sinirbilim kanıtı",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-neuroscience-evidence/SKILL.md"
+  },
+  {
+    "name": "ruun-genomic-annotation",
+    "title": "Genom anotasyonu",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-genomic-annotation/SKILL.md"
+  },
+  {
+    "name": "ruun-materials-characterization",
+    "title": "Malzeme karakterizasyonu",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-materials-characterization/SKILL.md"
+  },
+  {
+    "name": "ruun-spectroscopy",
+    "title": "Spektroskopi",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-spectroscopy/SKILL.md"
+  },
+  {
+    "name": "ruun-fluid-experiment",
+    "title": "Akış deneyleri",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-fluid-experiment/SKILL.md"
+  },
+  {
+    "name": "ruun-scientific-data-curation",
+    "title": "Bilimsel veri kürasyonu",
+    "category": "Bilim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-scientific-data-curation/SKILL.md"
+  },
+  {
+    "name": "ruun-haskell-engineering",
+    "title": "Haskell",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-haskell-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-ocaml-engineering",
+    "title": "OCaml",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-ocaml-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-elixir-engineering",
+    "title": "Elixir OTP",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-elixir-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-scala-engineering",
+    "title": "Scala",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-scala-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-ruby-engineering",
+    "title": "Ruby",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-ruby-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-php-engineering",
+    "title": "PHP",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-php-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-lua-engineering",
+    "title": "Lua",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-lua-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-julia-engineering",
+    "title": "Julia",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-julia-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-r-engineering",
+    "title": "R",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-r-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-wasm-engineering",
+    "title": "WebAssembly",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-wasm-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-fortran-engineering",
+    "title": "Fortran",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-fortran-engineering/SKILL.md"
+  },
+  {
+    "name": "ruun-dart-flutter",
+    "title": "Dart ve Flutter",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-dart-flutter/SKILL.md"
+  },
+  {
+    "name": "ruun-react-architecture",
+    "title": "React",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-react-architecture/SKILL.md"
+  },
+  {
+    "name": "ruun-vue-architecture",
+    "title": "Vue",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-vue-architecture/SKILL.md"
+  },
+  {
+    "name": "ruun-angular-architecture",
+    "title": "Angular",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-angular-architecture/SKILL.md"
+  },
+  {
+    "name": "ruun-svelte-architecture",
+    "title": "Svelte",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-svelte-architecture/SKILL.md"
+  },
+  {
+    "name": "ruun-database-index-design",
+    "title": "Veritabanı indeks tasarımı",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-database-index-design/SKILL.md"
+  },
+  {
+    "name": "ruun-event-stream-design",
+    "title": "Event streaming",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-event-stream-design/SKILL.md"
+  },
+  {
+    "name": "ruun-distributed-tracing",
+    "title": "Dağıtık tracing",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-distributed-tracing/SKILL.md"
+  },
+  {
+    "name": "ruun-kubernetes-operations",
+    "title": "Kubernetes operasyonları",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-kubernetes-operations/SKILL.md"
+  },
+  {
+    "name": "ruun-terraform-review",
+    "title": "IaC inceleme",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-terraform-review/SKILL.md"
+  },
+  {
+    "name": "ruun-api-versioning",
+    "title": "API sürümleme",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-api-versioning/SKILL.md"
+  },
+  {
+    "name": "ruun-serialization-compatibility",
+    "title": "Serileştirme uyumluluğu",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-serialization-compatibility/SKILL.md"
+  },
+  {
+    "name": "ruun-distributed-cache",
+    "title": "Dağıtık cache",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-distributed-cache/SKILL.md"
+  },
+  {
+    "name": "ruun-accessibility-testing",
+    "title": "Erişilebilirlik testi",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-accessibility-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-localization-testing",
+    "title": "Yerelleştirme testi",
+    "category": "Yazılım",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-localization-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-re-symbol-recovery",
+    "title": "Sembol kurtarma",
+    "category": "Tersine mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-re-symbol-recovery/SKILL.md"
+  },
+  {
+    "name": "ruun-re-debug-symbols",
+    "title": "Debug sembol eşleştirme",
+    "category": "Tersine mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-re-debug-symbols/SKILL.md"
+  },
+  {
+    "name": "ruun-re-parser-validation",
+    "title": "Format parser doğrulama",
+    "category": "Tersine mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-re-parser-validation/SKILL.md"
+  },
+  {
+    "name": "ruun-re-compiler-artifacts",
+    "title": "Derleyici izi analizi",
+    "category": "Tersine mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-re-compiler-artifacts/SKILL.md"
+  },
+  {
+    "name": "ruun-re-license-review",
+    "title": "RE lisans ve kapsam",
+    "category": "Tersine mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-re-license-review/SKILL.md"
+  },
+  {
+    "name": "ruun-re-memory-layout",
+    "title": "Bellek yerleşimi analizi",
+    "category": "Tersine mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-re-memory-layout/SKILL.md"
+  },
+  {
+    "name": "ruun-re-emulation-validation",
+    "title": "Emülasyon doğrulama",
+    "category": "Tersine mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-re-emulation-validation/SKILL.md"
+  },
+  {
+    "name": "ruun-re-evidence-report",
+    "title": "RE kanıt raporu",
+    "category": "Tersine mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-re-evidence-report/SKILL.md"
+  },
+  {
+    "name": "ruun-optical-system-design",
+    "title": "Optik sistemler",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-optical-system-design/SKILL.md"
+  },
+  {
+    "name": "ruun-acoustics-analysis",
+    "title": "Akustik",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-acoustics-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-renewable-energy-model",
+    "title": "Yenilenebilir enerji",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-renewable-energy-model/SKILL.md"
+  },
+  {
+    "name": "ruun-battery-degradation",
+    "title": "Batarya yaşlanması",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-battery-degradation/SKILL.md"
+  },
+  {
+    "name": "ruun-sensor-fusion",
+    "title": "Sensör füzyonu",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-sensor-fusion/SKILL.md"
+  },
+  {
+    "name": "ruun-digital-twin-validation",
+    "title": "Dijital ikiz",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-digital-twin-validation/SKILL.md"
+  },
+  {
+    "name": "ruun-manufacturing-spc",
+    "title": "İstatistiksel proses kontrolü",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-manufacturing-spc/SKILL.md"
+  },
+  {
+    "name": "ruun-industrial-maintenance",
+    "title": "Endüstriyel bakım",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-industrial-maintenance/SKILL.md"
+  },
+  {
+    "name": "ruun-surveying-gis",
+    "title": "Haritacılık",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-surveying-gis/SKILL.md"
+  },
+  {
+    "name": "ruun-water-resource-model",
+    "title": "Su kaynakları",
+    "category": "Mühendislik",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-water-resource-model/SKILL.md"
+  },
+  {
+    "name": "ruun-psychology-literature",
+    "title": "Psikoloji araştırması",
+    "category": "İnsan bilimleri",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-psychology-literature/SKILL.md"
+  },
+  {
+    "name": "ruun-sociological-analysis",
+    "title": "Sosyoloji",
+    "category": "İnsan bilimleri",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-sociological-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-philosophical-argument",
+    "title": "Felsefi argüman",
+    "category": "İnsan bilimleri",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-philosophical-argument/SKILL.md"
+  },
+  {
+    "name": "ruun-historical-source-criticism",
+    "title": "Tarihsel kaynak eleştirisi",
+    "category": "İnsan bilimleri",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-historical-source-criticism/SKILL.md"
+  },
+  {
+    "name": "ruun-linguistic-analysis",
+    "title": "Dilbilim",
+    "category": "İnsan bilimleri",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-linguistic-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-anthropological-context",
+    "title": "Antropoloji",
+    "category": "İnsan bilimleri",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-anthropological-context/SKILL.md"
+  },
+  {
+    "name": "ruun-political-institutions",
+    "title": "Siyasi kurum analizi",
+    "category": "İnsan bilimleri",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-political-institutions/SKILL.md"
+  },
+  {
+    "name": "ruun-ethics-analysis",
+    "title": "Etik değerlendirme",
+    "category": "İnsan bilimleri",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-ethics-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-clinical-guideline-review",
+    "title": "Klinik kılavuz inceleme",
+    "category": "Sağlık ve hukuk",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-clinical-guideline-review/SKILL.md"
+  },
+  {
+    "name": "ruun-medical-statistics",
+    "title": "Tıbbi istatistik",
+    "category": "Sağlık ve hukuk",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-medical-statistics/SKILL.md"
+  },
+  {
+    "name": "ruun-nutrition-evidence",
+    "title": "Beslenme kanıtı",
+    "category": "Sağlık ve hukuk",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-nutrition-evidence/SKILL.md"
+  },
+  {
+    "name": "ruun-contract-issue-spotting",
+    "title": "Sözleşme incelemesi",
+    "category": "Sağlık ve hukuk",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-contract-issue-spotting/SKILL.md"
+  },
+  {
+    "name": "ruun-privacy-impact-review",
+    "title": "Gizlilik etki analizi",
+    "category": "Sağlık ve hukuk",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-privacy-impact-review/SKILL.md"
+  },
+  {
+    "name": "ruun-regulatory-change-monitor",
+    "title": "Mevzuat değişikliği analizi",
+    "category": "Sağlık ve hukuk",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-regulatory-change-monitor/SKILL.md"
+  },
+  {
+    "name": "ruun-accounting-reconciliation",
+    "title": "Muhasebe mutabakatı",
+    "category": "İşletme",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-accounting-reconciliation/SKILL.md"
+  },
+  {
+    "name": "ruun-financial-scenario-model",
+    "title": "Finansal senaryo",
+    "category": "İşletme",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-financial-scenario-model/SKILL.md"
+  },
+  {
+    "name": "ruun-market-sizing",
+    "title": "Pazar büyüklüğü",
+    "category": "İşletme",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-market-sizing/SKILL.md"
+  },
+  {
+    "name": "ruun-pricing-research",
+    "title": "Fiyatlandırma araştırması",
+    "category": "İşletme",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-pricing-research/SKILL.md"
+  },
+  {
+    "name": "ruun-customer-interviews",
+    "title": "Müşteri görüşmesi",
+    "category": "İşletme",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-customer-interviews/SKILL.md"
+  },
+  {
+    "name": "ruun-sales-pipeline-analysis",
+    "title": "Satış hattı",
+    "category": "İşletme",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-sales-pipeline-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-creator-analytics",
+    "title": "İçerik üretici analitiği",
+    "category": "İşletme",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-creator-analytics/SKILL.md"
+  },
+  {
+    "name": "ruun-community-moderation",
+    "title": "Topluluk moderasyonu",
+    "category": "İşletme",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-community-moderation/SKILL.md"
+  },
+  {
+    "name": "ruun-game-live-operations",
+    "title": "Oyun live ops",
+    "category": "İşletme",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-game-live-operations/SKILL.md"
+  },
+  {
+    "name": "ruun-typography",
+    "title": "Tipografi",
+    "category": "Yaratıcılık",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-typography/SKILL.md"
+  },
+  {
+    "name": "ruun-color-management",
+    "title": "Renk yönetimi",
+    "category": "Yaratıcılık",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-color-management/SKILL.md"
+  },
+  {
+    "name": "ruun-visual-composition",
+    "title": "Görsel kompozisyon",
+    "category": "Yaratıcılık",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-visual-composition/SKILL.md"
+  },
+  {
+    "name": "ruun-character-design",
+    "title": "Karakter tasarımı",
+    "category": "Yaratıcılık",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-character-design/SKILL.md"
+  },
+  {
+    "name": "ruun-level-design",
+    "title": "Oyun seviye tasarımı",
+    "category": "Yaratıcılık",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-level-design/SKILL.md"
+  },
+  {
+    "name": "ruun-shader-authoring",
+    "title": "Shader tasarımı",
+    "category": "Yaratıcılık",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-shader-authoring/SKILL.md"
+  },
+  {
+    "name": "ruun-sound-design",
+    "title": "Ses tasarımı",
+    "category": "Yaratıcılık",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-sound-design/SKILL.md"
+  },
+  {
+    "name": "ruun-story-editing",
+    "title": "Hikâye düzenleme",
+    "category": "Yaratıcılık",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-story-editing/SKILL.md"
+  },
+  {
+    "name": "ruun-photography-planning",
+    "title": "Fotoğraf planlama",
+    "category": "Yaratıcılık",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-photography-planning/SKILL.md"
+  },
+  {
+    "name": "ruun-spaced-retrieval",
+    "title": "Aralıklı tekrar",
+    "category": "Eğitim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-spaced-retrieval/SKILL.md"
+  },
+  {
+    "name": "ruun-misconception-diagnosis",
+    "title": "Kavram yanılgısı teşhisi",
+    "category": "Eğitim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-misconception-diagnosis/SKILL.md"
+  },
+  {
+    "name": "ruun-rubric-design",
+    "title": "Rubrik tasarımı",
+    "category": "Eğitim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-rubric-design/SKILL.md"
+  },
+  {
+    "name": "ruun-technical-interview",
+    "title": "Teknik mülakat",
+    "category": "Eğitim",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-technical-interview/SKILL.md"
+  },
+  {
+    "name": "ruun-decision-record",
+    "title": "Karar kaydı",
+    "category": "Bilgi yönetimi",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-decision-record/SKILL.md"
+  },
+  {
+    "name": "ruun-knowledge-taxonomy",
+    "title": "Bilgi taksonomisi",
+    "category": "Bilgi yönetimi",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-knowledge-taxonomy/SKILL.md"
+  },
+  {
+    "name": "ruun-document-version-control",
+    "title": "Belge sürüm kontrolü",
+    "category": "Bilgi yönetimi",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-document-version-control/SKILL.md"
+  },
+  {
+    "name": "ruun-skill-provenance",
+    "title": "Skill kaynak denetimi",
+    "category": "Bilgi yönetimi",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-skill-provenance/SKILL.md"
+  },
+  {
+    "name": "ruun-skill-evaluation",
+    "title": "Skill değerlendirme",
+    "category": "Bilgi yönetimi",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-skill-evaluation/SKILL.md"
+  },
+  {
+    "name": "ruun-skill-deduplication",
+    "title": "Skill tekrar analizi",
+    "category": "Bilgi yönetimi",
+    "origin": "v7",
+    "path": ".agents/skills/ruun-skill-deduplication/SKILL.md"
+  },
+  {
+    "name": "ruun-field-literacy",
+    "title": "Temel okuryazarlık",
+    "category": "academic-00",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-literacy/SKILL.md",
+    "reference_code": "00"
+  },
+  {
+    "name": "ruun-field-numeracy",
+    "title": "Temel matematik ve sayısal okuryazarlık",
+    "category": "academic-00",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-numeracy/SKILL.md",
+    "reference_code": "00"
+  },
+  {
+    "name": "ruun-field-personal-development",
+    "title": "Kişisel gelişim ve yaşam becerileri",
+    "category": "academic-00",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-personal-development/SKILL.md",
+    "reference_code": "00"
+  },
+  {
+    "name": "ruun-field-pedagogy",
+    "title": "Eğitim bilimleri ve pedagoji",
+    "category": "academic-01",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-pedagogy/SKILL.md",
+    "reference_code": "01"
+  },
+  {
+    "name": "ruun-field-early-childhood",
+    "title": "Okul öncesi eğitim",
+    "category": "academic-01",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-early-childhood/SKILL.md",
+    "reference_code": "01"
+  },
+  {
+    "name": "ruun-field-special-education",
+    "title": "Özel eğitim",
+    "category": "academic-01",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-special-education/SKILL.md",
+    "reference_code": "01"
+  },
+  {
+    "name": "ruun-field-curriculum",
+    "title": "Program geliştirme",
+    "category": "academic-01",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-curriculum/SKILL.md",
+    "reference_code": "01"
+  },
+  {
+    "name": "ruun-field-educational-assessment",
+    "title": "Eğitimde ölçme ve değerlendirme",
+    "category": "academic-01",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-educational-assessment/SKILL.md",
+    "reference_code": "01"
+  },
+  {
+    "name": "ruun-field-vocational-education",
+    "title": "Mesleki ve teknik eğitim",
+    "category": "academic-01",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-vocational-education/SKILL.md",
+    "reference_code": "01"
+  },
+  {
+    "name": "ruun-field-art-history",
+    "title": "Sanat tarihi",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-art-history/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-fine-arts",
+    "title": "Güzel sanatlar",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-fine-arts/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-musicology",
+    "title": "Müzikoloji ve müzik",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-musicology/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-theatre",
+    "title": "Tiyatro ve sahne sanatları",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-theatre/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-film-studies",
+    "title": "Sinema ve televizyon",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-film-studies/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-graphic-design",
+    "title": "Grafik tasarım",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-graphic-design/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-industrial-design",
+    "title": "Endüstriyel tasarım",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-industrial-design/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-fashion-design",
+    "title": "Moda ve tekstil tasarımı",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-fashion-design/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-interior-design",
+    "title": "İç mimarlık",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-interior-design/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-history",
+    "title": "Tarih",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-history/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-archaeology",
+    "title": "Arkeoloji",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-archaeology/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-philosophy",
+    "title": "Felsefe",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-philosophy/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-religious-studies",
+    "title": "İlahiyat ve din bilimleri",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-religious-studies/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-linguistics",
+    "title": "Dilbilim",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-linguistics/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-literature",
+    "title": "Edebiyat",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-literature/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-translation",
+    "title": "Mütercim tercümanlık",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-translation/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-classics",
+    "title": "Klasik filoloji",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-classics/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-cultural-heritage",
+    "title": "Kültürel miras ve restorasyon",
+    "category": "academic-02",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-cultural-heritage/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-field-economics",
+    "title": "İktisat",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-economics/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-political-science",
+    "title": "Siyaset bilimi",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-political-science/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-international-relations",
+    "title": "Uluslararası ilişkiler",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-international-relations/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-sociology",
+    "title": "Sosyoloji",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-sociology/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-psychology",
+    "title": "Psikoloji",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-psychology/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-anthropology",
+    "title": "Antropoloji",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-anthropology/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-human-geography",
+    "title": "Beşeri coğrafya",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-human-geography/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-demography",
+    "title": "Demografi",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-demography/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-journalism",
+    "title": "Gazetecilik",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-journalism/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-information-science",
+    "title": "Bilgi ve belge yönetimi",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-information-science/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-communication-studies",
+    "title": "İletişim bilimleri",
+    "category": "academic-03",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-communication-studies/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-field-accounting",
+    "title": "Muhasebe",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-accounting/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-finance",
+    "title": "Finans ve bankacılık",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-finance/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-business-management",
+    "title": "İşletme ve yönetim",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-business-management/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-marketing",
+    "title": "Pazarlama ve marka",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-marketing/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-human-resources",
+    "title": "İnsan kaynakları",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-human-resources/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-public-administration",
+    "title": "Kamu yönetimi",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-public-administration/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-law",
+    "title": "Hukuk",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-law/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-logistics",
+    "title": "Lojistik ve tedarik zinciri",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-logistics/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-entrepreneurship",
+    "title": "Girişimcilik",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-entrepreneurship/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-insurance",
+    "title": "Sigortacılık",
+    "category": "academic-04",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-insurance/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-field-biology",
+    "title": "Biyoloji",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-biology/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-genetics",
+    "title": "Genetik ve moleküler biyoloji",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-genetics/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-biochemistry",
+    "title": "Biyokimya",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-biochemistry/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-microbiology",
+    "title": "Mikrobiyoloji",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-microbiology/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-ecology",
+    "title": "Ekoloji",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-ecology/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-environmental-science",
+    "title": "Çevre bilimleri",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-environmental-science/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-physics",
+    "title": "Fizik",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-physics/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-chemistry",
+    "title": "Kimya",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-chemistry/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-astronomy",
+    "title": "Astronomi ve astrofizik",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-astronomy/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-geology",
+    "title": "Jeoloji",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-geology/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-geophysics",
+    "title": "Jeofizik",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-geophysics/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-meteorology",
+    "title": "Meteoroloji",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-meteorology/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-oceanography",
+    "title": "Oşinografi",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-oceanography/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-mathematics",
+    "title": "Matematik",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-mathematics/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-statistics",
+    "title": "İstatistik",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-statistics/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-actuarial-science",
+    "title": "Aktüerya",
+    "category": "academic-05",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-actuarial-science/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-field-computer-science",
+    "title": "Bilgisayar bilimi",
+    "category": "academic-06",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-computer-science/SKILL.md",
+    "reference_code": "06"
+  },
+  {
+    "name": "ruun-field-software-engineering",
+    "title": "Yazılım mühendisliği",
+    "category": "academic-06",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-software-engineering/SKILL.md",
+    "reference_code": "06"
+  },
+  {
+    "name": "ruun-field-information-systems",
+    "title": "Yönetim bilişim sistemleri",
+    "category": "academic-06",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-information-systems/SKILL.md",
+    "reference_code": "06"
+  },
+  {
+    "name": "ruun-field-data-science",
+    "title": "Veri bilimi",
+    "category": "academic-06",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-data-science/SKILL.md",
+    "reference_code": "06"
+  },
+  {
+    "name": "ruun-field-cybersecurity",
+    "title": "Siber güvenlik",
+    "category": "academic-06",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-cybersecurity/SKILL.md",
+    "reference_code": "06"
+  },
+  {
+    "name": "ruun-field-network-engineering",
+    "title": "Ağ ve iletişim teknolojileri",
+    "category": "academic-06",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-network-engineering/SKILL.md",
+    "reference_code": "06"
+  },
+  {
+    "name": "ruun-field-hci",
+    "title": "İnsan bilgisayar etkileşimi",
+    "category": "academic-06",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-hci/SKILL.md",
+    "reference_code": "06"
+  },
+  {
+    "name": "ruun-field-mechanical-engineering",
+    "title": "Makine mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-mechanical-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-electrical-engineering",
+    "title": "Elektrik mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-electrical-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-electronics-engineering",
+    "title": "Elektronik mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-electronics-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-chemical-engineering",
+    "title": "Kimya mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-chemical-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-civil-engineering",
+    "title": "İnşaat mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-civil-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-architecture",
+    "title": "Mimarlık",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-architecture/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-urban-planning",
+    "title": "Şehir ve bölge planlama",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-urban-planning/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-industrial-engineering",
+    "title": "Endüstri mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-industrial-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-materials-engineering",
+    "title": "Metalurji ve malzeme mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-materials-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-aerospace-engineering",
+    "title": "Havacılık ve uzay mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-aerospace-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-automotive-engineering",
+    "title": "Otomotiv mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-automotive-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-mechatronics",
+    "title": "Mekatronik ve robotik",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-mechatronics/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-biomedical-engineering",
+    "title": "Biyomedikal mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-biomedical-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-energy-engineering",
+    "title": "Enerji sistemleri",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-energy-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-mining-engineering",
+    "title": "Maden mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-mining-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-food-engineering",
+    "title": "Gıda mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-food-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-textile-engineering",
+    "title": "Tekstil mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-textile-engineering/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-manufacturing",
+    "title": "Üretim teknolojileri",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-manufacturing/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-surveying",
+    "title": "Harita ve geomatik mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-surveying/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-naval-architecture",
+    "title": "Gemi inşaatı ve deniz mühendisliği",
+    "category": "academic-07",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-naval-architecture/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-field-agronomy",
+    "title": "Tarla bitkileri ve agronomi",
+    "category": "academic-08",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-agronomy/SKILL.md",
+    "reference_code": "08"
+  },
+  {
+    "name": "ruun-field-horticulture",
+    "title": "Bahçe bitkileri",
+    "category": "academic-08",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-horticulture/SKILL.md",
+    "reference_code": "08"
+  },
+  {
+    "name": "ruun-field-soil-science",
+    "title": "Toprak bilimi",
+    "category": "academic-08",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-soil-science/SKILL.md",
+    "reference_code": "08"
+  },
+  {
+    "name": "ruun-field-animal-science",
+    "title": "Zootekni",
+    "category": "academic-08",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-animal-science/SKILL.md",
+    "reference_code": "08"
+  },
+  {
+    "name": "ruun-field-forestry",
+    "title": "Orman mühendisliği",
+    "category": "academic-08",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-forestry/SKILL.md",
+    "reference_code": "08"
+  },
+  {
+    "name": "ruun-field-fisheries",
+    "title": "Su ürünleri ve balıkçılık",
+    "category": "academic-08",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-fisheries/SKILL.md",
+    "reference_code": "08"
+  },
+  {
+    "name": "ruun-field-veterinary",
+    "title": "Veterinerlik",
+    "category": "academic-08",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-veterinary/SKILL.md",
+    "reference_code": "08"
+  },
+  {
+    "name": "ruun-field-medicine",
+    "title": "Tıp",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-medicine/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-dentistry",
+    "title": "Diş hekimliği",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-dentistry/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-pharmacy",
+    "title": "Eczacılık",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-pharmacy/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-nursing",
+    "title": "Hemşirelik",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-nursing/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-midwifery",
+    "title": "Ebelik",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-midwifery/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-physiotherapy",
+    "title": "Fizyoterapi ve rehabilitasyon",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-physiotherapy/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-nutrition",
+    "title": "Beslenme ve diyetetik",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-nutrition/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-public-health",
+    "title": "Halk sağlığı ve epidemiyoloji",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-public-health/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-medical-laboratory",
+    "title": "Tıbbi laboratuvar bilimleri",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-medical-laboratory/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-radiology",
+    "title": "Tıbbi görüntüleme",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-radiology/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-occupational-therapy",
+    "title": "Ergoterapi",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-occupational-therapy/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-speech-therapy",
+    "title": "Dil ve konuşma terapisi",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-speech-therapy/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-social-work",
+    "title": "Sosyal hizmet",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-social-work/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-health-administration",
+    "title": "Sağlık yönetimi",
+    "category": "academic-09",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-health-administration/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-field-tourism",
+    "title": "Turizm ve otelcilik",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-tourism/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-field-culinary-arts",
+    "title": "Gastronomi ve mutfak sanatları",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-culinary-arts/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-field-sports-science",
+    "title": "Spor bilimleri",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-sports-science/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-field-occupational-safety",
+    "title": "İş sağlığı ve güvenliği",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-occupational-safety/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-field-disaster-management",
+    "title": "Afet ve acil durum yönetimi",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-disaster-management/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-field-aviation-management",
+    "title": "Havacılık yönetimi",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-aviation-management/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-field-maritime-transport",
+    "title": "Denizcilik ve ulaştırma",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-maritime-transport/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-field-land-transport",
+    "title": "Kara ve demir yolu ulaştırması",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-land-transport/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-field-personal-services",
+    "title": "Kişisel bakım ve hizmetler",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-personal-services/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-field-protective-services",
+    "title": "Koruyucu hizmetler",
+    "category": "academic-10",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-field-protective-services/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-education-route-00",
+    "title": "Eğitim alanı 00 — Genel eğitim ve yaşam becerileri",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-00/SKILL.md",
+    "reference_code": "00"
+  },
+  {
+    "name": "ruun-education-route-01",
+    "title": "Eğitim alanı 01 — Eğitim",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-01/SKILL.md",
+    "reference_code": "01"
+  },
+  {
+    "name": "ruun-education-route-02",
+    "title": "Eğitim alanı 02 — Sanat ve beşeri bilimler",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-02/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-education-route-03",
+    "title": "Eğitim alanı 03 — Sosyal bilimler, gazetecilik ve bilgi",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-03/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-education-route-04",
+    "title": "Eğitim alanı 04 — İşletme, yönetim ve hukuk",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-04/SKILL.md",
+    "reference_code": "04"
+  },
+  {
+    "name": "ruun-education-route-05",
+    "title": "Eğitim alanı 05 — Doğa bilimleri, matematik ve istatistik",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-05/SKILL.md",
+    "reference_code": "05"
+  },
+  {
+    "name": "ruun-education-route-06",
+    "title": "Eğitim alanı 06 — Bilgi ve iletişim teknolojileri",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-06/SKILL.md",
+    "reference_code": "06"
+  },
+  {
+    "name": "ruun-education-route-07",
+    "title": "Eğitim alanı 07 — Mühendislik, imalat ve inşaat",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-07/SKILL.md",
+    "reference_code": "07"
+  },
+  {
+    "name": "ruun-education-route-08",
+    "title": "Eğitim alanı 08 — Tarım, ormancılık, balıkçılık ve veterinerlik",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-08/SKILL.md",
+    "reference_code": "08"
+  },
+  {
+    "name": "ruun-education-route-09",
+    "title": "Eğitim alanı 09 — Sağlık ve sosyal refah",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-09/SKILL.md",
+    "reference_code": "09"
+  },
+  {
+    "name": "ruun-education-route-10",
+    "title": "Eğitim alanı 10 — Hizmetler",
+    "category": "education-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-education-route-10/SKILL.md",
+    "reference_code": "10"
+  },
+  {
+    "name": "ruun-occupation-route-11",
+    "title": "Meslek grubu 11 — Üst yönetim ve yasama",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-11/SKILL.md",
+    "reference_code": "11"
+  },
+  {
+    "name": "ruun-occupation-route-12",
+    "title": "Meslek grubu 12 — İdari ve ticari yönetim",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-12/SKILL.md",
+    "reference_code": "12"
+  },
+  {
+    "name": "ruun-occupation-route-13",
+    "title": "Meslek grubu 13 — Üretim ve uzman hizmet yönetimi",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-13/SKILL.md",
+    "reference_code": "13"
+  },
+  {
+    "name": "ruun-occupation-route-14",
+    "title": "Meslek grubu 14 — Ağırlama, perakende ve hizmet yönetimi",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-14/SKILL.md",
+    "reference_code": "14"
+  },
+  {
+    "name": "ruun-occupation-route-21",
+    "title": "Meslek grubu 21 — Bilim ve mühendislik uzmanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-21/SKILL.md",
+    "reference_code": "21"
+  },
+  {
+    "name": "ruun-occupation-route-22",
+    "title": "Meslek grubu 22 — Sağlık uzmanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-22/SKILL.md",
+    "reference_code": "22"
+  },
+  {
+    "name": "ruun-occupation-route-23",
+    "title": "Meslek grubu 23 — Öğretim uzmanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-23/SKILL.md",
+    "reference_code": "23"
+  },
+  {
+    "name": "ruun-occupation-route-24",
+    "title": "Meslek grubu 24 — İşletme ve idare uzmanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-24/SKILL.md",
+    "reference_code": "24"
+  },
+  {
+    "name": "ruun-occupation-route-25",
+    "title": "Meslek grubu 25 — Bilişim uzmanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-25/SKILL.md",
+    "reference_code": "25"
+  },
+  {
+    "name": "ruun-occupation-route-26",
+    "title": "Meslek grubu 26 — Hukuk, sosyal ve kültürel uzmanlar",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-26/SKILL.md",
+    "reference_code": "26"
+  },
+  {
+    "name": "ruun-occupation-route-31",
+    "title": "Meslek grubu 31 — Bilim ve mühendislik teknikerleri",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-31/SKILL.md",
+    "reference_code": "31"
+  },
+  {
+    "name": "ruun-occupation-route-32",
+    "title": "Meslek grubu 32 — Yardımcı sağlık uzmanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-32/SKILL.md",
+    "reference_code": "32"
+  },
+  {
+    "name": "ruun-occupation-route-33",
+    "title": "Meslek grubu 33 — İş ve idare yardımcı uzmanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-33/SKILL.md",
+    "reference_code": "33"
+  },
+  {
+    "name": "ruun-occupation-route-34",
+    "title": "Meslek grubu 34 — Sosyal, kültürel ve hukuk yardımcı uzmanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-34/SKILL.md",
+    "reference_code": "34"
+  },
+  {
+    "name": "ruun-occupation-route-35",
+    "title": "Meslek grubu 35 — Bilgi ve iletişim teknisyenleri",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-35/SKILL.md",
+    "reference_code": "35"
+  },
+  {
+    "name": "ruun-occupation-route-41",
+    "title": "Meslek grubu 41 — Genel büro ve veri giriş çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-41/SKILL.md",
+    "reference_code": "41"
+  },
+  {
+    "name": "ruun-occupation-route-42",
+    "title": "Meslek grubu 42 — Müşteri hizmetleri büro çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-42/SKILL.md",
+    "reference_code": "42"
+  },
+  {
+    "name": "ruun-occupation-route-43",
+    "title": "Meslek grubu 43 — Sayısal ve malzeme kayıt çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-43/SKILL.md",
+    "reference_code": "43"
+  },
+  {
+    "name": "ruun-occupation-route-44",
+    "title": "Meslek grubu 44 — Diğer büro destek çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-44/SKILL.md",
+    "reference_code": "44"
+  },
+  {
+    "name": "ruun-occupation-route-51",
+    "title": "Meslek grubu 51 — Kişisel hizmet çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-51/SKILL.md",
+    "reference_code": "51"
+  },
+  {
+    "name": "ruun-occupation-route-52",
+    "title": "Meslek grubu 52 — Satış çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-52/SKILL.md",
+    "reference_code": "52"
+  },
+  {
+    "name": "ruun-occupation-route-53",
+    "title": "Meslek grubu 53 — Kişisel bakım çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-53/SKILL.md",
+    "reference_code": "53"
+  },
+  {
+    "name": "ruun-occupation-route-54",
+    "title": "Meslek grubu 54 — Koruma hizmeti çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-54/SKILL.md",
+    "reference_code": "54"
+  },
+  {
+    "name": "ruun-occupation-route-61",
+    "title": "Meslek grubu 61 — Ticari tarım çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-61/SKILL.md",
+    "reference_code": "61"
+  },
+  {
+    "name": "ruun-occupation-route-62",
+    "title": "Meslek grubu 62 — Orman ve balıkçılık çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-62/SKILL.md",
+    "reference_code": "62"
+  },
+  {
+    "name": "ruun-occupation-route-63",
+    "title": "Meslek grubu 63 — Geçimlik tarım ve toplama",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-63/SKILL.md",
+    "reference_code": "63"
+  },
+  {
+    "name": "ruun-occupation-route-71",
+    "title": "Meslek grubu 71 — Yapı ustaları ve inşaat meslekleri",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-71/SKILL.md",
+    "reference_code": "71"
+  },
+  {
+    "name": "ruun-occupation-route-72",
+    "title": "Meslek grubu 72 — Metal ve makine ustaları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-72/SKILL.md",
+    "reference_code": "72"
+  },
+  {
+    "name": "ruun-occupation-route-73",
+    "title": "Meslek grubu 73 — El sanatları ve baskı çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-73/SKILL.md",
+    "reference_code": "73"
+  },
+  {
+    "name": "ruun-occupation-route-74",
+    "title": "Meslek grubu 74 — Elektrik ve elektronik ustaları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-74/SKILL.md",
+    "reference_code": "74"
+  },
+  {
+    "name": "ruun-occupation-route-75",
+    "title": "Meslek grubu 75 — Gıda, ahşap ve giysi ustaları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-75/SKILL.md",
+    "reference_code": "75"
+  },
+  {
+    "name": "ruun-occupation-route-81",
+    "title": "Meslek grubu 81 — Sabit tesis ve makine operatörleri",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-81/SKILL.md",
+    "reference_code": "81"
+  },
+  {
+    "name": "ruun-occupation-route-82",
+    "title": "Meslek grubu 82 — Montaj çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-82/SKILL.md",
+    "reference_code": "82"
+  },
+  {
+    "name": "ruun-occupation-route-83",
+    "title": "Meslek grubu 83 — Sürücü ve mobil makine operatörleri",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-83/SKILL.md",
+    "reference_code": "83"
+  },
+  {
+    "name": "ruun-occupation-route-91",
+    "title": "Meslek grubu 91 — Temizlik ve yardımcı hizmetler",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-91/SKILL.md",
+    "reference_code": "91"
+  },
+  {
+    "name": "ruun-occupation-route-92",
+    "title": "Meslek grubu 92 — Tarım, orman ve balıkçılık işçileri",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-92/SKILL.md",
+    "reference_code": "92"
+  },
+  {
+    "name": "ruun-occupation-route-93",
+    "title": "Meslek grubu 93 — Maden, inşaat, imalat ve taşıma işçileri",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-93/SKILL.md",
+    "reference_code": "93"
+  },
+  {
+    "name": "ruun-occupation-route-94",
+    "title": "Meslek grubu 94 — Yemek hazırlama yardımcıları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-94/SKILL.md",
+    "reference_code": "94"
+  },
+  {
+    "name": "ruun-occupation-route-95",
+    "title": "Meslek grubu 95 — Sokak satış ve hizmet çalışanları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-95/SKILL.md",
+    "reference_code": "95"
+  },
+  {
+    "name": "ruun-occupation-route-96",
+    "title": "Meslek grubu 96 — Atık ve diğer temel işlerde çalışanlar",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-96/SKILL.md",
+    "reference_code": "96"
+  },
+  {
+    "name": "ruun-occupation-route-01",
+    "title": "Meslek grubu 01 — Silahlı kuvvetler subayları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-01/SKILL.md",
+    "reference_code": "01"
+  },
+  {
+    "name": "ruun-occupation-route-02",
+    "title": "Meslek grubu 02 — Silahlı kuvvetler astsubayları",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-02/SKILL.md",
+    "reference_code": "02"
+  },
+  {
+    "name": "ruun-occupation-route-03",
+    "title": "Meslek grubu 03 — Diğer silahlı kuvvetler meslekleri",
+    "category": "occupation-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-occupation-route-03/SKILL.md",
+    "reference_code": "03"
+  },
+  {
+    "name": "ruun-sector-route-a",
+    "title": "Sektör A — Tarım, ormancılık ve balıkçılık",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-a/SKILL.md",
+    "reference_code": "A"
+  },
+  {
+    "name": "ruun-sector-route-b",
+    "title": "Sektör B — Madencilik ve taş ocakları",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-b/SKILL.md",
+    "reference_code": "B"
+  },
+  {
+    "name": "ruun-sector-route-c",
+    "title": "Sektör C — İmalat",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-c/SKILL.md",
+    "reference_code": "C"
+  },
+  {
+    "name": "ruun-sector-route-d",
+    "title": "Sektör D — Elektrik, gaz ve ısı tedariki",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-d/SKILL.md",
+    "reference_code": "D"
+  },
+  {
+    "name": "ruun-sector-route-e",
+    "title": "Sektör E — Su, kanalizasyon ve atık",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-e/SKILL.md",
+    "reference_code": "E"
+  },
+  {
+    "name": "ruun-sector-route-f",
+    "title": "Sektör F — İnşaat",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-f/SKILL.md",
+    "reference_code": "F"
+  },
+  {
+    "name": "ruun-sector-route-g",
+    "title": "Sektör G — Toptan ve perakende ticaret",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-g/SKILL.md",
+    "reference_code": "G"
+  },
+  {
+    "name": "ruun-sector-route-h",
+    "title": "Sektör H — Ulaştırma ve depolama",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-h/SKILL.md",
+    "reference_code": "H"
+  },
+  {
+    "name": "ruun-sector-route-i",
+    "title": "Sektör I — Konaklama ve yiyecek hizmeti",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-i/SKILL.md",
+    "reference_code": "I"
+  },
+  {
+    "name": "ruun-sector-route-j",
+    "title": "Sektör J — Yayıncılık, yayın ve içerik sektörü",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-j/SKILL.md",
+    "reference_code": "J"
+  },
+  {
+    "name": "ruun-sector-route-k",
+    "title": "Sektör K — Telekomünikasyon, bilişim ve bilgi hizmeti",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-k/SKILL.md",
+    "reference_code": "K"
+  },
+  {
+    "name": "ruun-sector-route-l",
+    "title": "Sektör L — Finans ve sigorta",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-l/SKILL.md",
+    "reference_code": "L"
+  },
+  {
+    "name": "ruun-sector-route-m",
+    "title": "Sektör M — Gayrimenkul",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-m/SKILL.md",
+    "reference_code": "M"
+  },
+  {
+    "name": "ruun-sector-route-n",
+    "title": "Sektör N — Profesyonel, bilimsel ve teknik hizmetler",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-n/SKILL.md",
+    "reference_code": "N"
+  },
+  {
+    "name": "ruun-sector-route-o",
+    "title": "Sektör O — İdari ve destek hizmetleri",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-o/SKILL.md",
+    "reference_code": "O"
+  },
+  {
+    "name": "ruun-sector-route-p",
+    "title": "Sektör P — Kamu yönetimi, savunma ve sosyal güvenlik",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-p/SKILL.md",
+    "reference_code": "P"
+  },
+  {
+    "name": "ruun-sector-route-q",
+    "title": "Sektör Q — Eğitim",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-q/SKILL.md",
+    "reference_code": "Q"
+  },
+  {
+    "name": "ruun-sector-route-r",
+    "title": "Sektör R — İnsan sağlığı ve sosyal hizmet",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-r/SKILL.md",
+    "reference_code": "R"
+  },
+  {
+    "name": "ruun-sector-route-s",
+    "title": "Sektör S — Sanat, spor ve rekreasyon",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-s/SKILL.md",
+    "reference_code": "S"
+  },
+  {
+    "name": "ruun-sector-route-t",
+    "title": "Sektör T — Diğer hizmetler",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-t/SKILL.md",
+    "reference_code": "T"
+  },
+  {
+    "name": "ruun-sector-route-u",
+    "title": "Sektör U — Hanelerin işveren ve kendi kullanım faaliyetleri",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-u/SKILL.md",
+    "reference_code": "U"
+  },
+  {
+    "name": "ruun-sector-route-v",
+    "title": "Sektör V — Uluslararası kuruluşlar",
+    "category": "sector-router",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-sector-route-v/SKILL.md",
+    "reference_code": "V"
+  },
+  {
+    "name": "ruun-specialty-profile-builder",
+    "title": "Yeni uzmanlık ve meslek profili üretimi",
+    "category": "global-meta",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-specialty-profile-builder/SKILL.md"
+  },
+  {
+    "name": "ruun-global-taxonomy-router",
+    "title": "Küresel eğitim, meslek ve sektör yönlendiricisi",
+    "category": "global-meta",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-global-taxonomy-router/SKILL.md"
+  },
+  {
+    "name": "ruun-competency-evaluation",
+    "title": "Mesleki ve akademik yetkinlik değerlendirmesi",
+    "category": "global-meta",
+    "origin": "v8",
+    "path": ".agents/skills/ruun-competency-evaluation/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-release-compatibility",
+    "title": "Windows 11 sürüm ve destek denetimi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-release-compatibility/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-settings-inventory",
+    "title": "Windows 11 ayar envanteri",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-settings-inventory/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-registry-change-review",
+    "title": "Registry tweak inceleme",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-registry-change-review/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-policy-precedence",
+    "title": "GPO, CSP ve Intune policy",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-policy-precedence/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-tweak-evidence",
+    "title": "Tweak iddialarının deneysel doğrulanması",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-tweak-evidence/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-startup-audit",
+    "title": "Başlangıç ve Autoruns inceleme",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-startup-audit/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-services-dependencies",
+    "title": "Servis ve bağımlılık yönetimi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-services-dependencies/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-scheduled-tasks",
+    "title": "Task Scheduler denetimi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-scheduled-tasks/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-appx-debloat",
+    "title": "Appx ve bloatware yönetimi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-appx-debloat/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-optional-features",
+    "title": "Optional Features, DISM ve FoD",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-optional-features/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-update-repair",
+    "title": "Windows Update ve servicing tanısı",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-update-repair/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-component-health",
+    "title": "DISM, SFC ve bileşen deposu",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-component-health/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-driver-triage",
+    "title": "Sürücü, PnP ve aygıt hataları",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-driver-triage/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-uefi-and-secureboot",
+    "title": "UEFI, TPM, Secure Boot",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-uefi-and-secureboot/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-power-thermal",
+    "title": "Güç planı ve termal yönetim",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-power-thermal/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-cpu-scheduling",
+    "title": "CPU scheduler ve işlemci topolojisi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-cpu-scheduling/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-memory-pressure",
+    "title": "RAM, pagefile ve commit yönetimi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-memory-pressure/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-storage-performance",
+    "title": "SSD, NVMe, NTFS ve disk performansı",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-storage-performance/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-gpu-frame-pacing",
+    "title": "GPU, WDDM ve oyun frame pacing",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-gpu-frame-pacing/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-display-compositor",
+    "title": "Ekran, DWM, HDR ve çoklu monitör",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-display-compositor/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-network-latency",
+    "title": "TCP/IP, Wi-Fi ve ağ gecikmesi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-network-latency/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-dns-connectivity",
+    "title": "DNS, proxy ve bağlantı tanısı",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-dns-connectivity/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-usb-input-latency",
+    "title": "USB, HID ve giriş gecikmesi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-usb-input-latency/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-audio-dpc",
+    "title": "Ses çatlaması ve DPC/ISR analizi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-audio-dpc/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-etw-wpr-wpa",
+    "title": "ETW, WPR ve WPA iz analizi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-etw-wpr-wpa/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-procmon-diagnostics",
+    "title": "Process Monitor ve uygulama tanısı",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-procmon-diagnostics/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-eventlog-reliability",
+    "title": "Event Viewer ve Reliability Monitor",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-eventlog-reliability/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-windbg-dumps",
+    "title": "WinDbg ve crash dump analizi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-windbg-dumps/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-security-baseline",
+    "title": "Defender, firewall ve Windows güvenlik baseline",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-security-baseline/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-privacy-controls",
+    "title": "Windows gizlilik ve telemetri ayarları",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-privacy-controls/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-bitlocker-recovery",
+    "title": "BitLocker ve WinRE kurtarma",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-bitlocker-recovery/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-filesystem-permissions",
+    "title": "NTFS izinleri, ACL ve sahiplik",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-filesystem-permissions/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-hyperv-wsl-sandbox",
+    "title": "Hyper-V, WSL ve Windows Sandbox",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-hyperv-wsl-sandbox/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-deployment-image",
+    "title": "Windows deployment, unattend ve imaj",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-deployment-image/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-powershell-idempotence",
+    "title": "PowerShell tweak otomasyonu",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-powershell-idempotence/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-optimizer-code-review",
+    "title": "Win11 optimizer kod ve script denetimi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-optimizer-code-review/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-benchmark-matrix",
+    "title": "Windows oyun ve iş yükü benchmark matrisi",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-benchmark-matrix/SKILL.md"
+  },
+  {
+    "name": "ruun-win11-backup-and-rollback",
+    "title": "Windows değişiklik yedeği ve rollback",
+    "category": "win11",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-win11-backup-and-rollback/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-market-sizing-and-segmentation",
+    "title": "Pazar boyutu ve segmentasyon",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-market-sizing-and-segmentation/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-brand-positioning",
+    "title": "Marka konumlandırma",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-brand-positioning/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-technical-seo-audit",
+    "title": "Teknik SEO denetimi",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-technical-seo-audit/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-content-search-intent",
+    "title": "İçerik SEO ve arama niyeti",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-content-search-intent/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-paid-search",
+    "title": "Google Ads ve PPC",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-paid-search/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-paid-social",
+    "title": "Meta ve sosyal reklamlar",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-paid-social/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-analytics-measurement",
+    "title": "GA4 ve ölçüm mimarisi",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-analytics-measurement/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-attribution-incrementality",
+    "title": "Attribution ve incrementality",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-attribution-incrementality/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-cro-experiment",
+    "title": "CRO ve A/B test",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-cro-experiment/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-lifecycle-crm",
+    "title": "CRM ve lifecycle marketing",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-lifecycle-crm/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-affiliate-partnerships",
+    "title": "Affiliate ve sponsorluk",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-affiliate-partnerships/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-ecommerce-funnel",
+    "title": "E-ticaret funnel ve merchandising",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-ecommerce-funnel/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-marketing-budget",
+    "title": "Pazarlama bütçesi ve birim ekonomi",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-marketing-budget/SKILL.md"
+  },
+  {
+    "name": "ruun-marketing-creative-performance",
+    "title": "Reklam kreatifi ve copy testi",
+    "category": "marketing",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-marketing-creative-performance/SKILL.md"
+  },
+  {
+    "name": "ruun-product-customer-discovery",
+    "title": "Ürün keşfi ve kullanıcı araştırması",
+    "category": "product",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-product-customer-discovery/SKILL.md"
+  },
+  {
+    "name": "ruun-product-jtbd-and-value",
+    "title": "Jobs to be Done ve değer önerisi",
+    "category": "product",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-product-jtbd-and-value/SKILL.md"
+  },
+  {
+    "name": "ruun-product-prd-and-acceptance",
+    "title": "PRD ve kabul kriterleri",
+    "category": "product",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-product-prd-and-acceptance/SKILL.md"
+  },
+  {
+    "name": "ruun-product-roadmap-prioritization",
+    "title": "Roadmap ve önceliklendirme",
+    "category": "product",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-product-roadmap-prioritization/SKILL.md"
+  },
+  {
+    "name": "ruun-product-product-analytics",
+    "title": "Ürün analitiği ve retention",
+    "category": "product",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-product-product-analytics/SKILL.md"
+  },
+  {
+    "name": "ruun-product-pricing-packaging",
+    "title": "Fiyatlandırma ve paketleme",
+    "category": "product",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-product-pricing-packaging/SKILL.md"
+  },
+  {
+    "name": "ruun-product-ux-prototype-testing",
+    "title": "UX prototip ve usability test",
+    "category": "product",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-product-ux-prototype-testing/SKILL.md"
+  },
+  {
+    "name": "ruun-product-product-launch-gtm",
+    "title": "Ürün lansmanı ve GTM",
+    "category": "product",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-product-product-launch-gtm/SKILL.md"
+  },
+  {
+    "name": "ruun-product-product-operations",
+    "title": "Product Ops ve karar kayıtları",
+    "category": "product",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-product-product-operations/SKILL.md"
+  },
+  {
+    "name": "ruun-smm-platform-strategy",
+    "title": "Sosyal medya platform stratejisi",
+    "category": "smm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-smm-platform-strategy/SKILL.md"
+  },
+  {
+    "name": "ruun-smm-editorial-calendar",
+    "title": "İçerik takvimi ve yayın planlama",
+    "category": "smm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-smm-editorial-calendar/SKILL.md"
+  },
+  {
+    "name": "ruun-smm-short-video-production",
+    "title": "Short-form video ve retention",
+    "category": "smm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-smm-short-video-production/SKILL.md"
+  },
+  {
+    "name": "ruun-smm-social-listening",
+    "title": "Social listening ve sentiment",
+    "category": "smm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-smm-social-listening/SKILL.md"
+  },
+  {
+    "name": "ruun-smm-creator-campaigns",
+    "title": "Creator ve influencer kampanyası",
+    "category": "smm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-smm-creator-campaigns/SKILL.md"
+  },
+  {
+    "name": "ruun-smm-platform-api-publishing",
+    "title": "Sosyal platform API yayın otomasyonu",
+    "category": "smm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-smm-platform-api-publishing/SKILL.md"
+  },
+  {
+    "name": "ruun-smm-reputation-response",
+    "title": "İtibar ve kriz iletişimi",
+    "category": "smm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-smm-reputation-response/SKILL.md"
+  },
+  {
+    "name": "ruun-cm-community-health",
+    "title": "Topluluk sağlığı ve community KPI",
+    "category": "cm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-cm-community-health/SKILL.md"
+  },
+  {
+    "name": "ruun-cm-discord-architecture",
+    "title": "Discord topluluk mimarisi",
+    "category": "cm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-cm-discord-architecture/SKILL.md"
+  },
+  {
+    "name": "ruun-cm-moderation-operations",
+    "title": "Moderasyon operasyonu ve escalation",
+    "category": "cm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-cm-moderation-operations/SKILL.md"
+  },
+  {
+    "name": "ruun-cm-player-feedback-loop",
+    "title": "Oyuncu geri bildirimi ve oyun operasyonu",
+    "category": "cm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-cm-player-feedback-loop/SKILL.md"
+  },
+  {
+    "name": "ruun-cm-community-events",
+    "title": "Topluluk etkinliği ve esports operasyonu",
+    "category": "cm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-cm-community-events/SKILL.md"
+  },
+  {
+    "name": "ruun-cm-support-triage",
+    "title": "Müşteri desteği ve ticket triage",
+    "category": "cm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-cm-support-triage/SKILL.md"
+  },
+  {
+    "name": "ruun-cm-partnership-negotiation",
+    "title": "Community partnership ve müzakere",
+    "category": "cm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-cm-partnership-negotiation/SKILL.md"
+  },
+  {
+    "name": "ruun-cm-liveops-communication",
+    "title": "LiveOps ve patch iletişimi",
+    "category": "cm",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-cm-liveops-communication/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-agent-workflow-design",
+    "title": "AI agent workflow tasarımı",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-agent-workflow-design/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-tool-integration-mcp",
+    "title": "MCP ve araç entegrasyonu",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-tool-integration-mcp/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-rag-quality",
+    "title": "RAG ve bilgi getirme kalitesi",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-rag-quality/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-structured-outputs",
+    "title": "Structured output ve parser doğrulama",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-structured-outputs/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-agent-evaluation",
+    "title": "Agent eval ve iz kayıtları",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-agent-evaluation/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-prompt-injection-defense",
+    "title": "Prompt injection ve agent güvenliği",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-prompt-injection-defense/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-workflow-orchestration",
+    "title": "Workflow orchestration ve job güvenilirliği",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-workflow-orchestration/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-business-rpa",
+    "title": "RPA ve iş süreci otomasyonu",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-business-rpa/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-cost-latency",
+    "title": "LLM maliyet ve gecikme optimizasyonu",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-cost-latency/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-human-approval",
+    "title": "Human-in-the-loop ve action governance",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-human-approval/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-ai-data-governance",
+    "title": "AI veri yönetişimi ve privacy",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-ai-data-governance/SKILL.md"
+  },
+  {
+    "name": "ruun-aiops-automation-observability",
+    "title": "Otomasyon gözlemlenebilirliği",
+    "category": "aiops",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-aiops-automation-observability/SKILL.md"
+  },
+  {
+    "name": "ruun-trust-fraud-risk-assessment",
+    "title": "Dolandırıcılık risk haritası",
+    "category": "trust",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-trust-fraud-risk-assessment/SKILL.md"
+  },
+  {
+    "name": "ruun-trust-payment-fraud-detection",
+    "title": "Ödeme sahtekârlığı tespiti",
+    "category": "trust",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-trust-payment-fraud-detection/SKILL.md"
+  },
+  {
+    "name": "ruun-trust-invoice-verification",
+    "title": "Sahte fatura ve BEC önleme",
+    "category": "trust",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-trust-invoice-verification/SKILL.md"
+  },
+  {
+    "name": "ruun-trust-phishing-awareness",
+    "title": "Phishing ve sosyal mühendislik farkındalığı",
+    "category": "trust",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-trust-phishing-awareness/SKILL.md"
+  },
+  {
+    "name": "ruun-trust-account-takeover-defense",
+    "title": "Hesap ele geçirme tespiti ve müdahale",
+    "category": "trust",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-trust-account-takeover-defense/SKILL.md"
+  },
+  {
+    "name": "ruun-trust-ad-fraud-monitoring",
+    "title": "Reklam sahtekârlığı ve sahte trafik tespiti",
+    "category": "trust",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-trust-ad-fraud-monitoring/SKILL.md"
+  },
+  {
+    "name": "ruun-trust-scam-investigation",
+    "title": "Dolandırıcılık adli inceleme ve kanıt",
+    "category": "trust",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-trust-scam-investigation/SKILL.md"
+  },
+  {
+    "name": "ruun-trust-deepfake-verification",
+    "title": "Deepfake ve kimlik taklidi doğrulama",
+    "category": "trust",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-trust-deepfake-verification/SKILL.md"
+  },
+  {
+    "name": "ruun-trust-platform-integrity",
+    "title": "Spam, bot ve community abuse önleme",
+    "category": "trust",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-trust-platform-integrity/SKILL.md"
+  },
+  {
+    "name": "ruun-meta9-source-freshness",
+    "title": "Güncellik ve sürüm kaynak denetimi",
+    "category": "meta9",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-meta9-source-freshness/SKILL.md"
+  },
+  {
+    "name": "ruun-meta9-cross-domain-orchestration",
+    "title": "Windows, ürün, pazarlama ve AI uzmanlık yönlendirme",
+    "category": "meta9",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-meta9-cross-domain-orchestration/SKILL.md"
+  },
+  {
+    "name": "ruun-meta9-skill-supply-chain",
+    "title": "Harici skill tedarik zinciri ve eval",
+    "category": "meta9",
+    "origin": "v9",
+    "path": ".agents/skills/ruun-meta9-skill-supply-chain/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-risk-based-test-strategy",
+    "title": "Risk based QA strategy",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-risk-based-test-strategy/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-requirements-traceability",
+    "title": "Requirements traceability",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-requirements-traceability/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-equivalence-boundary",
+    "title": "Equivalence classes and boundary analysis",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-equivalence-boundary/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-decision-table",
+    "title": "Decision table testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-decision-table/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-state-transition",
+    "title": "State transition testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-state-transition/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-pairwise-combinatorial",
+    "title": "Combinatorial testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-pairwise-combinatorial/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-exploratory-session",
+    "title": "Exploratory QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-exploratory-session/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-unit-oracles",
+    "title": "Unit test oracles",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-unit-oracles/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-integration-isolation",
+    "title": "Integration testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-integration-isolation/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-consumer-contract",
+    "title": "Consumer contract tests",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-consumer-contract/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-end-to-end-journeys",
+    "title": "End to end testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-end-to-end-journeys/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-acceptance-gate",
+    "title": "User acceptance QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-acceptance-gate/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-regression-selection",
+    "title": "Regression test selection",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-regression-selection/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-mutation-analysis",
+    "title": "Mutation test analysis",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-mutation-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-property-based",
+    "title": "Property based test engineering",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-property-based/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-metamorphic",
+    "title": "Metamorphic testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-metamorphic/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-fuzz-harness",
+    "title": "Authorized fuzz testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-fuzz-harness/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-flaky-test-triage",
+    "title": "Flaky test diagnosis",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-flaky-test-triage/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-test-data-privacy",
+    "title": "Test data governance",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-test-data-privacy/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-test-environment",
+    "title": "Test environment parity",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-test-environment/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-accessibility-audit",
+    "title": "Accessibility QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-accessibility-audit/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-localization-audit",
+    "title": "Localization QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-localization-audit/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-visual-regression",
+    "title": "Visual regression testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-visual-regression/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-load-stress-soak",
+    "title": "Load stress and soak testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-load-stress-soak/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-recovery-chaos",
+    "title": "Recovery and fault injection",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-recovery-chaos/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-release-go-no-go",
+    "title": "Release readiness gate",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-release-go-no-go/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-defect-triage",
+    "title": "Defect severity and priority",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-defect-triage/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-root-cause-capa",
+    "title": "Corrective and preventive action",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-root-cause-capa/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-ci-quality-gates",
+    "title": "CI quality gates",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-ci-quality-gates/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-data-quality",
+    "title": "Data QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-data-quality/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-database-migration",
+    "title": "Migration testing",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-database-migration/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-security-verification",
+    "title": "Defensive security QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-security-verification/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-windows-tweak-regression",
+    "title": "Windows tweak QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-windows-tweak-regression/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-powershell-pester",
+    "title": "PowerShell Pester QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-powershell-pester/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-marketing-measurement",
+    "title": "Marketing measurement QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-marketing-measurement/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-product-experiment",
+    "title": "Product experiment QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-product-experiment/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-community-operations",
+    "title": "Community management QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-community-operations/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-creative-deliverable",
+    "title": "Creative production QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-creative-deliverable/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-scientific-reproducibility",
+    "title": "Scientific reproducibility QA",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-scientific-reproducibility/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-regulated-domain-review",
+    "title": "Regulated domain review",
+    "category": "v10-qa",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-regulated-domain-review/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-hypothesis-ranking",
+    "title": "Hypothesis ranking",
+    "category": "v10-reason",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-hypothesis-ranking/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-argument-mapping",
+    "title": "Argument mapping",
+    "category": "v10-reason",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-argument-mapping/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-uncertainty-calibration",
+    "title": "Uncertainty calibration",
+    "category": "v10-reason",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-uncertainty-calibration/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-decision-robustness",
+    "title": "Robust decision analysis",
+    "category": "v10-reason",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-decision-robustness/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-systematic-evidence",
+    "title": "Systematic evidence review",
+    "category": "v10-research",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-systematic-evidence/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-claim-evidence-audit",
+    "title": "Claim evidence verification",
+    "category": "v10-research",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-claim-evidence-audit/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-source-freshness",
+    "title": "Source version freshness",
+    "category": "v10-research",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-source-freshness/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-citation-entailment",
+    "title": "Citation entailment",
+    "category": "v10-research",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-citation-entailment/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-independent-crosscheck",
+    "title": "Independent crosscheck",
+    "category": "v10-research",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-independent-crosscheck/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-formal-specification",
+    "title": "Formal specification",
+    "category": "v10-engineering",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-formal-specification/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-numerical-stability",
+    "title": "Numerical stability",
+    "category": "v10-engineering",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-numerical-stability/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-reliability-fmea",
+    "title": "Failure mode analysis",
+    "category": "v10-engineering",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-reliability-fmea/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-safety-case",
+    "title": "Safety case review",
+    "category": "v10-engineering",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-safety-case/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-architecture-tradeoffs",
+    "title": "Architecture decision quality",
+    "category": "v10-engineering",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-architecture-tradeoffs/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-skill-benchmark-engine",
+    "title": "Skill benchmark engine",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-skill-benchmark-engine/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-knowledge-graph",
+    "title": "Knowledge graph engineering",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-knowledge-graph/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-skill-security",
+    "title": "Skill supply chain review",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-skill-security/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-adaptive-routing",
+    "title": "Adaptive skill routing",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-adaptive-routing/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-skill-regression",
+    "title": "Skill version regression",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-skill-regression/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-context-continuity",
+    "title": "Context continuity",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-context-continuity/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-skill-lifecycle",
+    "title": "Skill lifecycle management",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-skill-lifecycle/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-tool-contract-eval",
+    "title": "Agent tool contract QA",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-tool-contract-eval/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-agent-trace-eval",
+    "title": "Agent trace evaluation",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-agent-trace-eval/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-prompt-injection-test",
+    "title": "Prompt injection defense QA",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-prompt-injection-test/SKILL.md"
+  },
+  {
+    "name": "ruun-v10-continuous-improvement",
+    "title": "Continuous improvement",
+    "category": "v10-meta",
+    "origin": "v10",
+    "path": ".agents/skills/ruun-v10-continuous-improvement/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-state-space",
+    "title": "Hilbert uzayı ve durum vektörleri",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-state-space/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-born-rule",
+    "title": "Born kuralı ve ölçüm",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-born-rule/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-operators",
+    "title": "Operatörler ve gözlenebilirler",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-operators/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-schrodinger",
+    "title": "Schrödinger denklemi",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-schrodinger/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-infinite-well",
+    "title": "Sonsuz potansiyel kuyusu",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-infinite-well/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-harmonic-oscillator",
+    "title": "Kuantum harmonik osilatör",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-harmonic-oscillator/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-uncertainty",
+    "title": "Belirsizlik ilkesi",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-uncertainty/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-spin",
+    "title": "Spin ve açısal momentum",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-spin/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-hydrogen",
+    "title": "Hidrojen atomu",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-hydrogen/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-perturbation",
+    "title": "Pertürbasyon teorisi",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-perturbation/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-variational",
+    "title": "Varyasyon yöntemi",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-variational/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-scattering",
+    "title": "Kuantum saçılması",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-scattering/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-wkb",
+    "title": "WKB ve tünelleme",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-wkb/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-identical",
+    "title": "Özdeş parçacıklar",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-identical/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-measurement",
+    "title": "Genelleştirilmiş ölçümler",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-measurement/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-interpretations",
+    "title": "Kuantum yorumları ve bilim felsefesi",
+    "category": "v11-quantum-foundations",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-interpretations/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-qubit-gates",
+    "title": "Qubit ve kuantum kapıları",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-qubit-gates/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-bell",
+    "title": "Dolanıklık ve Bell eşitsizlikleri",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-bell/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-circuits",
+    "title": "Kuantum devre simülasyonu",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-circuits/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-channels",
+    "title": "Yoğunluk matrisi ve kuantum kanalları",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-channels/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-decoherence",
+    "title": "Dekoherens ve gürültü",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-decoherence/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-tomography",
+    "title": "Kuantum durum tomografisi",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-tomography/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-entropy",
+    "title": "Kuantum entropisi ve bilgi",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-entropy/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-teleportation",
+    "title": "Kuantum teleportasyonu",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-teleportation/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-qft-circuit",
+    "title": "Kuantum Fourier dönüşümü",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-qft-circuit/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-phase-estimation",
+    "title": "Kuantum faz kestirimi",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-phase-estimation/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-grover",
+    "title": "Grover arama algoritması",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-grover/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-shor",
+    "title": "Shor algoritmasının matematiği",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-shor/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-vqe",
+    "title": "VQE ve varyasyonel kuantum algoritmaları",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-vqe/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-qaoa",
+    "title": "QAOA ve kombinatoryal optimizasyon",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-qaoa/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-qec",
+    "title": "Kuantum hata düzeltme",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-qec/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-fault-tolerance",
+    "title": "Hata toleranslı kuantum hesaplama",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-fault-tolerance/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-surface-code",
+    "title": "Surface code analizi",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-surface-code/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-quantum-advantage",
+    "title": "Kuantum avantajı benchmark",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-quantum-advantage/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-qkd",
+    "title": "Kuantum anahtar dağıtımı güvenlik kavramları",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-qkd/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-sdk",
+    "title": "Kuantum SDK ve donanım entegrasyonu",
+    "category": "v11-quantum-information",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-sdk/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-field-theory",
+    "title": "Kuantum alan teorisi",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-field-theory/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-qed",
+    "title": "Kuantum elektrodinamiği",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-qed/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-qcd",
+    "title": "Kuantum renk dinamiği",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-qcd/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-standard-model",
+    "title": "Standart Model",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-standard-model/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-renormalization",
+    "title": "Renormalizasyon ve efektif teoriler",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-renormalization/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-many-body",
+    "title": "Çok cisim kuantum fiziği",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-many-body/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-bands",
+    "title": "Katıhal bant yapısı",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-bands/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-superconductivity",
+    "title": "Süperiletkenlik",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-superconductivity/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-magnetism",
+    "title": "Kuantum manyetizma",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-magnetism/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-topological",
+    "title": "Topolojik madde",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-topological/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-quantum-optics",
+    "title": "Kuantum optiği",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-quantum-optics/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-atomic-clocks",
+    "title": "Atom saatleri ve kuantum metroloji",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-atomic-clocks/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-quantum-chemistry",
+    "title": "Kuantum kimyası",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-quantum-chemistry/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-open-systems",
+    "title": "Açık kuantum sistemleri",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-open-systems/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-quantum-gravity",
+    "title": "Kuantum kütleçekimi araştırmaları",
+    "category": "v11-quantum-matter",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-quantum-gravity/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-special-relativity",
+    "title": "Özel görelilik",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-special-relativity/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-general-relativity",
+    "title": "Genel görelilik",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-general-relativity/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-cosmology",
+    "title": "Kozmolojik model ve genişleme",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-cosmology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-cmb",
+    "title": "Kozmik mikrodalga arka planı",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-cmb/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-dark-matter",
+    "title": "Karanlık madde",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-dark-matter/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-dark-energy",
+    "title": "Karanlık enerji",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-dark-energy/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-black-holes",
+    "title": "Kara delik fiziği",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-black-holes/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-stellar",
+    "title": "Yıldız evrimi",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-stellar/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-nucleosynthesis",
+    "title": "Kozmik nükleosentez",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-nucleosynthesis/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-gravitational-waves",
+    "title": "Kütleçekim dalgası analizi",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-gravitational-waves/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-exoplanets",
+    "title": "Ötegezegen veri analizi",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-exoplanets/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-galaxies",
+    "title": "Galaksi morfolojisi ve evrim",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-galaxies/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-astro-spectra",
+    "title": "Astronomik spektroskopi",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-astro-spectra/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-planetary",
+    "title": "Gezegen bilimi",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-planetary/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-astrobiology",
+    "title": "Astrobiyoloji",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-astrobiology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-space-weather",
+    "title": "Uzay havası",
+    "category": "v11-cosmos",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-space-weather/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-lagrangian",
+    "title": "Lagrange ve Hamilton mekaniği",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-lagrangian/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-fluid",
+    "title": "Akışkanlar ve türbülans",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-fluid/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-thermo",
+    "title": "Termodinamik ve istatistiksel fizik",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-thermo/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-em",
+    "title": "Elektromanyetizma ve dalgalar",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-em/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-plasma",
+    "title": "Plazma fiziği",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-plasma/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-metrology",
+    "title": "Ölçüm bilimi",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-metrology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-geology",
+    "title": "Jeoloji ve stratigrafi",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-geology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-seismology",
+    "title": "Sismoloji",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-seismology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-climate",
+    "title": "İklim modelleme",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-climate/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-ocean",
+    "title": "Oşinografi",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-ocean/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-hydrology",
+    "title": "Hidroloji ve su kaynakları",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-hydrology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-remote-sensing",
+    "title": "Uydu ve uzaktan algılama",
+    "category": "v11-physical-earth",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-remote-sensing/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-genomics",
+    "title": "Genomik ve biyoinformatik",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-genomics/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-proteomics",
+    "title": "Proteomik",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-proteomics/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-systems-biology",
+    "title": "Sistem biyolojisi",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-systems-biology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-evolution",
+    "title": "Evrim ve popülasyon genetiği",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-evolution/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-neuroscience",
+    "title": "Sinirbilim",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-neuroscience/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-pharmacology",
+    "title": "Farmakoloji kanıt analizi",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-pharmacology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-clinical-evidence",
+    "title": "Klinik kanıt değerlendirmesi",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-clinical-evidence/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-epidemiology",
+    "title": "Epidemiyoloji",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-epidemiology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-public-health",
+    "title": "Halk sağlığı programları",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-public-health/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-conservation",
+    "title": "Ekoloji ve koruma biyolojisi",
+    "category": "v11-life-health",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-conservation/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-qualification-map",
+    "title": "Mesleki yeterlilik haritalama",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-qualification-map/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-curriculum-map",
+    "title": "Üniversite müfredatı ve bölüm eşleme",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-curriculum-map/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-vocational-training",
+    "title": "Mesleki eğitim ve çıraklık",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-vocational-training/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-trade-diagnostics",
+    "title": "Zanaat ve bakım teşhisi",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-trade-diagnostics/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-competency-gap",
+    "title": "Yetkinlik boşluğu analizi",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-competency-gap/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-regulated-profession",
+    "title": "Düzenlemeye tabi meslek analizi",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-regulated-profession/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-occupational-task",
+    "title": "Meslek görev analizi",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-occupational-task/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-sector-value-chain",
+    "title": "Sektör değer zinciri",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-sector-value-chain/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-career-path",
+    "title": "Kariyer yolu ve geçiş becerileri",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-career-path/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-crosswalk",
+    "title": "Sınıflandırmalar arası eşleme",
+    "category": "v11-global-professions",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-crosswalk/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-literature-search",
+    "title": "Literatür tarama tasarımı",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-literature-search/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-systematic-review",
+    "title": "Sistematik derleme",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-systematic-review/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-meta-analysis",
+    "title": "Meta analiz",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-meta-analysis/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-citation-metadata",
+    "title": "DOI ve bibliyografik veri",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-citation-metadata/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-ontology",
+    "title": "Ontoloji ve bilgi grafiği",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-ontology/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-historical-knowledge",
+    "title": "Tarihsel kaynak eleştirisi",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-historical-knowledge/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-language-knowledge",
+    "title": "Dil ve terminoloji haritalama",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-language-knowledge/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-knowledge-intake",
+    "title": "Bilgi tabanı veri alımı",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-knowledge-intake/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-knowledge-refresh",
+    "title": "Bilgi güncellik denetimi",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-knowledge-refresh/SKILL.md"
+  },
+  {
+    "name": "ruun-v11-scientific-claim",
+    "title": "Bilimsel iddia sınıflandırma",
+    "category": "v11-knowledge-engineering",
+    "origin": "v11",
+    "path": ".agents/skills/ruun-v11-scientific-claim/SKILL.md"
+  }
+]

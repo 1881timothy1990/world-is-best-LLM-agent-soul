@@ -1,0 +1,19 @@
+---
+name: ruun-market-sizing
+description: 'Pazar büyüklüğü: TAM SAM SOM kapsamını belirle; bottom-up ve top-down
+  tahminleri karşılaştır.'
+metadata:
+  version: '7.0'
+  category: İşletme
+---
+
+# Pazar büyüklüğü
+
+## İş akışı
+1. Hedef, kapsam, mevcut kanıt, ortam ve izinleri belirle.
+2. TAM SAM SOM kapsamını belirle; bottom-up ve top-down tahminleri karşılaştır.
+3. Uygun bağımsız kontrolü seç; sonuç ve belirsizliği kaydet.
+4. Kabul ölçütüne göre sonucu değerlendir; başarısızlıkta yöntemi düzelt.
+
+## Teslim ve doğrulama
+Kullanılan kaynak/sürüm, varsayımlar, alan özelindeki kontrolün gerçek sonucu, risk ve sınırlamalar. Çalıştırılmayan kontrole PASS verme. Yüksek riskli uygulamalarda uzman incelemesi, gerekli izin ve geri dönüş planı kullan.

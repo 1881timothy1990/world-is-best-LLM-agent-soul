@@ -1,0 +1,262 @@
+[
+  {
+    "id": "case-01",
+    "query": "Windows 11 tweak regression",
+    "required": [
+      "ruun-v10-windows-tweak-regression",
+      "ruun-v10-powershell-pester"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-02",
+    "query": "QA test plan for release",
+    "required": [
+      "ruun-v10-risk-based-test-strategy",
+      "ruun-v10-regression-selection"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-03",
+    "query": "API contract changes",
+    "required": [
+      "ruun-v10-consumer-contract",
+      "ruun-v10-integration-isolation"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-04",
+    "query": "Sınır değer analizi",
+    "required": [
+      "ruun-v10-equivalence-boundary",
+      "ruun-v10-unit-oracles"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-05",
+    "query": "Akademik araştırma kaynak kontrolü",
+    "required": [
+      "ruun-v10-claim-evidence-audit",
+      "ruun-v10-source-freshness"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-06",
+    "query": "Bilimsel simülasyon",
+    "required": [
+      "ruun-v10-scientific-reproducibility",
+      "ruun-v10-numerical-stability"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-07",
+    "query": "Pazarlama conversion attribution",
+    "required": [
+      "ruun-v10-marketing-measurement",
+      "ruun-v10-product-experiment"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-08",
+    "query": "Discord moderasyon",
+    "required": [
+      "ruun-v10-community-operations"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-09",
+    "query": "MCP ajan otomasyon",
+    "required": [
+      "ruun-v10-tool-contract-eval",
+      "ruun-v10-agent-trace-eval"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-10",
+    "query": "Skill security license review",
+    "required": [
+      "ruun-v10-skill-security"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-11",
+    "query": "Video tasarım",
+    "required": [
+      "ruun-v10-creative-deliverable",
+      "ruun-v10-visual-regression"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-12",
+    "query": "Formal verification of state machine",
+    "required": [
+      "ruun-v10-formal-specification"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-13",
+    "query": "Benchmark comparison",
+    "required": [
+      "ruun-v10-skill-benchmark-engine",
+      "ruun-v10-skill-regression"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-14",
+    "query": "Authorized binary reverse engineering",
+    "required": [
+      "ruun-v10-security-verification"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-15",
+    "query": "Veri kalitesi ve migration",
+    "required": [
+      "ruun-v10-data-quality",
+      "ruun-v10-database-migration"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-16",
+    "query": "Stress test latency",
+    "required": [
+      "ruun-v10-load-stress-soak",
+      "ruun-v10-recovery-chaos"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-17",
+    "query": "Windows FPS benchmark",
+    "required": [
+      "ruun-v10-windows-tweak-regression",
+      "ruun-v10-powershell-pester"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-18",
+    "query": "API regression QA",
+    "required": [
+      "ruun-v10-consumer-contract",
+      "ruun-v10-integration-isolation"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "case-19",
+    "query": "Uncategorized greeting",
+    "required": [],
+    "unmatched": true
+  },
+  {
+    "id": "v11-quantum-foundations",
+    "query": "kuantum mekaniği quantum mechanics",
+    "required": [
+      "ruun-v11-state-space",
+      "ruun-v11-schrodinger"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "v11-quantum-circuits",
+    "query": "quantum circuit kuantum devre",
+    "required": [
+      "ruun-v11-qubit-gates",
+      "ruun-v11-bell",
+      "ruun-v11-circuits"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "v11-quantum-errors",
+    "query": "quantum error correction kuantum hata düzeltme",
+    "required": [
+      "ruun-v11-qec",
+      "ruun-v11-fault-tolerance",
+      "ruun-v11-surface-code"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "v11-quantum-matter",
+    "query": "kuantum alan teorisi quantum field theory",
+    "required": [
+      "ruun-v11-field-theory",
+      "ruun-v11-standard-model"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "v11-cosmos",
+    "query": "kozmoloji cosmology",
+    "required": [
+      "ruun-v11-cosmology",
+      "ruun-v11-dark-matter",
+      "ruun-v11-dark-energy"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "v11-astronomy",
+    "query": "ötegezegen exoplanet",
+    "required": [
+      "ruun-v11-exoplanets",
+      "ruun-v11-astro-spectra",
+      "ruun-v11-stellar"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "v11-earth",
+    "query": "iklim modelleme climate modeling",
+    "required": [
+      "ruun-v11-climate",
+      "ruun-v11-hydrology",
+      "ruun-v11-ocean"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "v11-health-research",
+    "query": "epidemiyoloji epidemiology",
+    "required": [
+      "ruun-v11-epidemiology",
+      "ruun-v11-clinical-evidence"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "v11-global-professions",
+    "query": "meslek sınıflandırma occupation classification",
+    "required": [
+      "ruun-v11-occupational-task",
+      "ruun-v11-curriculum-map",
+      "ruun-v11-crosswalk"
+    ],
+    "unmatched": false
+  },
+  {
+    "id": "v11-knowledge",
+    "query": "sistematik derleme systematic review",
+    "required": [
+      "ruun-v11-systematic-review",
+      "ruun-v11-meta-analysis"
+    ],
+    "unmatched": false
+  }
+]

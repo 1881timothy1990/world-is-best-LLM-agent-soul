@@ -1,0 +1,280 @@
+{
+  "version": "v11",
+  "total": 857,
+  "preserved": 748,
+  "new": 109,
+  "structural": {
+    "status": "PASS",
+    "skills": 857,
+    "graph_nodes": 936,
+    "graph_edges": 866,
+    "errors": []
+  },
+  "routing": {
+    "status": "PASS",
+    "passed": 29,
+    "total": 29,
+    "scope": "synthetic deterministic routing fixtures, not independent LLM eval",
+    "cases": [
+      {
+        "id": "case-01",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-windows-tweak-regression",
+          "ruun-v10-powershell-pester",
+          "ruun-v10-risk-based-test-strategy",
+          "ruun-v10-regression-selection"
+        ]
+      },
+      {
+        "id": "case-02",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-risk-based-test-strategy",
+          "ruun-v10-regression-selection"
+        ]
+      },
+      {
+        "id": "case-03",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-consumer-contract",
+          "ruun-v10-integration-isolation"
+        ]
+      },
+      {
+        "id": "case-04",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-equivalence-boundary",
+          "ruun-v10-unit-oracles"
+        ]
+      },
+      {
+        "id": "case-05",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-claim-evidence-audit",
+          "ruun-v10-source-freshness"
+        ]
+      },
+      {
+        "id": "case-06",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-scientific-reproducibility",
+          "ruun-v10-numerical-stability"
+        ]
+      },
+      {
+        "id": "case-07",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-marketing-measurement",
+          "ruun-v10-product-experiment"
+        ]
+      },
+      {
+        "id": "case-08",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-community-operations"
+        ]
+      },
+      {
+        "id": "case-09",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-tool-contract-eval",
+          "ruun-v10-agent-trace-eval"
+        ]
+      },
+      {
+        "id": "case-10",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-skill-security"
+        ]
+      },
+      {
+        "id": "case-11",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-creative-deliverable",
+          "ruun-v10-visual-regression"
+        ]
+      },
+      {
+        "id": "case-12",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-formal-specification"
+        ]
+      },
+      {
+        "id": "case-13",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-skill-benchmark-engine",
+          "ruun-v10-skill-regression"
+        ]
+      },
+      {
+        "id": "case-14",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-security-verification"
+        ]
+      },
+      {
+        "id": "case-15",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-data-quality",
+          "ruun-v10-database-migration",
+          "ruun-v10-risk-based-test-strategy",
+          "ruun-v10-regression-selection"
+        ]
+      },
+      {
+        "id": "case-16",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-load-stress-soak",
+          "ruun-v10-recovery-chaos"
+        ]
+      },
+      {
+        "id": "case-17",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-windows-tweak-regression",
+          "ruun-v10-powershell-pester",
+          "ruun-v10-skill-benchmark-engine",
+          "ruun-v10-skill-regression"
+        ]
+      },
+      {
+        "id": "case-18",
+        "status": "PASS",
+        "actual": [
+          "ruun-v10-risk-based-test-strategy",
+          "ruun-v10-regression-selection",
+          "ruun-v10-consumer-contract",
+          "ruun-v10-integration-isolation"
+        ]
+      },
+      {
+        "id": "case-19",
+        "status": "PASS",
+        "actual": []
+      },
+      {
+        "id": "v11-quantum-foundations",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-state-space",
+          "ruun-v11-schrodinger"
+        ]
+      },
+      {
+        "id": "v11-quantum-circuits",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-qubit-gates",
+          "ruun-v11-bell",
+          "ruun-v11-circuits"
+        ]
+      },
+      {
+        "id": "v11-quantum-errors",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-qec",
+          "ruun-v11-fault-tolerance",
+          "ruun-v11-surface-code"
+        ]
+      },
+      {
+        "id": "v11-quantum-matter",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-field-theory",
+          "ruun-v11-standard-model"
+        ]
+      },
+      {
+        "id": "v11-cosmos",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-cosmology",
+          "ruun-v11-dark-matter",
+          "ruun-v11-dark-energy"
+        ]
+      },
+      {
+        "id": "v11-astronomy",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-exoplanets",
+          "ruun-v11-astro-spectra",
+          "ruun-v11-stellar"
+        ]
+      },
+      {
+        "id": "v11-earth",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-climate",
+          "ruun-v11-hydrology",
+          "ruun-v11-ocean"
+        ]
+      },
+      {
+        "id": "v11-health-research",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-epidemiology",
+          "ruun-v11-clinical-evidence"
+        ]
+      },
+      {
+        "id": "v11-global-professions",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-occupational-task",
+          "ruun-v11-curriculum-map",
+          "ruun-v11-crosswalk"
+        ]
+      },
+      {
+        "id": "v11-knowledge",
+        "status": "PASS",
+        "actual": [
+          "ruun-v11-systematic-review",
+          "ruun-v11-meta-analysis"
+        ]
+      }
+    ]
+  },
+  "unit_tests": {
+    "status": "PASS",
+    "count": 23
+  },
+  "checks": {
+    "yaml": "PASS",
+    "v10_byte_preservation": "PASS",
+    "dry_run": "PASS",
+    "temporary_full_install": "PASS",
+    "repeat_install": "PASS",
+    "existing_guidance_preserved": "PASS"
+  },
+  "not_run": [
+    "real quantum hardware",
+    "live Windows",
+    "live Codex",
+    "independent LLM benchmark",
+    "individual skill performance",
+    "official full dataset import"
+  ]
+}
