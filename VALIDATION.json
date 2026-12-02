@@ -26,7 +26,7 @@
   "repeat_install": "PASS",
   "user_instructions_preserved": "PASS",
   "workflow_yaml": "PASS (parse only)",
-  "github_actions": "NOT RUN",
+  "github_actions": "Initial checkout FAIL; tests skipped; updated action pins and LF policy, subsequent result external",
   "independent_client_interoperability": "NOT RUN",
   "remote_mcp_2026_07_28": "NOT IMPLEMENTED",
   "live_external_agent_execution": "NOT RUN",
